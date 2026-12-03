@@ -21,7 +21,7 @@
 ![Skills Count](https://img.shields.io/badge/Skills-1497+-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-agent-skills?label=Last%20update\&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=\&logo=discord\&logoColor=ffffff\&color=7389D8\&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
-[![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=flat-square\&logo=github\&logoColor=white\&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers) ⭐ 432 | 🐛 21 | 📅 2026-11-29
+[![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=flat-square\&logo=github\&logoColor=white\&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers) ⭐ 433 | 🐛 26 | 📅 2026-11-29
 
 </div>
 
@@ -169,55 +169,55 @@ More from Crawlbase (not skills, but they pair with them):
 
 Production-grade Agent Skills for every major test automation framework, maintained by the TestMu AI (formerly LambdaTest) team. They help AI coding assistants generate expert-level test automation code across web, mobile, API, BDD, and unit testing stacks.
 
-* **[testmu-ai/api-skill](https://github.com/LambdaTest/agent-skills/tree/main/api-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Suite of API skills for designing, mocking, documenting, securing, and generating tests for REST/GraphQL/gRPC APIs
-* **[testmu-ai/appium-skill](https://github.com/LambdaTest/agent-skills/tree/main/appium-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Appium mobile automation for Android and iOS in Java, Python, or JS
-* **[testmu-ai/behat-skill](https://github.com/LambdaTest/agent-skills/tree/main/behat-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Behat BDD tests for PHP with Gherkin and Mink
-* **[testmu-ai/behave-skill](https://github.com/LambdaTest/agent-skills/tree/main/behave-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Behave BDD tests for Python with Gherkin and step implementations
-* **[testmu-ai/capybara-skill](https://github.com/LambdaTest/agent-skills/tree/main/capybara-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Capybara E2E tests in Ruby with RSpec integration
-* **[testmu-ai/cicd-pipeline-skill](https://github.com/LambdaTest/agent-skills/tree/main/cicd-pipeline-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate CI/CD pipelines for tests on GitHub Actions, Jenkins, GitLab CI, and Azure DevOps
-* **[testmu-ai/codeception-skill](https://github.com/LambdaTest/agent-skills/tree/main/codeception-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Codeception acceptance, functional, and unit tests in PHP
-* **[testmu-ai/cucumber-skill](https://github.com/LambdaTest/agent-skills/tree/main/cucumber-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Cucumber BDD tests with Gherkin and step definitions in Java, JS, or Ruby
-* **[testmu-ai/cypress-skill](https://github.com/LambdaTest/agent-skills/tree/main/cypress-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Cypress E2E and component tests in JavaScript or TypeScript
-* **[testmu-ai/detox-skill](https://github.com/LambdaTest/agent-skills/tree/main/detox-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Detox gray-box E2E tests for React Native apps in JavaScript
-* **[testmu-ai/espresso-skill](https://github.com/LambdaTest/agent-skills/tree/main/espresso-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Espresso UI tests for Android apps in Kotlin or Java
-* **[testmu-ai/flutter-testing-skill](https://github.com/LambdaTest/agent-skills/tree/main/flutter-testing-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Flutter widget, integration, and golden tests in Dart
-* **[testmu-ai/gauge-skill](https://github.com/LambdaTest/agent-skills/tree/main/gauge-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Gauge specs in Markdown with steps in Java, Python, JS, or Ruby
-* **[testmu-ai/geb-skill](https://github.com/LambdaTest/agent-skills/tree/main/geb-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Geb browser automation in Groovy with Spock and page objects
-* **[testmu-ai/hyperexecute-skill](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Operate TestMu AI HyperExecute end-to-end: YAML, CLI runs, debugging, and CI wiring
-* **[testmu-ai/jasmine-skill](https://github.com/LambdaTest/agent-skills/tree/main/jasmine-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Jasmine BDD tests in JavaScript with spies and async support
-* **[testmu-ai/jest-skill](https://github.com/LambdaTest/agent-skills/tree/main/jest-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Jest unit and integration tests in JS/TS with mocking and snapshots
-* **[testmu-ai/junit-5-skill](https://github.com/LambdaTest/agent-skills/tree/main/junit-5-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate JUnit 5 unit and integration tests in Java with Mockito
-* **[testmu-ai/kanecli-skill](https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate and run browser tests from natural-language objectives via kane-cli
-* **[testmu-ai/karma-skill](https://github.com/LambdaTest/agent-skills/tree/main/karma-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Karma test-runner configs for browser-based JS testing
-* **[testmu-ai/laravel-dusk-skill](https://github.com/LambdaTest/agent-skills/tree/main/laravel-dusk-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Laravel Dusk Chrome-based browser tests in PHP
-* **[testmu-ai/lettuce-skill](https://github.com/LambdaTest/agent-skills/tree/main/lettuce-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Lettuce BDD tests for Python (legacy; prefer Behave)
-* **[testmu-ai/mocha-skill](https://github.com/LambdaTest/agent-skills/tree/main/mocha-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Mocha tests in JavaScript with Chai and Sinon
-* **[testmu-ai/mstest-skill](https://github.com/LambdaTest/agent-skills/tree/main/mstest-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate MSTest tests in C# for .NET
-* **[testmu-ai/nemojs-skill](https://github.com/LambdaTest/agent-skills/tree/main/nemojs-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Nemo.js Selenium-based tests for Node.js
-* **[testmu-ai/nightwatchjs-skill](https://github.com/LambdaTest/agent-skills/tree/main/nightwatchjs-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate NightwatchJS E2E tests in JavaScript with Selenium WebDriver
-* **[testmu-ai/nunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/nunit-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate NUnit 3 tests in C# with the constraint model and Moq
-* **[testmu-ai/phpunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/phpunit-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate PHPUnit tests in PHP with data providers and mocking
-* **[testmu-ai/playwright-skill](https://github.com/LambdaTest/agent-skills/tree/main/playwright-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Playwright E2E tests in TS, JS, Python, Java, or C#
-* **[testmu-ai/protractor-skill](https://github.com/LambdaTest/agent-skills/tree/main/protractor-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Protractor E2E tests for Angular in JS/TS (deprecated; prefer Playwright/Cypress)
-* **[testmu-ai/puppeteer-skill](https://github.com/LambdaTest/agent-skills/tree/main/puppeteer-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Puppeteer scripts for browser automation, scraping, and PDF generation
-* **[testmu-ai/pytest-skill](https://github.com/LambdaTest/agent-skills/tree/main/pytest-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate pytest tests in Python with fixtures, parametrize, and mocking
-* **[testmu-ai/reqnroll-skill](https://github.com/LambdaTest/agent-skills/tree/main/reqnroll-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Reqnroll BDD tests for web and mobile in C#
-* **[testmu-ai/robot-framework-skill](https://github.com/LambdaTest/agent-skills/tree/main/robot-framework-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Robot Framework keyword-driven tests in Python
-* **[testmu-ai/rspec-skill](https://github.com/LambdaTest/agent-skills/tree/main/rspec-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate RSpec tests in Ruby with matchers, hooks, and mocking
-* **[testmu-ai/selenide-skill](https://github.com/LambdaTest/agent-skills/tree/main/selenide-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Selenide UI tests in Java with auto-waits and a fluent API
-* **[testmu-ai/selenium-skill](https://github.com/LambdaTest/agent-skills/tree/main/selenium-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Selenium WebDriver tests in Java, Python, JS, C#, Ruby, or PHP
-* **[testmu-ai/serenity-bdd-skill](https://github.com/LambdaTest/agent-skills/tree/main/serenity-bdd-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Serenity BDD tests in Java with the Screenplay pattern and reporting
-* **[testmu-ai/smartui-skill](https://github.com/LambdaTest/agent-skills/tree/main/smartui-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate SmartUI visual regression configs for screenshot comparison
-* **[testmu-ai/specflow-skill](https://github.com/LambdaTest/agent-skills/tree/main/specflow-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate SpecFlow BDD tests for C#/.NET with Gherkin and step bindings
-* **[testmu-ai/test-framework-migration-skill](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Migrate tests between Selenium, Playwright, Puppeteer, and Cypress
-* **[testmu-ai/testcafe-skill](https://github.com/LambdaTest/agent-skills/tree/main/testcafe-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate TestCafe automation tests in JavaScript or TypeScript
-* **[testmu-ai/testng-skill](https://github.com/LambdaTest/agent-skills/tree/main/testng-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate TestNG tests in Java with data providers and parallel execution
-* **[testmu-ai/testunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/testunit-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Test::Unit xUnit-style tests in Ruby
-* **[testmu-ai/unittest-skill](https://github.com/LambdaTest/agent-skills/tree/main/unittest-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Python unittest tests with TestCase and setUp/tearDown
-* **[testmu-ai/vitest-skill](https://github.com/LambdaTest/agent-skills/tree/main/vitest-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Vitest tests in JS/TS with a Jest-compatible API and ESM
-* **[testmu-ai/webdriverio-skill](https://github.com/LambdaTest/agent-skills/tree/main/webdriverio-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate WebdriverIO (WDIO) automation tests in JavaScript or TypeScript
-* **[testmu-ai/xcuitest-skill](https://github.com/LambdaTest/agent-skills/tree/main/xcuitest-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate XCUITest UI tests for iOS/iPadOS apps in Swift
-* **[testmu-ai/xunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/xunit-skill) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate xUnit.net tests in C# with Fact/Theory and FluentAssertions
+* **[testmu-ai/api-skill](https://github.com/LambdaTest/agent-skills/tree/main/api-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Suite of API skills for designing, mocking, documenting, securing, and generating tests for REST/GraphQL/gRPC APIs
+* **[testmu-ai/appium-skill](https://github.com/LambdaTest/agent-skills/tree/main/appium-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Appium mobile automation for Android and iOS in Java, Python, or JS
+* **[testmu-ai/behat-skill](https://github.com/LambdaTest/agent-skills/tree/main/behat-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Behat BDD tests for PHP with Gherkin and Mink
+* **[testmu-ai/behave-skill](https://github.com/LambdaTest/agent-skills/tree/main/behave-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Behave BDD tests for Python with Gherkin and step implementations
+* **[testmu-ai/capybara-skill](https://github.com/LambdaTest/agent-skills/tree/main/capybara-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Capybara E2E tests in Ruby with RSpec integration
+* **[testmu-ai/cicd-pipeline-skill](https://github.com/LambdaTest/agent-skills/tree/main/cicd-pipeline-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate CI/CD pipelines for tests on GitHub Actions, Jenkins, GitLab CI, and Azure DevOps
+* **[testmu-ai/codeception-skill](https://github.com/LambdaTest/agent-skills/tree/main/codeception-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Codeception acceptance, functional, and unit tests in PHP
+* **[testmu-ai/cucumber-skill](https://github.com/LambdaTest/agent-skills/tree/main/cucumber-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Cucumber BDD tests with Gherkin and step definitions in Java, JS, or Ruby
+* **[testmu-ai/cypress-skill](https://github.com/LambdaTest/agent-skills/tree/main/cypress-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Cypress E2E and component tests in JavaScript or TypeScript
+* **[testmu-ai/detox-skill](https://github.com/LambdaTest/agent-skills/tree/main/detox-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Detox gray-box E2E tests for React Native apps in JavaScript
+* **[testmu-ai/espresso-skill](https://github.com/LambdaTest/agent-skills/tree/main/espresso-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Espresso UI tests for Android apps in Kotlin or Java
+* **[testmu-ai/flutter-testing-skill](https://github.com/LambdaTest/agent-skills/tree/main/flutter-testing-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Flutter widget, integration, and golden tests in Dart
+* **[testmu-ai/gauge-skill](https://github.com/LambdaTest/agent-skills/tree/main/gauge-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Gauge specs in Markdown with steps in Java, Python, JS, or Ruby
+* **[testmu-ai/geb-skill](https://github.com/LambdaTest/agent-skills/tree/main/geb-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Geb browser automation in Groovy with Spock and page objects
+* **[testmu-ai/hyperexecute-skill](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Operate TestMu AI HyperExecute end-to-end: YAML, CLI runs, debugging, and CI wiring
+* **[testmu-ai/jasmine-skill](https://github.com/LambdaTest/agent-skills/tree/main/jasmine-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Jasmine BDD tests in JavaScript with spies and async support
+* **[testmu-ai/jest-skill](https://github.com/LambdaTest/agent-skills/tree/main/jest-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Jest unit and integration tests in JS/TS with mocking and snapshots
+* **[testmu-ai/junit-5-skill](https://github.com/LambdaTest/agent-skills/tree/main/junit-5-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate JUnit 5 unit and integration tests in Java with Mockito
+* **[testmu-ai/kanecli-skill](https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate and run browser tests from natural-language objectives via kane-cli
+* **[testmu-ai/karma-skill](https://github.com/LambdaTest/agent-skills/tree/main/karma-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Karma test-runner configs for browser-based JS testing
+* **[testmu-ai/laravel-dusk-skill](https://github.com/LambdaTest/agent-skills/tree/main/laravel-dusk-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Laravel Dusk Chrome-based browser tests in PHP
+* **[testmu-ai/lettuce-skill](https://github.com/LambdaTest/agent-skills/tree/main/lettuce-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Lettuce BDD tests for Python (legacy; prefer Behave)
+* **[testmu-ai/mocha-skill](https://github.com/LambdaTest/agent-skills/tree/main/mocha-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Mocha tests in JavaScript with Chai and Sinon
+* **[testmu-ai/mstest-skill](https://github.com/LambdaTest/agent-skills/tree/main/mstest-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate MSTest tests in C# for .NET
+* **[testmu-ai/nemojs-skill](https://github.com/LambdaTest/agent-skills/tree/main/nemojs-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Nemo.js Selenium-based tests for Node.js
+* **[testmu-ai/nightwatchjs-skill](https://github.com/LambdaTest/agent-skills/tree/main/nightwatchjs-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate NightwatchJS E2E tests in JavaScript with Selenium WebDriver
+* **[testmu-ai/nunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/nunit-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate NUnit 3 tests in C# with the constraint model and Moq
+* **[testmu-ai/phpunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/phpunit-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate PHPUnit tests in PHP with data providers and mocking
+* **[testmu-ai/playwright-skill](https://github.com/LambdaTest/agent-skills/tree/main/playwright-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Playwright E2E tests in TS, JS, Python, Java, or C#
+* **[testmu-ai/protractor-skill](https://github.com/LambdaTest/agent-skills/tree/main/protractor-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Protractor E2E tests for Angular in JS/TS (deprecated; prefer Playwright/Cypress)
+* **[testmu-ai/puppeteer-skill](https://github.com/LambdaTest/agent-skills/tree/main/puppeteer-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Puppeteer scripts for browser automation, scraping, and PDF generation
+* **[testmu-ai/pytest-skill](https://github.com/LambdaTest/agent-skills/tree/main/pytest-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate pytest tests in Python with fixtures, parametrize, and mocking
+* **[testmu-ai/reqnroll-skill](https://github.com/LambdaTest/agent-skills/tree/main/reqnroll-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Reqnroll BDD tests for web and mobile in C#
+* **[testmu-ai/robot-framework-skill](https://github.com/LambdaTest/agent-skills/tree/main/robot-framework-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Robot Framework keyword-driven tests in Python
+* **[testmu-ai/rspec-skill](https://github.com/LambdaTest/agent-skills/tree/main/rspec-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate RSpec tests in Ruby with matchers, hooks, and mocking
+* **[testmu-ai/selenide-skill](https://github.com/LambdaTest/agent-skills/tree/main/selenide-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Selenide UI tests in Java with auto-waits and a fluent API
+* **[testmu-ai/selenium-skill](https://github.com/LambdaTest/agent-skills/tree/main/selenium-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Selenium WebDriver tests in Java, Python, JS, C#, Ruby, or PHP
+* **[testmu-ai/serenity-bdd-skill](https://github.com/LambdaTest/agent-skills/tree/main/serenity-bdd-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Serenity BDD tests in Java with the Screenplay pattern and reporting
+* **[testmu-ai/smartui-skill](https://github.com/LambdaTest/agent-skills/tree/main/smartui-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate SmartUI visual regression configs for screenshot comparison
+* **[testmu-ai/specflow-skill](https://github.com/LambdaTest/agent-skills/tree/main/specflow-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate SpecFlow BDD tests for C#/.NET with Gherkin and step bindings
+* **[testmu-ai/test-framework-migration-skill](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Migrate tests between Selenium, Playwright, Puppeteer, and Cypress
+* **[testmu-ai/testcafe-skill](https://github.com/LambdaTest/agent-skills/tree/main/testcafe-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate TestCafe automation tests in JavaScript or TypeScript
+* **[testmu-ai/testng-skill](https://github.com/LambdaTest/agent-skills/tree/main/testng-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate TestNG tests in Java with data providers and parallel execution
+* **[testmu-ai/testunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/testunit-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Test::Unit xUnit-style tests in Ruby
+* **[testmu-ai/unittest-skill](https://github.com/LambdaTest/agent-skills/tree/main/unittest-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Python unittest tests with TestCase and setUp/tearDown
+* **[testmu-ai/vitest-skill](https://github.com/LambdaTest/agent-skills/tree/main/vitest-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate Vitest tests in JS/TS with a Jest-compatible API and ESM
+* **[testmu-ai/webdriverio-skill](https://github.com/LambdaTest/agent-skills/tree/main/webdriverio-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate WebdriverIO (WDIO) automation tests in JavaScript or TypeScript
+* **[testmu-ai/xcuitest-skill](https://github.com/LambdaTest/agent-skills/tree/main/xcuitest-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate XCUITest UI tests for iOS/iPadOS apps in Swift
+* **[testmu-ai/xunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/xunit-skill) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - Generate xUnit.net tests in C# with Fact/Theory and FluentAssertions
 
 </details>
 
@@ -239,8 +239,8 @@ Production-grade Agent Skills for every major test automation framework, maintai
 <details>
 <summary><h3 style="display:inline">Skills by Angular</h3></summary>
 
-* **[angular/angular-developer](https://github.com/angular/skills) ⭐ 741 | 🐛 0 | 📅 2026-12-01** - Generate Angular code and architectural guidance for components, services, reactivity
-* **[angular/angular-new-app](https://github.com/angular/skills) ⭐ 741 | 🐛 0 | 📅 2026-12-01** - Create new Angular apps using CLI with modern best practices
+* **[angular/angular-developer](https://github.com/angular/skills) ⭐ 743 | 🐛 0 | 📅 2026-12-03** - Generate Angular code and architectural guidance for components, services, reactivity
+* **[angular/angular-new-app](https://github.com/angular/skills) ⭐ 743 | 🐛 0 | 📅 2026-12-03** - Create new Angular apps using CLI with modern best practices
 
 </details>
 
@@ -345,7 +345,7 @@ Production-grade Agent Skills for every major test automation framework, maintai
 <details>
 <summary><h3 style="display:inline">Skills by Firecrawl Team</h3></summary>
 
-* **[firecrawl/firecrawl-alexandria](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-alexandria) ⭐ 706 | 🐛 85 | 🌐 TypeScript | 📅 2026-12-02** - Find and run Firecrawl Alexandria tools for structured data
+* **[firecrawl/firecrawl-alexandria](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-alexandria) ⭐ 707 | 🐛 86 | 🌐 TypeScript | 📅 2026-12-02** - Find and run Firecrawl Alexandria tools for structured data
 * **[firecrawl/firecrawl-build](https://officialskills.sh/firecrawl/skills/firecrawl-build)** - Integrate Firecrawl into application code for web search, scraping, extraction, and browser interaction
 * **[firecrawl/firecrawl-build-interact](https://officialskills.sh/firecrawl/skills/firecrawl-build-interact)** - Multi-step Firecrawl browser flows: clicks, form fills, pagination, and auth-aware navigation
 * **[firecrawl/firecrawl-build-onboarding](https://officialskills.sh/firecrawl/skills/firecrawl-build-onboarding)** - Set up Firecrawl credentials and SDK in a project for the first integration
@@ -426,15 +426,15 @@ Official skills by Venice.ai for the Venice API.
 <details>
 <summary><h3 style="display:inline">Skills by Vercel Engineering Team</h3></summary>
 
-* **[vercel-labs/composition-patterns](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Scalable React composition patterns for reusable component APIs
-* **[vercel-labs/deploy-to-vercel](https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Deploy applications and websites to Vercel
-* **[vercel-labs/react-best-practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - React and Next.js performance optimization guidelines
-* **[vercel-labs/react-native-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - React Native and Expo best practices for performant apps
-* **[vercel-labs/react-view-transitions](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Native-feeling animations with React View Transitions
-* **[vercel-labs/vercel-cli-with-tokens](https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Deploy and manage Vercel projects with token authentication
-* **[vercel-labs/vercel-optimize](https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-optimize) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Metric-backed Vercel cost and performance optimization audits
-* **[vercel-labs/web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Review UI code against Web Interface Guidelines
-* **[vercel-labs/writing-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines) ⭐ 35,312 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-20** - Review documentation against Writing Guidelines
+* **[vercel-labs/composition-patterns](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Scalable React composition patterns for reusable component APIs
+* **[vercel-labs/deploy-to-vercel](https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Deploy applications and websites to Vercel
+* **[vercel-labs/react-best-practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - React and Next.js performance optimization guidelines
+* **[vercel-labs/react-native-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - React Native and Expo best practices for performant apps
+* **[vercel-labs/react-view-transitions](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Native-feeling animations with React View Transitions
+* **[vercel-labs/vercel-cli-with-tokens](https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Deploy and manage Vercel projects with token authentication
+* **[vercel-labs/vercel-optimize](https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-optimize) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Metric-backed Vercel cost and performance optimization audits
+* **[vercel-labs/web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Review UI code against Web Interface Guidelines
+* **[vercel-labs/writing-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines) ⭐ 35,376 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-20** - Review documentation against Writing Guidelines
 * **[vercel-labs/next-best-practices](https://officialskills.sh/vercel-labs/skills/next-best-practices)** - Next.js best practices and recommended patterns
 * **[vercel-labs/next-cache-components](https://officialskills.sh/vercel-labs/skills/next-cache-components)** - Caching strategies and cache-aware components in Next.js
 * **[vercel-labs/next-upgrade](https://officialskills.sh/vercel-labs/skills/next-upgrade)** - Upgrade Next.js projects to newer versions
@@ -444,7 +444,7 @@ Official skills by Venice.ai for the Venice API.
 <details>
 <summary><h3 style="display:inline">Skills by Cloudflare Team</h3></summary>
 
-* **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) ⭐ 81,214 | 🐛 146 | 🌐 JavaScript | 📅 2026-09-14** - Multi-phase security audits with independently verified, machine-readable findings
+* **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) ⭐ 81,734 | 🐛 147 | 🌐 JavaScript | 📅 2026-09-14** - Multi-phase security audits with independently verified, machine-readable findings
 * **[cloudflare/agents-sdk](https://officialskills.sh/cloudflare/skills/agents-sdk)** - Build stateful AI agents with scheduling, RPC, and MCP servers
 * **[cloudflare/cloudflare](https://officialskills.sh/cloudflare/skills/cloudflare)** - Comprehensive Cloudflare platform skill covering Workers, Pages, storage, AI, networking, security, and IaC
 * **[cloudflare/cloudflare-email-service](https://officialskills.sh/cloudflare/skills/cloudflare-email-service)** - Send transactional email and route inbound mail with Cloudflare Email Sending and Email Routing
@@ -880,37 +880,37 @@ Official skills from Figma's MCP server guide.
 
 Official marketing skills by [Corey Haines](https://github.com/coreyhaines31), covering the full SaaS marketing stack from SEO and copywriting to growth, CRO, and paid acquisition.
 
-* **[coreyhaines31/ab-testing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Plan and implement A/B tests or experiments for any digital experience
-* **[coreyhaines31/ad-creative](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Generate and iterate ad creative including headlines, descriptions, and primary text
-* **[coreyhaines31/ai-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Optimize content to appear in AI-generated answers and LLM search results
-* **[coreyhaines31/analytics](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Set up and audit analytics tracking and measurement pipelines
-* **[coreyhaines31/churn-prevention](https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Build cancellation flows, save offers, and recover failed payments
-* **[coreyhaines31/cold-email](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Write B2B cold emails and follow-up sequences that convert
-* **[coreyhaines31/competitors](https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitors) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Build competitor comparison and alternative landing pages for SEO
-* **[coreyhaines31/content-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Plan content strategy and decide what topics and formats to prioritize
-* **[coreyhaines31/copy-editing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Edit and improve existing marketing copy for clarity and impact
-* **[coreyhaines31/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Write and rewrite marketing copy for landing pages, homepages, and ads
-* **[coreyhaines31/emails](https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Build email sequences, drip campaigns, and lifecycle email flows
-* **[coreyhaines31/free-tools](https://github.com/coreyhaines31/marketingskills/tree/main/skills/free-tools) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Plan and build free tools for lead generation and SEO value
-* **[coreyhaines31/launch](https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Plan product launches, feature announcements, and go-to-market strategies
-* **[coreyhaines31/marketing-ideas](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-ideas) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Generate marketing strategies and campaign ideas for SaaS products
-* **[coreyhaines31/marketing-psychology](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Apply psychological principles and behavioral science to copy and design
-* **[coreyhaines31/onboarding](https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Optimize post-signup onboarding and user activation to improve time-to-value
-* **[coreyhaines31/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Improve conversion rates on any marketing page or form, including homepages, landing pages, and contact forms
-* **[coreyhaines31/ads](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Create and optimize paid campaigns on Google, Meta, LinkedIn, and more
-* **[coreyhaines31/paywalls](https://github.com/coreyhaines31/marketingskills/tree/main/skills/paywalls) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Design and optimize upgrade screens, paywalls, and upsell modals
-* **[coreyhaines31/popups](https://github.com/coreyhaines31/marketingskills/tree/main/skills/popups) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Create and optimize popups, modals, and slide-ins for conversions
-* **[coreyhaines31/pricing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Define pricing, packaging, and monetization strategy for SaaS products
-* **[coreyhaines31/product-marketing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Create and maintain a product marketing context document for consistent messaging
-* **[coreyhaines31/programmatic-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Build SEO-driven page templates for large-scale content generation
-* **[coreyhaines31/referrals](https://github.com/coreyhaines31/marketingskills/tree/main/skills/referrals) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Design and optimize referral, affiliate, and word-of-mouth programs
-* **[coreyhaines31/revops](https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Streamline revenue operations, lead lifecycle, and marketing-to-sales handoff
-* **[coreyhaines31/sales-enablement](https://github.com/coreyhaines31/marketingskills/tree/main/skills/sales-enablement) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Create pitch decks, one-pagers, objection handling docs, and demo scripts
-* **[coreyhaines31/schema](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Add and optimize schema markup and structured data for better SEO
-* **[coreyhaines31/seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Audit and diagnose technical and on-page SEO issues on a site
-* **[coreyhaines31/signup](https://github.com/coreyhaines31/marketingskills/tree/main/skills/signup) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Optimize signup, registration, and trial activation flows for higher conversion
-* **[coreyhaines31/site-architecture](https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Plan and restructure page hierarchy, navigation, and URL structure
-* **[coreyhaines31/social](https://github.com/coreyhaines31/marketingskills/tree/main/skills/social) ⭐ 63,813 | 🐛 97 | 🌐 JavaScript | 📅 2026-12-01** - Create and schedule social media content for LinkedIn, Twitter/X, and Instagram
+* **[coreyhaines31/ab-testing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Plan and implement A/B tests or experiments for any digital experience
+* **[coreyhaines31/ad-creative](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Generate and iterate ad creative including headlines, descriptions, and primary text
+* **[coreyhaines31/ai-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Optimize content to appear in AI-generated answers and LLM search results
+* **[coreyhaines31/analytics](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Set up and audit analytics tracking and measurement pipelines
+* **[coreyhaines31/churn-prevention](https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Build cancellation flows, save offers, and recover failed payments
+* **[coreyhaines31/cold-email](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Write B2B cold emails and follow-up sequences that convert
+* **[coreyhaines31/competitors](https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitors) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Build competitor comparison and alternative landing pages for SEO
+* **[coreyhaines31/content-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Plan content strategy and decide what topics and formats to prioritize
+* **[coreyhaines31/copy-editing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Edit and improve existing marketing copy for clarity and impact
+* **[coreyhaines31/copywriting](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Write and rewrite marketing copy for landing pages, homepages, and ads
+* **[coreyhaines31/emails](https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Build email sequences, drip campaigns, and lifecycle email flows
+* **[coreyhaines31/free-tools](https://github.com/coreyhaines31/marketingskills/tree/main/skills/free-tools) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Plan and build free tools for lead generation and SEO value
+* **[coreyhaines31/launch](https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Plan product launches, feature announcements, and go-to-market strategies
+* **[coreyhaines31/marketing-ideas](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-ideas) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Generate marketing strategies and campaign ideas for SaaS products
+* **[coreyhaines31/marketing-psychology](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Apply psychological principles and behavioral science to copy and design
+* **[coreyhaines31/onboarding](https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Optimize post-signup onboarding and user activation to improve time-to-value
+* **[coreyhaines31/cro](https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Improve conversion rates on any marketing page or form, including homepages, landing pages, and contact forms
+* **[coreyhaines31/ads](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Create and optimize paid campaigns on Google, Meta, LinkedIn, and more
+* **[coreyhaines31/paywalls](https://github.com/coreyhaines31/marketingskills/tree/main/skills/paywalls) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Design and optimize upgrade screens, paywalls, and upsell modals
+* **[coreyhaines31/popups](https://github.com/coreyhaines31/marketingskills/tree/main/skills/popups) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Create and optimize popups, modals, and slide-ins for conversions
+* **[coreyhaines31/pricing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Define pricing, packaging, and monetization strategy for SaaS products
+* **[coreyhaines31/product-marketing](https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Create and maintain a product marketing context document for consistent messaging
+* **[coreyhaines31/programmatic-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Build SEO-driven page templates for large-scale content generation
+* **[coreyhaines31/referrals](https://github.com/coreyhaines31/marketingskills/tree/main/skills/referrals) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Design and optimize referral, affiliate, and word-of-mouth programs
+* **[coreyhaines31/revops](https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Streamline revenue operations, lead lifecycle, and marketing-to-sales handoff
+* **[coreyhaines31/sales-enablement](https://github.com/coreyhaines31/marketingskills/tree/main/skills/sales-enablement) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Create pitch decks, one-pagers, objection handling docs, and demo scripts
+* **[coreyhaines31/schema](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Add and optimize schema markup and structured data for better SEO
+* **[coreyhaines31/seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Audit and diagnose technical and on-page SEO issues on a site
+* **[coreyhaines31/signup](https://github.com/coreyhaines31/marketingskills/tree/main/skills/signup) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Optimize signup, registration, and trial activation flows for higher conversion
+* **[coreyhaines31/site-architecture](https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Plan and restructure page hierarchy, navigation, and URL structure
+* **[coreyhaines31/social](https://github.com/coreyhaines31/marketingskills/tree/main/skills/social) ⭐ 64,060 | 🐛 103 | 🌐 JavaScript | 📅 2026-12-03** - Create and schedule social media content for LinkedIn, Twitter/X, and Instagram
 
 </details>
 
@@ -1126,58 +1126,58 @@ Official skills from the Flutter team covering layouts, state, navigation, nativ
 
 **Component Skills**
 
-* **[deanpeters/acquisition-channel-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/acquisition-channel-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Evaluate channels using unit economics and recommend scale/test/kill decisions
-* **[deanpeters/ai-shaped-readiness-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/ai-shaped-readiness-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Assess automation vs. redesign opportunities across five competencies
-* **[deanpeters/altitude-horizon-framework](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/altitude-horizon-framework) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Navigate the PM→Director mindset shift covering scope, time horizons, and failure modes
-* **[deanpeters/business-health-diagnostic](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/business-health-diagnostic) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Diagnose SaaS health, identify red flags, and prioritize recovery actions
-* **[deanpeters/company-research](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/company-research) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Deep-dive competitor or company analysis
-* **[deanpeters/customer-journey-map](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-map) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Map customer experience across touchpoints using the NNGroup framework
-* **[deanpeters/eol-message](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/eol-message) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Communicate product or feature deprecation gracefully
-* **[deanpeters/epic-hypothesis](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Turn initiatives into testable hypotheses with measurable success metrics
-* **[deanpeters/finance-metrics-quickref](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-metrics-quickref) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Reference guide for 32+ SaaS finance metrics with formulas and benchmarks
-* **[deanpeters/jobs-to-be-done](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/jobs-to-be-done) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Understand customer objectives using the JTBD framework
-* **[deanpeters/pestel-analysis](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pestel-analysis) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Analyze external factors across Political, Economic, Social, Tech, Environmental, and Legal dimensions
-* **[deanpeters/pol-probe](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Define lightweight validation experiments to test hypotheses
-* **[deanpeters/positioning-statement](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-statement) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Define target audience, problem solved, and differentiation using Geoffrey Moore's framework
-* **[deanpeters/press-release](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/press-release) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Clarify product vision with a future press release using Amazon's Working Backwards method
-* **[deanpeters/problem-statement](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-statement) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Frame customer problems with evidence before jumping to solutions
-* **[deanpeters/proto-persona](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/proto-persona) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Create hypothesis-driven personas before conducting full research
-* **[deanpeters/recommendation-canvas](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/recommendation-canvas) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Document AI-powered product recommendations
-* **[deanpeters/saas-economics-efficiency-metrics](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/saas-economics-efficiency-metrics) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Calculate unit economics and capital efficiency including CAC, LTV, payback, and Rule of 40
-* **[deanpeters/saas-revenue-growth-metrics](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/saas-revenue-growth-metrics) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Track revenue, retention, and growth metrics including MRR/ARR, churn, NRR, and expansion
-* **[deanpeters/storyboard](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/storyboard) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Visualize user journeys with 6-frame narrative storyboards
-* **[deanpeters/user-story](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Write user stories with acceptance criteria using Mike Cohn and Gherkin formats
-* **[deanpeters/user-story-mapping](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story-mapping) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Organize stories by user workflow using Jeff Patton's story mapping approach
-* **[deanpeters/user-story-splitting](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story-splitting) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Break down large stories using 8 proven splitting patterns
+* **[deanpeters/acquisition-channel-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/acquisition-channel-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Evaluate channels using unit economics and recommend scale/test/kill decisions
+* **[deanpeters/ai-shaped-readiness-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/ai-shaped-readiness-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Assess automation vs. redesign opportunities across five competencies
+* **[deanpeters/altitude-horizon-framework](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/altitude-horizon-framework) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Navigate the PM→Director mindset shift covering scope, time horizons, and failure modes
+* **[deanpeters/business-health-diagnostic](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/business-health-diagnostic) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Diagnose SaaS health, identify red flags, and prioritize recovery actions
+* **[deanpeters/company-research](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/company-research) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Deep-dive competitor or company analysis
+* **[deanpeters/customer-journey-map](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-map) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Map customer experience across touchpoints using the NNGroup framework
+* **[deanpeters/eol-message](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/eol-message) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Communicate product or feature deprecation gracefully
+* **[deanpeters/epic-hypothesis](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Turn initiatives into testable hypotheses with measurable success metrics
+* **[deanpeters/finance-metrics-quickref](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-metrics-quickref) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Reference guide for 32+ SaaS finance metrics with formulas and benchmarks
+* **[deanpeters/jobs-to-be-done](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/jobs-to-be-done) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Understand customer objectives using the JTBD framework
+* **[deanpeters/pestel-analysis](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pestel-analysis) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Analyze external factors across Political, Economic, Social, Tech, Environmental, and Legal dimensions
+* **[deanpeters/pol-probe](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Define lightweight validation experiments to test hypotheses
+* **[deanpeters/positioning-statement](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-statement) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Define target audience, problem solved, and differentiation using Geoffrey Moore's framework
+* **[deanpeters/press-release](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/press-release) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Clarify product vision with a future press release using Amazon's Working Backwards method
+* **[deanpeters/problem-statement](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-statement) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Frame customer problems with evidence before jumping to solutions
+* **[deanpeters/proto-persona](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/proto-persona) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Create hypothesis-driven personas before conducting full research
+* **[deanpeters/recommendation-canvas](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/recommendation-canvas) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Document AI-powered product recommendations
+* **[deanpeters/saas-economics-efficiency-metrics](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/saas-economics-efficiency-metrics) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Calculate unit economics and capital efficiency including CAC, LTV, payback, and Rule of 40
+* **[deanpeters/saas-revenue-growth-metrics](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/saas-revenue-growth-metrics) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Track revenue, retention, and growth metrics including MRR/ARR, churn, NRR, and expansion
+* **[deanpeters/storyboard](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/storyboard) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Visualize user journeys with 6-frame narrative storyboards
+* **[deanpeters/user-story](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Write user stories with acceptance criteria using Mike Cohn and Gherkin formats
+* **[deanpeters/user-story-mapping](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story-mapping) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Organize stories by user workflow using Jeff Patton's story mapping approach
+* **[deanpeters/user-story-splitting](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story-splitting) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Break down large stories using 8 proven splitting patterns
 
 **Interactive Skills**
 
-* **[deanpeters/context-engineering-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/context-engineering-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Diagnose context stuffing vs. engineering and guide memory and retrieval design
-* **[deanpeters/customer-journey-mapping-workshop](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Guide journey mapping sessions with pain point identification
-* **[deanpeters/director-readiness-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/director-readiness-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Coach the PM→Director transition across four key situations
-* **[deanpeters/discovery-interview-prep](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Plan customer interviews using Mom Test style based on research goals
-* **[deanpeters/epic-breakdown-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-breakdown-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Split epics into stories using Richard Lawrence's 9 splitting patterns
-* **[deanpeters/feature-investment-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/feature-investment-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Evaluate features using ROI and strategic value scoring
-* **[deanpeters/finance-based-pricing-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-based-pricing-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Evaluate pricing changes using financial impact analysis
-* **[deanpeters/lean-ux-canvas](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/lean-ux-canvas) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Set up hypothesis-driven planning using Jeff Gothelf's Lean UX Canvas v2
-* **[deanpeters/opportunity-solution-tree](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/opportunity-solution-tree) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Generate opportunities and solutions and recommend proof-of-concept tests
-* **[deanpeters/pol-probe-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Recommend prototype type: Feasibility, Task-Focused, Narrative, Synthetic, or Vibe
-* **[deanpeters/positioning-workshop](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-workshop) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Guide positioning definition with adaptive discovery questions
-* **[deanpeters/prioritization-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prioritization-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Recommend the right prioritization framework (RICE, ICE, Kano, etc.) for your situation
-* **[deanpeters/problem-framing-canvas](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-framing-canvas) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Lead through MITRE Problem Framing: Look Inward, Outward, and Reframe
-* **[deanpeters/tam-sam-som-calculator](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/tam-sam-som-calculator) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Project market size with real-world data and citations
-* **[deanpeters/user-story-mapping-workshop](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story-mapping-workshop) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Walk through creating story maps with backbone and release slices
-* **[deanpeters/vp-cpo-readiness-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/vp-cpo-readiness-advisor) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Coach the Director→VP/CPO transition including a CEO interview framework
-* **[deanpeters/workshop-facilitation](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/workshop-facilitation) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Add step-by-step facilitation with numbered recommendations to any workshop
+* **[deanpeters/context-engineering-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/context-engineering-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Diagnose context stuffing vs. engineering and guide memory and retrieval design
+* **[deanpeters/customer-journey-mapping-workshop](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Guide journey mapping sessions with pain point identification
+* **[deanpeters/director-readiness-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/director-readiness-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Coach the PM→Director transition across four key situations
+* **[deanpeters/discovery-interview-prep](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Plan customer interviews using Mom Test style based on research goals
+* **[deanpeters/epic-breakdown-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-breakdown-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Split epics into stories using Richard Lawrence's 9 splitting patterns
+* **[deanpeters/feature-investment-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/feature-investment-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Evaluate features using ROI and strategic value scoring
+* **[deanpeters/finance-based-pricing-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-based-pricing-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Evaluate pricing changes using financial impact analysis
+* **[deanpeters/lean-ux-canvas](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/lean-ux-canvas) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Set up hypothesis-driven planning using Jeff Gothelf's Lean UX Canvas v2
+* **[deanpeters/opportunity-solution-tree](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/opportunity-solution-tree) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Generate opportunities and solutions and recommend proof-of-concept tests
+* **[deanpeters/pol-probe-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Recommend prototype type: Feasibility, Task-Focused, Narrative, Synthetic, or Vibe
+* **[deanpeters/positioning-workshop](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-workshop) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Guide positioning definition with adaptive discovery questions
+* **[deanpeters/prioritization-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prioritization-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Recommend the right prioritization framework (RICE, ICE, Kano, etc.) for your situation
+* **[deanpeters/problem-framing-canvas](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-framing-canvas) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Lead through MITRE Problem Framing: Look Inward, Outward, and Reframe
+* **[deanpeters/tam-sam-som-calculator](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/tam-sam-som-calculator) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Project market size with real-world data and citations
+* **[deanpeters/user-story-mapping-workshop](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/user-story-mapping-workshop) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Walk through creating story maps with backbone and release slices
+* **[deanpeters/vp-cpo-readiness-advisor](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/vp-cpo-readiness-advisor) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Coach the Director→VP/CPO transition including a CEO interview framework
+* **[deanpeters/workshop-facilitation](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/workshop-facilitation) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Add step-by-step facilitation with numbered recommendations to any workshop
 
 **Workflow Skills**
 
-* **[deanpeters/discovery-process](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-process) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Full discovery cycle: frame problem → research → synthesize → validate (3-4 weeks)
-* **[deanpeters/executive-onboarding-playbook](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/executive-onboarding-playbook) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - 30-60-90 day diagnostic playbook for VP/CPO onboarding transitions
-* **[deanpeters/prd-development](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Structured PRD process: problem → personas → solution → metrics → stories (2-4 days)
-* **[deanpeters/product-strategy-session](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)
-* **[deanpeters/roadmap-planning](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Strategic roadmap process: inputs → epics → prioritize → sequence → communicate (1-2 weeks)
-* **[deanpeters/skill-authoring-workflow](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/skill-authoring-workflow) ⭐ 8,215 | 🐛 2 | 🌐 Python | 📅 2026-11-13** - Meta workflow for authoring skills: choose path → validate → update docs → package
+* **[deanpeters/discovery-process](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-process) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Full discovery cycle: frame problem → research → synthesize → validate (3-4 weeks)
+* **[deanpeters/executive-onboarding-playbook](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/executive-onboarding-playbook) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - 30-60-90 day diagnostic playbook for VP/CPO onboarding transitions
+* **[deanpeters/prd-development](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Structured PRD process: problem → personas → solution → metrics → stories (2-4 days)
+* **[deanpeters/product-strategy-session](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)
+* **[deanpeters/roadmap-planning](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Strategic roadmap process: inputs → epics → prioritize → sequence → communicate (1-2 weeks)
+* **[deanpeters/skill-authoring-workflow](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/skill-authoring-workflow) ⭐ 8,229 | 🐛 3 | 🌐 Python | 📅 2026-11-13** - Meta workflow for authoring skills: choose path → validate → update docs → package
 
 </details>
 
@@ -1188,92 +1188,92 @@ Official skills from the Flutter team covering layouts, state, navigation, nativ
 
 **Data Analytics**
 
-* **[phuryn/ab-test-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/ab-test-analysis) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Analyze A/B test results with statistical significance and recommendations
-* **[phuryn/cohort-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/cohort-analysis) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Cohort retention curves, feature adoption, and segment insights
-* **[phuryn/sql-queries](https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/sql-queries) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate SQL queries from natural language across major dialects
+* **[phuryn/ab-test-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/ab-test-analysis) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Analyze A/B test results with statistical significance and recommendations
+* **[phuryn/cohort-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/cohort-analysis) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Cohort retention curves, feature adoption, and segment insights
+* **[phuryn/sql-queries](https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/sql-queries) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate SQL queries from natural language across major dialects
 
 **Execution**
 
-* **[phuryn/brainstorm-okrs](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm team OKRs aligned with company objectives
-* **[phuryn/create-prd](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create a PRD with 8-section template covering problem to release
-* **[phuryn/dummy-dataset](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/dummy-dataset) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate realistic dummy datasets in CSV, JSON, or SQL
-* **[phuryn/job-stories](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/job-stories) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create job stories with acceptance criteria in JTBD format
-* **[phuryn/outcome-roadmap](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Transform output roadmaps into outcome-focused strategic plans
-* **[phuryn/pre-mortem](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Run pre-mortem risk analysis on PRDs and launch plans
-* **[phuryn/prioritization-frameworks](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/prioritization-frameworks) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Reference guide to 9 prioritization frameworks with templates
-* **[phuryn/release-notes](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/release-notes) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate user-facing release notes from tickets or changelogs
-* **[phuryn/retro](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Facilitate structured sprint retrospectives with action items
-* **[phuryn/sprint-plan](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/sprint-plan) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Plan sprints with capacity, story selection, and risk mapping
-* **[phuryn/stakeholder-map](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Build stakeholder maps with power/interest grid and comms plan
-* **[phuryn/summarize-meeting](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Summarize meeting transcripts into structured notes and actions
-* **[phuryn/test-scenarios](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/test-scenarios) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create comprehensive test scenarios from user stories
-* **[phuryn/user-stories](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create INVEST-compliant user stories with 3 C's structure
-* **[phuryn/wwas](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/wwas) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create backlog items in Why-What-Acceptance format
+* **[phuryn/brainstorm-okrs](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/brainstorm-okrs) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm team OKRs aligned with company objectives
+* **[phuryn/create-prd](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create a PRD with 8-section template covering problem to release
+* **[phuryn/dummy-dataset](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/dummy-dataset) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate realistic dummy datasets in CSV, JSON, or SQL
+* **[phuryn/job-stories](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/job-stories) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create job stories with acceptance criteria in JTBD format
+* **[phuryn/outcome-roadmap](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Transform output roadmaps into outcome-focused strategic plans
+* **[phuryn/pre-mortem](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Run pre-mortem risk analysis on PRDs and launch plans
+* **[phuryn/prioritization-frameworks](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/prioritization-frameworks) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Reference guide to 9 prioritization frameworks with templates
+* **[phuryn/release-notes](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/release-notes) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate user-facing release notes from tickets or changelogs
+* **[phuryn/retro](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Facilitate structured sprint retrospectives with action items
+* **[phuryn/sprint-plan](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/sprint-plan) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Plan sprints with capacity, story selection, and risk mapping
+* **[phuryn/stakeholder-map](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Build stakeholder maps with power/interest grid and comms plan
+* **[phuryn/summarize-meeting](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Summarize meeting transcripts into structured notes and actions
+* **[phuryn/test-scenarios](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/test-scenarios) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create comprehensive test scenarios from user stories
+* **[phuryn/user-stories](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create INVEST-compliant user stories with 3 C's structure
+* **[phuryn/wwas](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/wwas) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create backlog items in Why-What-Acceptance format
 
 **Go-to-Market**
 
-* **[phuryn/beachhead-segment](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/beachhead-segment) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify the first beachhead market segment for product launch
-* **[phuryn/competitive-battlecard](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/competitive-battlecard) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create sales-ready battlecards against specific competitors
-* **[phuryn/growth-loops](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/growth-loops) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify growth loops across 5 flywheel types for traction
-* **[phuryn/gtm-motions](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-motions) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify best GTM motions across 7 types including PLG and ABM
-* **[phuryn/gtm-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-strategy) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create GTM strategy with channels, messaging, and launch timeline
-* **[phuryn/ideal-customer-profile](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/ideal-customer-profile) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify ICP with demographics, behaviors, and JTBD
+* **[phuryn/beachhead-segment](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/beachhead-segment) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify the first beachhead market segment for product launch
+* **[phuryn/competitive-battlecard](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/competitive-battlecard) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create sales-ready battlecards against specific competitors
+* **[phuryn/growth-loops](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/growth-loops) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify growth loops across 5 flywheel types for traction
+* **[phuryn/gtm-motions](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-motions) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify best GTM motions across 7 types including PLG and ABM
+* **[phuryn/gtm-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-strategy) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create GTM strategy with channels, messaging, and launch timeline
+* **[phuryn/ideal-customer-profile](https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/ideal-customer-profile) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify ICP with demographics, behaviors, and JTBD
 
 **Market Research**
 
-* **[phuryn/competitor-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/competitor-analysis) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Analyze competitors with strengths, weaknesses, and differentiation
-* **[phuryn/customer-journey-map](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/customer-journey-map) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Map customer journeys with touchpoints, emotions, and opportunities
-* **[phuryn/market-segments](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-segments) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify 3-5 customer segments with JTBD and product fit
-* **[phuryn/market-sizing](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Estimate TAM, SAM, SOM with top-down and bottom-up approaches
-* **[phuryn/sentiment-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/sentiment-analysis) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Analyze user feedback with sentiment scores and JTBD insights
-* **[phuryn/user-personas](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-personas) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create 3 user personas with JTBD, pains, and gains
-* **[phuryn/user-segmentation](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-segmentation) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Segment users by behavior, JTBD, and needs from feedback data
+* **[phuryn/competitor-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/competitor-analysis) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Analyze competitors with strengths, weaknesses, and differentiation
+* **[phuryn/customer-journey-map](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/customer-journey-map) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Map customer journeys with touchpoints, emotions, and opportunities
+* **[phuryn/market-segments](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-segments) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify 3-5 customer segments with JTBD and product fit
+* **[phuryn/market-sizing](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Estimate TAM, SAM, SOM with top-down and bottom-up approaches
+* **[phuryn/sentiment-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/sentiment-analysis) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Analyze user feedback with sentiment scores and JTBD insights
+* **[phuryn/user-personas](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-personas) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create 3 user personas with JTBD, pains, and gains
+* **[phuryn/user-segmentation](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-segmentation) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Segment users by behavior, JTBD, and needs from feedback data
 
 **Marketing & Growth**
 
-* **[phuryn/marketing-ideas](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/marketing-ideas) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate 5 creative, cost-effective marketing ideas with rationale
-* **[phuryn/north-star-metric](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/north-star-metric) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Define North Star Metric and input metrics constellation
-* **[phuryn/positioning-ideas](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/positioning-ideas) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm positioning ideas differentiated from competitors
-* **[phuryn/product-name](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/product-name) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm 5 memorable product names aligned to brand values
-* **[phuryn/value-prop-statements](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/value-prop-statements) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate value prop statements for marketing, sales, and onboarding
+* **[phuryn/marketing-ideas](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/marketing-ideas) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate 5 creative, cost-effective marketing ideas with rationale
+* **[phuryn/north-star-metric](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/north-star-metric) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Define North Star Metric and input metrics constellation
+* **[phuryn/positioning-ideas](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/positioning-ideas) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm positioning ideas differentiated from competitors
+* **[phuryn/product-name](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/product-name) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm 5 memorable product names aligned to brand values
+* **[phuryn/value-prop-statements](https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/value-prop-statements) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate value prop statements for marketing, sales, and onboarding
 
 **Product Discovery**
 
-* **[phuryn/analyze-feature-requests](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/analyze-feature-requests) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Prioritize feature requests by theme, impact, effort, and risk
-* **[phuryn/brainstorm-experiments-existing](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-experiments-existing) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Design experiments to test assumptions for existing products
-* **[phuryn/brainstorm-experiments-new](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-experiments-new) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Design lean pretotypes for new product validation
-* **[phuryn/brainstorm-ideas-existing](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-ideas-existing) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm product ideas from PM, Designer, Engineer perspectives
-* **[phuryn/brainstorm-ideas-new](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-ideas-new) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm feature ideas for new products in early discovery
-* **[phuryn/identify-assumptions-existing](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-existing) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify risky assumptions across Value, Usability, Viability, Feasibility
-* **[phuryn/identify-assumptions-new](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-new) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify risky assumptions for new products across 8 risk categories
-* **[phuryn/interview-script](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/interview-script) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create structured customer interview scripts with JTBD probing
-* **[phuryn/metrics-dashboard](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/metrics-dashboard) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Define product metrics dashboard with sources and alert thresholds
-* **[phuryn/opportunity-solution-tree](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/opportunity-solution-tree) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Build Opportunity Solution Trees based on Teresa Torres' method
-* **[phuryn/prioritize-assumptions](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-assumptions) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Prioritize assumptions with Impact × Risk matrix and experiments
-* **[phuryn/prioritize-features](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-features) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Prioritize backlog by impact, effort, risk, and strategic alignment
-* **[phuryn/summarize-interview](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/summarize-interview) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Summarize interview transcripts with JTBD and action items
+* **[phuryn/analyze-feature-requests](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/analyze-feature-requests) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Prioritize feature requests by theme, impact, effort, and risk
+* **[phuryn/brainstorm-experiments-existing](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-experiments-existing) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Design experiments to test assumptions for existing products
+* **[phuryn/brainstorm-experiments-new](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-experiments-new) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Design lean pretotypes for new product validation
+* **[phuryn/brainstorm-ideas-existing](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-ideas-existing) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm product ideas from PM, Designer, Engineer perspectives
+* **[phuryn/brainstorm-ideas-new](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/brainstorm-ideas-new) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm feature ideas for new products in early discovery
+* **[phuryn/identify-assumptions-existing](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-existing) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify risky assumptions across Value, Usability, Viability, Feasibility
+* **[phuryn/identify-assumptions-new](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-new) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify risky assumptions for new products across 8 risk categories
+* **[phuryn/interview-script](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/interview-script) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create structured customer interview scripts with JTBD probing
+* **[phuryn/metrics-dashboard](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/metrics-dashboard) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Define product metrics dashboard with sources and alert thresholds
+* **[phuryn/opportunity-solution-tree](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/opportunity-solution-tree) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Build Opportunity Solution Trees based on Teresa Torres' method
+* **[phuryn/prioritize-assumptions](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-assumptions) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Prioritize assumptions with Impact × Risk matrix and experiments
+* **[phuryn/prioritize-features](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-features) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Prioritize backlog by impact, effort, risk, and strategic alignment
+* **[phuryn/summarize-interview](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/summarize-interview) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Summarize interview transcripts with JTBD and action items
 
 **Product Strategy**
 
-* **[phuryn/ansoff-matrix](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/ansoff-matrix) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Ansoff Matrix analysis across 4 growth strategy quadrants
-* **[phuryn/business-model](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/business-model) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate Business Model Canvas with all 9 building blocks
-* **[phuryn/lean-canvas](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/lean-canvas) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate Lean Canvas with problem, solution, UVP, and metrics
-* **[phuryn/monetization-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/monetization-strategy) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm 3-5 monetization strategies with validation experiments
-* **[phuryn/pestle-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pestle-analysis) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - PESTLE analysis across Political, Economic, Social, Tech, Legal, Environmental
-* **[phuryn/porters-five-forces](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/porters-five-forces) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Porter's Five Forces competitive analysis with strategic insights
-* **[phuryn/pricing-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pricing-strategy) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Design pricing strategies with competitive analysis and WTP estimation
-* **[phuryn/product-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Create product strategy using 9-section Product Strategy Canvas
-* **[phuryn/product-vision](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-vision) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Brainstorm inspiring, achievable product vision statements
-* **[phuryn/startup-canvas](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/startup-canvas) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Generate Startup Canvas combining Product Strategy and Business Model
-* **[phuryn/swot-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/swot-analysis) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - SWOT analysis with actionable recommendations per quadrant
-* **[phuryn/value-proposition](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/value-proposition) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Design value propositions using 6-part JTBD template
+* **[phuryn/ansoff-matrix](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/ansoff-matrix) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Ansoff Matrix analysis across 4 growth strategy quadrants
+* **[phuryn/business-model](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/business-model) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate Business Model Canvas with all 9 building blocks
+* **[phuryn/lean-canvas](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/lean-canvas) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate Lean Canvas with problem, solution, UVP, and metrics
+* **[phuryn/monetization-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/monetization-strategy) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm 3-5 monetization strategies with validation experiments
+* **[phuryn/pestle-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pestle-analysis) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - PESTLE analysis across Political, Economic, Social, Tech, Legal, Environmental
+* **[phuryn/porters-five-forces](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/porters-five-forces) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Porter's Five Forces competitive analysis with strategic insights
+* **[phuryn/pricing-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pricing-strategy) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Design pricing strategies with competitive analysis and WTP estimation
+* **[phuryn/product-strategy](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Create product strategy using 9-section Product Strategy Canvas
+* **[phuryn/product-vision](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-vision) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Brainstorm inspiring, achievable product vision statements
+* **[phuryn/startup-canvas](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/startup-canvas) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Generate Startup Canvas combining Product Strategy and Business Model
+* **[phuryn/swot-analysis](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/swot-analysis) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - SWOT analysis with actionable recommendations per quadrant
+* **[phuryn/value-proposition](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/value-proposition) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Design value propositions using 6-part JTBD template
 
 **Toolkit**
 
-* **[phuryn/draft-nda](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/draft-nda) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Draft NDAs covering information types, jurisdiction, and clauses
-* **[phuryn/grammar-check](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/grammar-check) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Identify grammar and flow errors with targeted fix suggestions
-* **[phuryn/privacy-policy](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/privacy-policy) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - Draft privacy policies with GDPR compliance considerations
-* **[phuryn/review-resume](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/review-resume) ⭐ 28,439 | 🐛 52 | 📅 2026-11-08** - PM resume review against 10 best practices including XYZ+S formula
+* **[phuryn/draft-nda](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/draft-nda) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Draft NDAs covering information types, jurisdiction, and clauses
+* **[phuryn/grammar-check](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/grammar-check) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Identify grammar and flow errors with targeted fix suggestions
+* **[phuryn/privacy-policy](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/privacy-policy) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - Draft privacy policies with GDPR compliance considerations
+* **[phuryn/review-resume](https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/review-resume) ⭐ 28,481 | 🐛 52 | 📅 2026-11-08** - PM resume review against 10 best practices including XYZ+S formula
 
 </details>
 
@@ -1366,7 +1366,7 @@ Official GSAP animation skills covering the full GreenSock ecosystem — core AP
 
 Official skills from Notion's repositories — workspace-aware skills for capturing knowledge, preparing meetings, researching, and turning specs into tasks.
 
-**From [notion-cookbook](https://github.com/makenotion/notion-cookbook/tree/main/skills/claude) ⭐ 241 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-01:**
+**From [notion-cookbook](https://github.com/makenotion/notion-cookbook/tree/main/skills/claude) ⭐ 242 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-01:**
 
 * **[makenotion/knowledge-capture](https://officialskills.sh/makenotion/skills/knowledge-capture)** - Transform conversations into structured Notion documentation pages with proper organization and linking
 * **[makenotion/meeting-intelligence](https://officialskills.sh/makenotion/skills/meeting-intelligence)** - Prepare meeting materials by gathering Notion context and creating pre-reads and agendas
@@ -1387,11 +1387,11 @@ Official skills from Notion's repositories — workspace-aware skills for captur
 
 Official Resend skills to send and receive emails, build email templates and power your agent with email expertise.
 
-* **[resend/resend](https://github.com/resend/resend-skills/tree/main/skills/resend) ⭐ 220 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01** - Send and manage emails via the Resend API
-* **[resend/react-email](https://github.com/resend/resend-skills/tree/main/skills/react-email) ⭐ 220 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01** - Build emails with React Email components
-* **[resend/email-best-practices](https://github.com/resend/resend-skills/tree/main/skills/email-best-practices) ⭐ 220 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01** - Email deliverability and design best practices
-* **[resend/agent-email-inbox](https://github.com/resend/resend-skills/tree/main/skills/agent-email-inbox) ⭐ 220 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01** - AI agent email inbox management
-* **[resend/resend-cli](https://github.com/resend/resend-skills/tree/main/skills/resend-cli) ⭐ 220 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01** - Resend CLI commands and workflows
+* **[resend/resend](https://github.com/resend/resend-skills/tree/main/skills/resend) ⭐ 220 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-01** - Send and manage emails via the Resend API
+* **[resend/react-email](https://github.com/resend/resend-skills/tree/main/skills/react-email) ⭐ 220 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-01** - Build emails with React Email components
+* **[resend/email-best-practices](https://github.com/resend/resend-skills/tree/main/skills/email-best-practices) ⭐ 220 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-01** - Email deliverability and design best practices
+* **[resend/agent-email-inbox](https://github.com/resend/resend-skills/tree/main/skills/agent-email-inbox) ⭐ 220 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-01** - AI agent email inbox management
+* **[resend/resend-cli](https://github.com/resend/resend-skills/tree/main/skills/resend-cli) ⭐ 220 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-01** - Resend CLI commands and workflows
 
 </details>
 
@@ -1427,7 +1427,7 @@ Official MongoDB Agent Skills for agentic workflows — connection management, s
 <details>
 <summary><h3 style="display:inline">Skills by Redis</h3></summary>
 
-* **[redis/redis-core](https://github.com/redis/agent-skills/tree/main/skills/redis-core) ⭐ 177 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-05** - Redis development best practices — data structures, query engine, vector search, caching, and performance optimization.
+* **[redis/redis-core](https://github.com/redis/agent-skills/tree/main/skills/redis-core) ⭐ 178 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-05** - Redis development best practices — data structures, query engine, vector search, caching, and performance optimization.
 
 </details>
 
@@ -1436,7 +1436,7 @@ Official MongoDB Agent Skills for agentic workflows — connection management, s
 
 Official skills published by NVIDIA for its AI, accelerated computing, robotics, simulation, and developer platforms. NVIDIA updates and reorganizes this catalog frequently, so this list links to the maintained source instead of duplicating a snapshot.
 
-* **[Browse NVIDIA's official Agent Skills catalog](https://github.com/NVIDIA/skills/tree/main/skills) ⭐ 4,280 | 🐛 22 | 🌐 Python | 📅 2026-12-01** - View the current collection directly in NVIDIA's repository.
+* **[Browse NVIDIA's official Agent Skills catalog](https://github.com/NVIDIA/skills/tree/main/skills) ⭐ 4,313 | 🐛 25 | 🌐 Python | 📅 2026-12-03** - View the current collection directly in NVIDIA's repository.
 
 </details>
 
@@ -1445,25 +1445,25 @@ Official skills published by NVIDIA for its AI, accelerated computing, robotics,
 
 Official Google Cloud skills covering Firebase, BigQuery, Cloud Run, GKE, AlloyDB, Cloud SQL, Gemini Enterprise Agent Platform, networking observability, and the Well-Architected Framework. 19 skills.
 
-* **[google/cloud/agent-platform-skill-registry](https://github.com/google/skills/tree/main/skills/cloud/agent-platform-skill-registry) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills.
-* **[google/cloud/alloydb-basics](https://github.com/google/skills/tree/main/skills/cloud/alloydb-basics) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB model context protocol (MCP) tools for automated database operations.
-* **[google/cloud/bigquery-basics](https://github.com/google/skills/tree/main/skills/cloud/bigquery-basics) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights.
-* **[google/cloud/cloud-run-basics](https://github.com/google/skills/tree/main/skills/cloud/cloud-run-basics) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Manages Cloud Run services, jobs, and worker pools.
-* **[google/cloud/cloud-sql-basics](https://github.com/google/skills/tree/main/skills/cloud/cloud-sql-basics) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - This file generates or explains Cloud SQL resources.
-* **[google/cloud/firebase-basics](https://github.com/google/skills/tree/main/skills/cloud/firebase-basics) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Use this skill whenever you are working on a project that uses Firebase products or services, especially for mobile or web apps.
-* **[google/cloud/gemini-agents-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-agents-api) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Manages custom Agent resources on Gemini Enterprise Agent Platform.
-* **[google/cloud/gemini-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-api) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK.
-* **[google/cloud/gemini-interactions-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-interactions-api) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Guides the usage of Gemini Interactions API on Gemini Enterprise Agent Platform.
-* **[google/cloud/gke-basics](https://github.com/google/skills/tree/main/skills/cloud/gke-basics) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Plan, create, and configure production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopilot configuration.
-* **[google/cloud/google-cloud-networking-observability](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-networking-observability) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics.
-* **[google/cloud/google-cloud-recipe-auth](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-recipe-auth) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and b...
-* **[google/cloud/google-cloud-recipe-onboarding](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-recipe-onboarding) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Guidance for a developer's first steps on Google Cloud, covering account creation, billing setup, project management, and deploying a first resource.
-* **[google/cloud/google-cloud-waf-cost-optimization](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-cost-optimization) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF).
-* **[google/cloud/google-cloud-waf-operational-excellence](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-operational-excellence) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Generates operations-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Operational Excellence pillar of the Google Cloud Well-Ar...
-* **[google/cloud/google-cloud-waf-performance-optimization](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-performance-optimization) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Generates performance-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Performance Optimization pillar of the Google Cloud Well...
-* **[google/cloud/google-cloud-waf-reliability](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-reliability) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Generates reliability-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework.
-* **[google/cloud/google-cloud-waf-security](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-security) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Generates security-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework (WAF).
-* **[google/cloud/google-cloud-waf-sustainability](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-sustainability) ⭐ 25,400 | 🐛 46 | 🌐 Python | 📅 2026-12-01** - Generates sustainability-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework (WAF).
+* **[google/cloud/agent-platform-skill-registry](https://github.com/google/skills/tree/main/skills/cloud/agent-platform-skill-registry) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills.
+* **[google/cloud/alloydb-basics](https://github.com/google/skills/tree/main/skills/cloud/alloydb-basics) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB model context protocol (MCP) tools for automated database operations.
+* **[google/cloud/bigquery-basics](https://github.com/google/skills/tree/main/skills/cloud/bigquery-basics) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights.
+* **[google/cloud/cloud-run-basics](https://github.com/google/skills/tree/main/skills/cloud/cloud-run-basics) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Manages Cloud Run services, jobs, and worker pools.
+* **[google/cloud/cloud-sql-basics](https://github.com/google/skills/tree/main/skills/cloud/cloud-sql-basics) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - This file generates or explains Cloud SQL resources.
+* **[google/cloud/firebase-basics](https://github.com/google/skills/tree/main/skills/cloud/firebase-basics) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Use this skill whenever you are working on a project that uses Firebase products or services, especially for mobile or web apps.
+* **[google/cloud/gemini-agents-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-agents-api) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Manages custom Agent resources on Gemini Enterprise Agent Platform.
+* **[google/cloud/gemini-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-api) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK.
+* **[google/cloud/gemini-interactions-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-interactions-api) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Guides the usage of Gemini Interactions API on Gemini Enterprise Agent Platform.
+* **[google/cloud/gke-basics](https://github.com/google/skills/tree/main/skills/cloud/gke-basics) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Plan, create, and configure production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopilot configuration.
+* **[google/cloud/google-cloud-networking-observability](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-networking-observability) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics.
+* **[google/cloud/google-cloud-recipe-auth](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-recipe-auth) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and b...
+* **[google/cloud/google-cloud-recipe-onboarding](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-recipe-onboarding) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Guidance for a developer's first steps on Google Cloud, covering account creation, billing setup, project management, and deploying a first resource.
+* **[google/cloud/google-cloud-waf-cost-optimization](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-cost-optimization) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF).
+* **[google/cloud/google-cloud-waf-operational-excellence](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-operational-excellence) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Generates operations-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Operational Excellence pillar of the Google Cloud Well-Ar...
+* **[google/cloud/google-cloud-waf-performance-optimization](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-performance-optimization) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Generates performance-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Performance Optimization pillar of the Google Cloud Well...
+* **[google/cloud/google-cloud-waf-reliability](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-reliability) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Generates reliability-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework.
+* **[google/cloud/google-cloud-waf-security](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-security) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Generates security-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework (WAF).
+* **[google/cloud/google-cloud-waf-sustainability](https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-sustainability) ⭐ 25,499 | 🐛 47 | 🌐 Python | 📅 2026-12-03** - Generates sustainability-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework (WAF).
 
 </details>
 
@@ -1498,7 +1498,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">Vector Databases</h3></summary>
 
-* **[qdrant/skills](https://github.com/qdrant/skills) ⭐ 270 | 🐛 3 | 🌐 Python | 📅 2026-11-30** - Agent skills for Qdrant vector search, covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java
+* **[qdrant/skills](https://github.com/qdrant/skills) ⭐ 270 | 🐛 5 | 🌐 Python | 📅 2026-12-02** - Agent skills for Qdrant vector search, covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java
 * **[zilliztech/milvus-skill](https://github.com/zilliztech/milvus-skill) ⭐ 50 | 🐛 2 | 📅 2026-03-24** - Manage Milvus collections, indexes, vector searches, and RAG workflows
 
 </details>
@@ -1506,84 +1506,84 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">Marketing</h3></summary>
 
-* **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 94,124 | 🐛 326 | 🌐 TypeScript | 📅 2026-12-02** - Write videos as HTML and render them to MP4: launch films, explainers, captions, charts and 450+ ready-made blocks, by HeyGen
-* **[blader/humanizer](https://github.com/blader/humanizer) ⭐ 75,896 | 🐛 14 | 🌐 Python | 📅 2026-11-19** - Remove signs of AI-generated writing from text, making it sound more natural and human
-* **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) ⭐ 33,972 | 🐛 56 | 🌐 Python | 📅 2026-12-01** - Universal SEO skill for comprehensive website analysis and optimization
-* **[dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/social-auto-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Cross-platform publishing CLI and skills for 17 social platforms
-* **[dreammis/alipay-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/alipay-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish video posts to Alipay Life Services
-* **[dreammis/baijiahao-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/baijiahao-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos to Baijiahao
-* **[dreammis/bilibili-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/bilibili-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Upload videos to Bilibili with category selection
-* **[dreammis/dayu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/dayu-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and articles to Dayuhao
-* **[dreammis/douyin-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/douyin-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and image-text posts to Douyin
-* **[dreammis/facebook-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/facebook-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish video and image posts to Facebook profiles
-* **[dreammis/hupu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/hupu-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish video posts to Hupu
-* **[dreammis/instagram-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/instagram-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish Reels, images, and carousels to Instagram
-* **[dreammis/kuaishou-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/kuaishou-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and image-text posts to Kuaishou
-* **[dreammis/meta-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/meta-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Schedule videos and image posts to Facebook Pages
-* **[dreammis/tencent-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/tencent-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish and schedule videos on WeChat Channels
-* **[dreammis/tiktok-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/tiktok-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Upload TikTok videos with the repository's Chrome uploader
-* **[dreammis/weibo-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/weibo-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos to Weibo
-* **[dreammis/xiaohongshu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/xiaohongshu-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and image-text posts to Xiaohongshu
-* **[dreammis/xueqiu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/xueqiu-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish long-form articles to Xueqiu
-* **[dreammis/youtube-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/youtube-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Upload and schedule YouTube videos
-* **[dreammis/zhihu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/zhihu-upload) ⭐ 17,168 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish articles and videos to Zhihu
-* **[ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) ⭐ 8,516 | 🐛 9 | 🌐 Python | 📅 2026-08-26** - Research social outliers, comments, competitors, ads, and trends
-* **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) ⭐ 6,340 | 🐛 1 | 🌐 Python | 📅 2026-12-01** - LinkedIn marketing skills: viral hooks, comment drafting, algorithm audit, humanizer
-* **[nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ⭐ 4,358 | 🐛 5 | 📅 2026-12-01** - SEO, GEO, Google Ads, and Meta Ads skills with live data
-* **[Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,002 | 🐛 7 | 🌐 Python | 📅 2026-11-29** - De-AI writing skill fixing narrative structure before word choice
-* **[aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) ⭐ 3,225 | 🐛 5 | 🌐 Python | 📅 2026-12-01** - 69 marketing skills across SEO/GEO, influencer, paid ads, and email on one shared contract, with 5 benchmark-driven auditor gates (CORE-EEAT, CITE, C³, ROAS, SEND) and keyless data connectors
-* **[appeeky/aso-skills](https://github.com/appeeky/aso-skills) ⭐ 2,354 | 🐛 0 | 🌐 MDX | 📅 2026-12-01** - 30+ App Store Optimization skills for keyword research, metadata optimization, competitor analysis, creative optimization, and mobile growth strategies via Appeeky API
-* **[Illyism/seo-skills](https://github.com/Illyism/seo-skills) ⭐ 2,279 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01** - 17 SEO skills for audits, titles, content, and GEO
-* **[zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ⭐ 2,257 | 🐛 4 | 🌐 Python | 📅 2026-11-26** - Daily radar of new AI names and their search demand
-* **[gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills) ⭐ 1,371 | 🐛 75 | 🌐 JavaScript | 📅 2026-11-28** - 125 growth and GTM skills: ads, content, lead gen, SEO
-* **[indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) ⭐ 996 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - 150-skill engagement methodology — 12-Part Strategy Flow, 25 specialist agents, EU AI Act Article 50 ready (C2PA signing), 6-platform AEO/GEO incl. Google AI Mode
-* **[emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder) ⭐ 967 | 🐛 2 | 🌐 Markdown | 📅 2026-11-03** - Validate ideas, research competitors, price, pitch, and plan launches.
-* **[everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) ⭐ 879 | 🐛 7 | 🌐 Python | 📅 2026-12-01** - Open-source SEO and GEO audits, keyword and SERP research
-* **[wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill) ⭐ 877 | 🐛 6 | 🌐 Python | 📅 2026-01-25** - Publish articles to X/Twitter
-* **[yuwen-cool/yuwen-publish-precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) ⭐ 826 | 🐛 0 | 🌐 Python | 📅 2026-10-08** - Review Chinese social content before publishing, with source-backed corrections
-* **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty) ⭐ 784 | 🐛 119 | 🌐 Python | 📅 2026-12-01** - Turn long videos into captioned vertical clips locally
-* **[ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru) ⭐ 632 | 🐛 7 | 🌐 Python | 📅 2026-11-27** - Removes 64 AI-writing markers from Russian text, with scanner
-* **[gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent) ⭐ 601 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-18** - Schedule social media posts across 28+ platforms programmatically
-* **[AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) ⭐ 564 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-21** - Website URL to 60 fps launch video with music.
-* **[BrianRWagner/ai-marketing-claude-code-skills](https://github.com/BrianRWagner/ai-marketing-claude-code-skills) ⭐ 465 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-14** - 17 marketing frameworks for cold outreach, homepage audit, social cards, and more
-* **[CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) ⭐ 391 | 🐛 1 | 📅 2026-11-12** - 55K-word email marketing guide as an AI skill
+* **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 94,909 | 🐛 317 | 🌐 TypeScript | 📅 2026-12-03** - Write videos as HTML and render them to MP4: launch films, explainers, captions, charts and 450+ ready-made blocks, by HeyGen
+* **[blader/humanizer](https://github.com/blader/humanizer) ⭐ 76,386 | 🐛 15 | 🌐 Python | 📅 2026-11-19** - Remove signs of AI-generated writing from text, making it sound more natural and human
+* **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) ⭐ 34,311 | 🐛 57 | 🌐 Python | 📅 2026-12-01** - Universal SEO skill for comprehensive website analysis and optimization
+* **[dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/social-auto-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Cross-platform publishing CLI and skills for 17 social platforms
+* **[dreammis/alipay-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/alipay-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish video posts to Alipay Life Services
+* **[dreammis/baijiahao-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/baijiahao-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos to Baijiahao
+* **[dreammis/bilibili-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/bilibili-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Upload videos to Bilibili with category selection
+* **[dreammis/dayu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/dayu-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and articles to Dayuhao
+* **[dreammis/douyin-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/douyin-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and image-text posts to Douyin
+* **[dreammis/facebook-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/facebook-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish video and image posts to Facebook profiles
+* **[dreammis/hupu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/hupu-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish video posts to Hupu
+* **[dreammis/instagram-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/instagram-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish Reels, images, and carousels to Instagram
+* **[dreammis/kuaishou-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/kuaishou-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and image-text posts to Kuaishou
+* **[dreammis/meta-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/meta-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Schedule videos and image posts to Facebook Pages
+* **[dreammis/tencent-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/tencent-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish and schedule videos on WeChat Channels
+* **[dreammis/tiktok-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/tiktok-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Upload TikTok videos with the repository's Chrome uploader
+* **[dreammis/weibo-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/weibo-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos to Weibo
+* **[dreammis/xiaohongshu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/xiaohongshu-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish videos and image-text posts to Xiaohongshu
+* **[dreammis/xueqiu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/xueqiu-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish long-form articles to Xueqiu
+* **[dreammis/youtube-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/youtube-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Upload and schedule YouTube videos
+* **[dreammis/zhihu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/zhihu-upload) ⭐ 17,211 | 🐛 86 | 🌐 Python | 📅 2026-11-27** - Publish articles and videos to Zhihu
+* **[ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) ⭐ 8,650 | 🐛 9 | 🌐 Python | 📅 2026-08-26** - Research social outliers, comments, competitors, ads, and trends
+* **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) ⭐ 6,372 | 🐛 3 | 🌐 Python | 📅 2026-12-01** - LinkedIn marketing skills: viral hooks, comment drafting, algorithm audit, humanizer
+* **[nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) ⭐ 4,363 | 🐛 5 | 📅 2026-12-01** - SEO, GEO, Google Ads, and Meta Ads skills with live data
+* **[Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,010 | 🐛 7 | 🌐 Python | 📅 2026-11-29** - De-AI writing skill fixing narrative structure before word choice
+* **[aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) ⭐ 3,227 | 🐛 6 | 🌐 Python | 📅 2026-12-02** - 69 marketing skills across SEO/GEO, influencer, paid ads, and email on one shared contract, with 5 benchmark-driven auditor gates (CORE-EEAT, CITE, C³, ROAS, SEND) and keyless data connectors
+* **[appeeky/aso-skills](https://github.com/appeeky/aso-skills) ⭐ 2,359 | 🐛 0 | 🌐 MDX | 📅 2026-12-01** - 30+ App Store Optimization skills for keyword research, metadata optimization, competitor analysis, creative optimization, and mobile growth strategies via Appeeky API
+* **[Illyism/seo-skills](https://github.com/Illyism/seo-skills) ⭐ 2,298 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01** - 17 SEO skills for audits, titles, content, and GEO
+* **[zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) ⭐ 2,259 | 🐛 4 | 🌐 Python | 📅 2026-11-26** - Daily radar of new AI names and their search demand
+* **[gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills) ⭐ 1,380 | 🐛 75 | 🌐 JavaScript | 📅 2026-11-28** - 125 growth and GTM skills: ads, content, lead gen, SEO
+* **[indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) ⭐ 998 | 🐛 0 | 🌐 Python | 📅 2026-12-02** - 150-skill engagement methodology — 12-Part Strategy Flow, 25 specialist agents, EU AI Act Article 50 ready (C2PA signing), 6-platform AEO/GEO incl. Google AI Mode
+* **[emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder) ⭐ 973 | 🐛 3 | 🌐 Markdown | 📅 2026-11-03** - Validate ideas, research competitors, price, pitch, and plan launches.
+* **[everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) ⭐ 947 | 🐛 7 | 🌐 Python | 📅 2026-12-03** - Open-source SEO and GEO audits, keyword and SERP research
+* **[wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill) ⭐ 878 | 🐛 6 | 🌐 Python | 📅 2026-01-25** - Publish articles to X/Twitter
+* **[yuwen-cool/yuwen-publish-precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) ⭐ 827 | 🐛 0 | 🌐 Python | 📅 2026-10-08** - Review Chinese social content before publishing, with source-backed corrections
+* **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty) ⭐ 785 | 🐛 118 | 🌐 Python | 📅 2026-12-03** - Turn long videos into captioned vertical clips locally
+* **[ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru) ⭐ 635 | 🐛 7 | 🌐 Python | 📅 2026-11-27** - Removes 64 AI-writing markers from Russian text, with scanner
+* **[gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent) ⭐ 604 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-18** - Schedule social media posts across 28+ platforms programmatically
+* **[AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) ⭐ 572 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-21** - Website URL to 60 fps launch video with music.
+* **[BrianRWagner/ai-marketing-claude-code-skills](https://github.com/BrianRWagner/ai-marketing-claude-code-skills) ⭐ 466 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-14** - 17 marketing frameworks for cold outreach, homepage audit, social cards, and more
+* **[CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) ⭐ 392 | 🐛 1 | 📅 2026-11-12** - 55K-word email marketing guide as an AI skill
+* **[SupercmoHQ/superCMO-skills](https://github.com/SupercmoHQ/superCMO-skills) ⭐ 350 | 🐛 13 | 🌐 Python | 📅 2026-11-16** - Open-source skills + local MCP server for marketing video & image production: UGC videos, ad videos, product photography, and image ads from a product photo and a brief; casts AI actors, picks the best image/video models, edits any-length clips with consistent actor and product, and researches competitor ads. BYO or managed keys, Apache-2.0
 * **[AIDevGTM/gtm-cofounder](https://github.com/AIDevGTM/gtm-cofounder) ⭐ 347 | 🐛 4 | 📅 2026-11-30** - 18 go-to-market skills for solo technical founders: positioning, first users, launch, pricing, and founder-led sales; grounded in Adam Frankl and Jakub Czakon
-* **[SupercmoHQ/superCMO-skills](https://github.com/SupercmoHQ/superCMO-skills) ⭐ 347 | 🐛 13 | 🌐 Python | 📅 2026-11-16** - Open-source skills + local MCP server for marketing video & image production: UGC videos, ad videos, product photography, and image ads from a product photo and a brief; casts AI actors, picks the best image/video models, edits any-length clips with consistent actor and product, and researches competitor ads. BYO or managed keys, Apache-2.0
-* **[Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) ⭐ 335 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17** - Rewrites AI-sounding text, flagging 55 writing patterns
-* **[smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) ⭐ 328 | 🐛 0 | 🌐 Python | 📅 2026-08-08** - AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-axis evaluation calibrated against Cannes/D\&AD/HumanKind, 5-phase process from brief to presentation
-* **[harshmaur/apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) ⭐ 308 | 🐛 161 | 🌐 Python | 📅 2026-11-24** - Scrape Reddit posts, comments and subreddits without an API key
+* **[Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) ⭐ 337 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17** - Rewrites AI-sounding text, flagging 55 writing patterns
+* **[smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) ⭐ 329 | 🐛 0 | 🌐 Python | 📅 2026-08-08** - AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-axis evaluation calibrated against Cannes/D\&AD/HumanKind, 5-phase process from brief to presentation
+* **[harshmaur/apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) ⭐ 309 | 🐛 164 | 🌐 Python | 📅 2026-11-24** - Scrape Reddit posts, comments and subreddits without an API key
 * **[explorium-ai/vibe-prospecting](https://github.com/explorium-ai/vibeprospecting-plugin/tree/main/skills/vibe-prospecting) ⭐ 300 | 🐛 4 | 🌐 Shell | 📅 2026-11-01** - B2B prospecting enrichment and GTM data workflows
 * **[backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill) ⭐ 283 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - 365 bilingual marketing workflows for ads, pricing, and customer retention.
 * **[Hyacehila/humanizer-zh-next](https://github.com/Hyacehila/humanizer-zh-next) ⭐ 269 | 🐛 2 | 🌐 Python | 📅 2026-10-25** - Chinese writing editor with academic and grant proposal modes
 * **[Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) ⭐ 231 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01** - Tweet search, profile tweets, follower export, media, posting, replies, MCP
 * **[socai-io/jev-social](https://github.com/socai-io/jev-social/tree/v0.1.10/skills/jev-social) ⭐ 226 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-01** - Route local social research through Jev and socai CLI
-* **[sandbaseai/sandbase-skills/multi-source-search](https://github.com/sandbaseai/sandbase-skills/tree/main/research/multi-source-search) ⭐ 213 | 🐛 1 | 🌐 Python | 📅 2026-11-22** - Evidence-led multi-source research with offline validation
-* **[taisly/agent](https://github.com/taisly/agent) ⭐ 211 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-22** - Codex plugin, Agent Skill, CLI, and MCP server for publishing approved short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly
+* **[taisly/agent](https://github.com/taisly/agent) ⭐ 212 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-22** - Codex plugin, Agent Skill, CLI, and MCP server for publishing approved short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly
+* **[sandbaseai/sandbase-skills/multi-source-search](https://github.com/sandbaseai/sandbase-skills/tree/main/research/multi-source-search) ⭐ 212 | 🐛 1 | 🌐 Python | 📅 2026-11-22** - Evidence-led multi-source research with offline validation
 * **[Bomx/distribb-skill](https://github.com/Bomx/distribb-skill) ⭐ 204 | 🐛 5 | 🌐 Python | 📅 2026-10-11** - SEO articles, keyword research, CMS publishing, high-DR backlink exchange
 * **[MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) ⭐ 203 | 🐛 6 | 🌐 Python | 📅 2026-11-23** - Removes named AI writing tells (tricolons, em-dash pileups, hedging stacks, sycophancy openers, stock vocab like "delve"/"crucial"). Split lint/rewrite modes for auditing your own text without auto-rewriting. Five intensity levels, MIT
-* **[infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) ⭐ 200 | 🐛 3 | 🌐 Python | 📅 2026-11-23**: GTM-focused skill collection for developer go-to-market workflows including launch planning, positioning, and outbound sequences.
-* **[Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) ⭐ 164 | 🐛 2 | 🌐 Python | 📅 2026-11-23** - Rewrites AI-written Russian text while preserving numbers, dates, and names
-* **[Xquik-dev/tweetclaw](https://github.com/Xquik-dev/tweetclaw) ⭐ 97 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-02** - Post tweets, replies, DMs; search, monitor, run giveaways
-* **[YannisKiefer/dark-psychology-skills](https://github.com/YannisKiefer/dark-psychology-skills) ⭐ 83 | 🐛 0 | 🌐 Python | 📅 2026-11-09** - 13 sales and negotiation skills for agents distilled from 36 books (CIA psyop manuals, FBI behavioral research, propaganda science, persuasion classics); every tactic passes an honest-influence filter: it must still work when fully disclosed
-* **[akii-technologies-ltd/schema-markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup) ⭐ 80 | 🐛 0 | 🌐 Markdown | 📅 2026-11-13** - Write and check JSON-LD markup for a web page
+* **[infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) ⭐ 202 | 🐛 3 | 🌐 Python | 📅 2026-11-23**: GTM-focused skill collection for developer go-to-market workflows including launch planning, positioning, and outbound sequences.
+* **[Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) ⭐ 165 | 🐛 2 | 🌐 Python | 📅 2026-11-23** - Rewrites AI-written Russian text while preserving numbers, dates, and names
+* **[Xquik-dev/tweetclaw](https://github.com/Xquik-dev/tweetclaw) ⭐ 97 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02** - Post tweets, replies, DMs; search, monitor, run giveaways
+* **[YannisKiefer/dark-psychology-skills](https://github.com/YannisKiefer/dark-psychology-skills) ⭐ 89 | 🐛 0 | 🌐 Python | 📅 2026-11-09** - 13 sales and negotiation skills for agents distilled from 36 books (CIA psyop manuals, FBI behavioral research, propaganda science, persuasion classics); every tactic passes an honest-influence filter: it must still work when fully disclosed
+* **[akii-technologies-ltd/schema-markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup) ⭐ 80 | 🐛 0 | 🌐 Markdown | 📅 2026-12-03** - Write and check JSON-LD markup for a web page
 * **[zhuyansen/backlink-guard](https://github.com/zhuyansen/backlink-guard) ⭐ 78 | 🐛 0 | 🌐 Python | 📅 2026-11-24** - Vet link sources against Google spam policies before submitting
 * **[publora/skills](https://github.com/publora/skills) ⭐ 76 | 🐛 1 | 🌐 Python | 📅 2026-12-01** - Draft, schedule and publish posts to ten social networks
 * **[SHADOWPR0/beautiful\_prose](https://github.com/SHADOWPR0/beautiful_prose) ⭐ 61 | 🐛 0 | 📅 2026-11-11** - Hard-edged writing style contract for timeless, forceful English prose without AI tics
 * **[vanshyadav1408/linkedin-outreach](https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach) ⭐ 59 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01** - LinkedIn prospecting, scoring, and outreach drafts through Omentir MCP
-* **[adkit/ads-skills](https://github.com/adkit/ads-skills) ⭐ 47 | 🐛 3 | 📅 2026-11-28** - Create, edit and report on campaigns across eight ad platforms
-* **[coupler-io/skills](https://github.com/coupler-io/skills) ⭐ 45 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-24** - Marketing, sales and finance analytics with live business data
-* **[shalintripathi/saas-marketing-agents](https://github.com/shalintripathi/saas-marketing-agents) ⭐ 44 | 🐛 2 | 🌐 Markdown | 📅 2026-12-01** - B2B SaaS marketing team: 90 agents, one orchestrator
+* **[adkit/ads-skills](https://github.com/adkit/ads-skills) ⭐ 48 | 🐛 3 | 📅 2026-11-28** - Create, edit and report on campaigns across eight ad platforms
+* **[coupler-io/skills](https://github.com/coupler-io/skills) ⭐ 45 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-02** - Marketing, sales and finance analytics with live business data
+* **[shalintripathi/saas-marketing-agents](https://github.com/shalintripathi/saas-marketing-agents) ⭐ 44 | 🐛 2 | 🌐 Markdown | 📅 2026-12-03** - B2B SaaS marketing team: 90 agents, one orchestrator
 * **[Upload-Post/upload-post-skill](https://github.com/Upload-Post/upload-post-skill) ⭐ 42 | 🐛 2 | 📅 2026-11-27** - Publish and schedule social media posts through one API
-* **[arcmira/find-quotes](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/find-quotes) ⭐ 32 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01** - Find timestamped quotes and clips in YouTube and podcast transcripts
-* **[nagameTW/formosa-humanizer](https://github.com/nagameTW/formosa-humanizer) ⭐ 28 | 🐛 0 | 🌐 Markdown | 📅 2026-10-22** - Removes AI-writing markers from Taiwan Traditional Chinese text
+* **[arcmira/find-quotes](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/find-quotes) ⭐ 32 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-03** - Find timestamped quotes and clips in YouTube and podcast transcripts
+* **[nagameTW/formosa-humanizer](https://github.com/nagameTW/formosa-humanizer) ⭐ 29 | 🐛 0 | 🌐 Markdown | 📅 2026-10-22** - Removes AI-writing markers from Taiwan Traditional Chinese text
 * **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent) ⭐ 28 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-27** - Analyze and manage Meta and Google Ads via GoMarble MCP
 * **[open-salesblink/cold-email-salesblink](https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink) ⭐ 27 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27** - Run cold email sequences and outreach campaigns via SalesBlink
-* **[rnthking/redya-xiaohongshu](https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu) ⭐ 22 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-26** - Create Xiaohongshu posts, Live Photos and review copy
+* **[rnthking/redya-xiaohongshu](https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu) ⭐ 23 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-26** - Create Xiaohongshu posts, Live Photos and review copy
+* **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso/tree/main/skills) ⭐ 16 | 🐛 6 | 🌐 JavaScript | 📅 2026-12-03** - Ad research, image and video ads, posting, campaign management
 * **[mailtrap/mailtrap-skills](https://github.com/mailtrap/mailtrap-skills) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-11-29** - Send emails via API/SMTP with sandbox testing
-* **[karero/croftweaver](https://github.com/karero/croftweaver) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-11-28** - Builds small-business websites, then keeps improving their SEO and GEO
-* **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso/tree/main/skills) ⭐ 10 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02** - Ad research, image and video ads, posting, campaign management
+* **[karero/croftweaver](https://github.com/karero/croftweaver) ⭐ 11 | 🐛 2 | 🌐 Python | 📅 2026-12-03** - Builds small-business websites, then keeps improving their SEO and GEO
 * **[checkout-page/ecommerce-skills](https://github.com/checkout-page/ecommerce-skills) ⭐ 7 | 🐛 0 | 📅 2026-11-09** - 19 research-based skills for ecommerce pricing, discounts, and checkout
-* **[posteyai/skills](https://github.com/posteyai/skills) ⭐ 6 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-26** - Draft, schedule and publish social posts to nine networks
+* **[posteyai/skills](https://github.com/posteyai/skills) ⭐ 6 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-02** - Draft, schedule and publish social posts to nine networks
 * **[Citlyze/citlyze-skills](https://github.com/citlyze/citlyze-skills) ⭐ 0 | 🐛 0 | 📅 2026-09-19** - AI search visibility skills from the Citlyze team: window-over-window visibility reports, citation gap analysis, prompt audits, and action plans via the Citlyze MCP server, plus a standalone AEO page audit that grades any URL without an account
 * **[degausai/wonda](https://github.com/degausai/wonda)** - AI content creation: images, video, music, audio, editing, publishing
 
@@ -1592,65 +1592,65 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">Productivity and Collaboration</h3></summary>
 
-* **[obra/brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Generate and explore ideas
-* **[obra/writing-plans](https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Create strategic documentation
-* **[obra/executing-plans](https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Implement and run strategic plans
-* **[obra/dispatching-parallel-agents](https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Coordinate multiple simultaneous agents
-* **[obra/using-superpowers](https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Leverage core platform capabilities
-* **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) ⭐ 85,956 | 🐛 475 | 🌐 JavaScript | 📅 2026-12-01** - Scores jobs against your CV, tailors resumes, tracks applications
-* **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 78,935 | 🐛 86 | 🌐 Python | 📅 2026-12-01** - Research any topic across Reddit, X, YouTube, HN, Polymarket, and the web, ranked by upvotes, likes, and real money instead of editors
-* **[tw93/mole](https://github.com/tw93/Mole/tree/main/skills/mole) ⭐ 76,823 | 🐛 4 | 🌐 Shell | 📅 2026-12-01** - Drive the Mole CLI to clean macOS and Windows
-* **[zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) ⭐ 33,389 | 🐛 72 | 🌐 JavaScript | 📅 2026-06-23** - Generate animation-rich HTML presentations with visual style previews
-* **[xberg-io/xberg](https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg) ⭐ 9,645 | 🐛 12 | 🌐 Rust | 📅 2026-12-01** - Extract text, tables, and metadata from 101+ document formats
+* **[obra/brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Generate and explore ideas
+* **[obra/writing-plans](https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Create strategic documentation
+* **[obra/executing-plans](https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Implement and run strategic plans
+* **[obra/dispatching-parallel-agents](https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Coordinate multiple simultaneous agents
+* **[obra/using-superpowers](https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Leverage core platform capabilities
+* **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) ⭐ 86,226 | 🐛 510 | 🌐 JavaScript | 📅 2026-12-03** - Scores jobs against your CV, tailors resumes, tracks applications
+* **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 79,726 | 🐛 34 | 🌐 Python | 📅 2026-12-02** - Research any topic across Reddit, X, YouTube, HN, Polymarket, and the web, ranked by upvotes, likes, and real money instead of editors
+* **[tw93/mole](https://github.com/tw93/Mole/tree/main/skills/mole) ⭐ 76,988 | 🐛 2 | 🌐 Shell | 📅 2026-12-03** - Drive the Mole CLI to clean macOS and Windows
+* **[zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) ⭐ 33,587 | 🐛 72 | 🌐 JavaScript | 📅 2026-06-23** - Generate animation-rich HTML presentations with visual style previews
+* **[xberg-io/xberg](https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg) ⭐ 9,652 | 🐛 26 | 🌐 Rust | 📅 2026-12-02** - Extract text, tables, and metadata from 101+ document formats
 * **[PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) ⚠️ Archived** - Interact with NotebookLM for document-based conversations
-* **[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html) ⭐ 6,756 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01** - Answers hard questions as readable, self-contained HTML pages
-* **[Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) ⭐ 3,427 | 🐛 8 | 📅 2026-06-19** - 20 specialized skills for resume optimization, ATS analysis, interview prep, and career transitions
-* **[op7418/NanoBanana-PPT-Skills](https://github.com/op7418/NanoBanana-PPT-Skills) ⭐ 3,402 | 🐛 8 | 🌐 Python | 📅 2026-01-19** - AI-powered PPT generation with document analysis and styled images
-* **[chrisryugj/kordoc](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) ⭐ 3,198 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02** - Convert Korean HWP/HWPX documents to Markdown, fill forms, generate HWPX
-* **[cbrock84/headcount](https://github.com/cbrock84/headcount) ⭐ 2,583 | 🐛 7 | 🌐 Markdown | 📅 2026-12-01** - Company departments as installable skills, each citing its sources
-* **[deusyu/translate-book](https://github.com/deusyu/translate-book) ⭐ 2,508 | 🐛 2 | 🌐 Python | 📅 2026-12-01** - Translate books (PDF/DOCX/EPUB) via parallel sub-agents with resume
+* **[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html) ⭐ 6,788 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-03** - Answers hard questions as readable, self-contained HTML pages
+* **[Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) ⭐ 3,442 | 🐛 8 | 📅 2026-06-19** - 20 specialized skills for resume optimization, ATS analysis, interview prep, and career transitions
+* **[op7418/NanoBanana-PPT-Skills](https://github.com/op7418/NanoBanana-PPT-Skills) ⭐ 3,404 | 🐛 8 | 🌐 Python | 📅 2026-01-19** - AI-powered PPT generation with document analysis and styled images
+* **[chrisryugj/kordoc](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) ⭐ 3,216 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02** - Convert Korean HWP/HWPX documents to Markdown, fill forms, generate HWPX
+* **[cbrock84/headcount](https://github.com/cbrock84/headcount) ⭐ 2,588 | 🐛 8 | 🌐 Markdown | 📅 2026-12-01** - Company departments as installable skills, each citing its sources
+* **[deusyu/translate-book](https://github.com/deusyu/translate-book) ⭐ 2,521 | 🐛 2 | 🌐 Python | 📅 2026-12-01** - Translate books (PDF/DOCX/EPUB) via parallel sub-agents with resume
 * **[op7418/Youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill) ⭐ 2,399 | 🐛 13 | 🌐 Python | 📅 2026-01-22** - YouTube clip generation and editing with automated workflows
-* **[ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) ⭐ 1,952 | 🐛 16 | 🌐 Python | 📅 2026-12-01** - Agent skills for solopreneurs with SEO, geo, and LLM tools
-* **[NeoLabHQ/write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/docs/skills/write-concisely) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Applies the famous *The Elements of Style* book principles to make documentation and writing clearer and more professional by eliminating wordiness and improving structure.
+* **[ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) ⭐ 1,952 | 🐛 16 | 🌐 Python | 📅 2026-12-02** - Agent skills for solopreneurs with SEO, geo, and LLM tools
+* **[NeoLabHQ/write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/docs/skills/write-concisely) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Applies the famous *The Elements of Style* book principles to make documentation and writing clearer and more professional by eliminating wordiness and improving structure.
 * **[tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) ⭐ 1,788 | 🐛 5 | 🌐 JavaScript | 📅 2026-08-07** - 28 eval-informed mental models for decisions, debugging, systems, and strategy
-* **[dmoshehun-prog/learn-from-materials](https://github.com/dmoshehun-prog/learn-from-materials) ⭐ 1,516 | 🐛 0 | 🌐 Python | 📅 2026-10-19** - Turn documents into source-grounded interactive learning pages for AI agents
-* **[bevibing/tutor-skills](https://github.com/bevibing/tutor-skills) ⭐ 1,438 | 🐛 7 | 🌐 Shell | 📅 2026-02-28** - Transform docs or codebases into Obsidian StudyVaults with interactive quizzes
-* **[duyunzhoudyz/dyz-gongwen-skills](https://github.com/duyunzhoudyz/dyz-gongwen-skills) ⭐ 1,006 | 🐛 0 | 🌐 Python | 📅 2026-11-30** - Chinese official document drafting, review and GB/T 9704 formatting
+* **[dmoshehun-prog/learn-from-materials](https://github.com/dmoshehun-prog/learn-from-materials) ⭐ 1,521 | 🐛 2 | 🌐 Python | 📅 2026-10-19** - Turn documents into source-grounded interactive learning pages for AI agents
+* **[bevibing/tutor-skills](https://github.com/bevibing/tutor-skills) ⭐ 1,441 | 🐛 7 | 🌐 Shell | 📅 2026-02-28** - Transform docs or codebases into Obsidian StudyVaults with interactive quizzes
+* **[duyunzhoudyz/dyz-gongwen-skills](https://github.com/duyunzhoudyz/dyz-gongwen-skills) ⭐ 1,011 | 🐛 0 | 🌐 Python | 📅 2026-11-30** - Chinese official document drafting, review and GB/T 9704 formatting
 * **[busabase/busabase](https://github.com/busabase/busabase) ⭐ 939 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** - Approval-first database workspace for AI agents
-* **[777genius/agent-notifications](https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications) ⭐ 839 | 🐛 45 | 🌐 Go | 📅 2026-12-01** - Send desktop attention and progress alerts during agent tasks
-* **[ognjengt/founder-skills](https://github.com/ognjengt/founder-skills) ⭐ 713 | 🐛 5 | 🌐 JavaScript | 📅 2026-05-18** - Claude skills for founders with packaged startup workflows
-* **[JimmySadek/video-fetcher-to-markdown](https://github.com/JimmySadek/video-fetcher-to-markdown) ⭐ 548 | 🐛 0 | 🌐 Python | 📅 2026-10-07** - Create Obsidian-ready Markdown notes from YouTube videos
-* **[openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) ⭐ 525 | 🐛 51 | 🌐 HTML | 📅 2026-12-01** - 371 tax classification skills across 134 countries
+* **[777genius/agent-notifications](https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications) ⭐ 839 | 🐛 39 | 🌐 Go | 📅 2026-12-03** - Send desktop attention and progress alerts during agent tasks
+* **[ognjengt/founder-skills](https://github.com/ognjengt/founder-skills) ⭐ 715 | 🐛 5 | 🌐 JavaScript | 📅 2026-05-18** - Claude skills for founders with packaged startup workflows
+* **[JimmySadek/video-fetcher-to-markdown](https://github.com/JimmySadek/video-fetcher-to-markdown) ⭐ 550 | 🐛 0 | 🌐 Python | 📅 2026-10-07** - Create Obsidian-ready Markdown notes from YouTube videos
+* **[openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) ⭐ 532 | 🐛 41 | 🌐 HTML | 📅 2026-12-03** - 371 tax classification skills across 134 countries
 * **[luchasarie/bro](https://github.com/luchasarie/bro-skill) ⭐ 491 | 🐛 2 | 🌐 Shell | 📅 2026-10-21** - Re-explains the last reply in plain language
-* **[zapier/zapier-mcp](https://github.com/zapier/zapier-mcp) ⭐ 467 | 🐛 4 | 📅 2026-11-20** - Official plugin distribution for the hosted Zapier MCP server. Connects Claude to thousands of apps — send messages, pull data, trigger workflows.
-* **[OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) ⭐ 455 | 🐛 7 | 🌐 Python | 📅 2026-10-20** - 225 business, everyday-life, and coding skills, many with scripts
+* **[zapier/zapier-mcp](https://github.com/zapier/zapier-mcp) ⭐ 467 | 🐛 4 | 📅 2026-12-02** - Official plugin distribution for the hosted Zapier MCP server. Connects Claude to thousands of apps — send messages, pull data, trigger workflows.
+* **[OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) ⭐ 456 | 🐛 7 | 🌐 Python | 📅 2026-10-20** - 225 business, everyday-life, and coding skills, many with scripts
 * **[obra/superpowers-lab](https://github.com/obra/superpowers-lab) ⭐ 441 | 🐛 1 | 🌐 Shell | 📅 2026-06-01** - Lab environment for Claude superpowers
 * **[Neeeophytee/finding-unknowns-skills](https://github.com/Neeeophytee/finding-unknowns-skills) ⭐ 378 | 🐛 0 | 🌐 Python | 📅 2026-09-28** - 8 meta-skills that make a coding agent surface your unknowns before they get expensive: blindspot pass, interview, reference hunt, implementation plan/notes, pitch packager, and a pre-merge change quiz. Works in Claude Code, Codex, and Cursor via the agentskills.io SKILL.md format
 * **[Charlie85270/Dorothy](https://github.com/Charlie85270/Dorothy) ⭐ 358 | 🐛 11 | 🌐 TypeScript | 📅 2026-10-23** - Orchestrate multiple AI CLI agents with automations and MCP servers
 * **[EveryInc/charlie-cfo-skill](https://github.com/EveryInc/charlie-cfo-skill) ⭐ 338 | 🐛 0 | 📅 2026-01-29** - Bootstrapped CFO financial management inspired by Charlie Munger
-* **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse) ⭐ 280 | 🐛 1 | 🌐 Python | 📅 2026-11-30** - Turn PDFs and papers into styled slides
+* **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse) ⭐ 283 | 🐛 1 | 🌐 Python | 📅 2026-11-30** - Turn PDFs and papers into styled slides
 * **[Atomic-Mail/atomicmail](https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/skill/atomicmail) ⭐ 257 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01** - Agent registers its own inbox, then sends and reads mail
-* **[kklimuk/docx-cli](https://github.com/kklimuk/docx-cli) ⭐ 256 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-12** - Work on .docx files at \~1/2 cost of other skills.
-* **[gokapso/integrate-whatsapp](https://github.com/gokapso/agent-skills/tree/master/skills/integrate-whatsapp) ⭐ 227 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-09** - Connect WhatsApp, set up webhooks, and send messages
-* **[gokapso/automate-whatsapp](https://github.com/gokapso/agent-skills/tree/master/skills/automate-whatsapp) ⭐ 227 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-09** - Build WhatsApp automations with workflows and agents
-* **[gokapso/observe-whatsapp](https://github.com/gokapso/agent-skills/tree/master/skills/observe-whatsapp) ⭐ 227 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-09** - Debug WhatsApp delivery issues and run health checks
-* **[pattern-ai-labs/agentcall](https://github.com/pattern-ai-labs/agentcall) ⭐ 226 | 🐛 3 | 🌐 Python | 📅 2026-11-15** - Let your AI agents join Google Meet, Zoom, Teams calls and collaborate like a real team-mate.
+* **[kklimuk/docx-cli](https://github.com/kklimuk/docx-cli) ⭐ 257 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-12** - Work on .docx files at \~1/2 cost of other skills.
+* **[gokapso/integrate-whatsapp](https://github.com/gokapso/agent-skills/tree/master/skills/integrate-whatsapp) ⭐ 230 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-09** - Connect WhatsApp, set up webhooks, and send messages
+* **[gokapso/automate-whatsapp](https://github.com/gokapso/agent-skills/tree/master/skills/automate-whatsapp) ⭐ 230 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-09** - Build WhatsApp automations with workflows and agents
+* **[gokapso/observe-whatsapp](https://github.com/gokapso/agent-skills/tree/master/skills/observe-whatsapp) ⭐ 230 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-09** - Debug WhatsApp delivery issues and run health checks
+* **[pattern-ai-labs/agentcall](https://github.com/pattern-ai-labs/agentcall) ⭐ 227 | 🐛 3 | 🌐 Python | 📅 2026-11-15** - Let your AI agents join Google Meet, Zoom, Teams calls and collaborate like a real team-mate.
 * **[Digidai/product-manager-skills](https://github.com/Digidai/product-manager-skills) ⭐ 208 | 🐛 1 | 🌐 Shell | 📅 2026-04-12** - Senior PM agent with 30+ frameworks and SaaS metrics
-* **[kgraph57/strategy-consulting-visualization](https://github.com/kgraph57/mckinsey-style-visualization-skill) ⭐ 189 | 🐛 4 | 🌐 Python | 📅 2026-10-18** - McKinsey-style charts and consulting slide decks
-* **[manavmishra/zero-slop](https://github.com/manavmishra/ZeroSlop/blob/main/SKILL.md) ⭐ 182 | 🐛 9 | 🌐 Python | 📅 2026-11-24** - Edits AI-sounding prose while preserving facts, voice, and formatting
-* **[vaibhavarora14/job-application-agent](https://github.com/vaibhavarora14/job-application-agent) ⭐ 180 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01** - JobAppAgent: free MIT open-source job application agent, one verified résumé
-* **[Koloyaaa/foreign-academic-translator](https://github.com/Koloyaaa/academic-translation-toolkit) ⭐ 148 | 🐛 5 | 🌐 Python | 📅 2026-12-01** - Translate foreign academic handouts into Chinese with subject glossaries
+* **[kgraph57/strategy-consulting-visualization](https://github.com/kgraph57/mckinsey-style-visualization-skill) ⭐ 190 | 🐛 4 | 🌐 Python | 📅 2026-10-18** - McKinsey-style charts and consulting slide decks
+* **[manavmishra/zero-slop](https://github.com/manavmishra/ZeroSlop/blob/main/SKILL.md) ⭐ 185 | 🐛 9 | 🌐 Python | 📅 2026-11-24** - Edits AI-sounding prose while preserving facts, voice, and formatting
+* **[vaibhavarora14/job-application-agent](https://github.com/vaibhavarora14/job-application-agent) ⭐ 180 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-02** - JobAppAgent: free MIT open-source job application agent, one verified résumé
+* **[Koloyaaa/foreign-academic-translator](https://github.com/Koloyaaa/academic-translation-toolkit) ⭐ 146 | 🐛 0 | 🌐 Python | 📅 2026-12-03** - Translate foreign academic handouts into Chinese with subject glossaries
 * **[wrsmith108/linear-claude-skill](https://github.com/wrsmith108/linear-claude-skill) ⭐ 142 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-17** - Manage Linear issues, projects, and teams
-* **[MetcalfSolutions/Satori](https://github.com/MetcalfSolutions/Satori) ⭐ 126 | 🐛 0 | 🌐 Python | 📅 2026-11-23** - Open-source wisdom companion skill (Apache 2.0) for coding agents and web chat, built to be outgrown: one lens per turn, a local SQLite memory vault, and trigger discipline that stays silent during pure coding work.
-* **[tronghieu/agent-skills](https://github.com/tronghieu/agent-skills) ⭐ 124 | 🐛 1 | 🌐 Python | 📅 2026-11-28** - 18 method-driven skills for knowledge work: strategy, research, writing
-* **[voygr-tech/placecall](https://github.com/voygr-tech/placecall/tree/main/skills/placecall) ⭐ 123 | 🐛 5 | 🌐 Shell | 📅 2026-12-01** - Calls US businesses by phone and returns outcome and transcript
-* **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin) ⭐ 115 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30** - Fetch LinkedIn profiles, search people and companies, send messages, manage connections, create posts, react, comment, and run custom LinkedIn workflows from Claude Code, Codex, Cursor, and Windsurf.
-* **[siril9/presentation-skill](https://github.com/siril9/presentation-skill) ⭐ 114 | 🐛 0 | 🌐 Python | 📅 2026-10-08** - Generate editable PowerPoint decks from source with visual QA.
-* **[selfishprimate/seekter](https://github.com/selfishprimate/seekter) ⭐ 88 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-12** - Daily job search, rule-based filtering and form filling in Chrome
+* **[tronghieu/agent-skills](https://github.com/tronghieu/agent-skills) ⭐ 126 | 🐛 1 | 🌐 Python | 📅 2026-11-28** - 18 method-driven skills for knowledge work: strategy, research, writing
+* **[MetcalfSolutions/Satori](https://github.com/MetcalfSolutions/Satori) ⭐ 126 | 🐛 11 | 🌐 Python | 📅 2026-12-02** - Open-source wisdom companion skill (Apache 2.0) for coding agents and web chat, built to be outgrown: one lens per turn, a local SQLite memory vault, and trigger discipline that stays silent during pure coding work.
+* **[voygr-tech/placecall](https://github.com/voygr-tech/placecall/tree/main/skills/placecall) ⭐ 123 | 🐛 6 | 🌐 Shell | 📅 2026-12-02** - Calls US businesses by phone and returns outcome and transcript
+* **[Linked-API/linkedin](https://github.com/Linked-API/linkedin-skills/tree/main/linkedin) ⭐ 116 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30** - Fetch LinkedIn profiles, search people and companies, send messages, manage connections, create posts, react, comment, and run custom LinkedIn workflows from Claude Code, Codex, Cursor, and Windsurf.
+* **[siril9/presentation-skill](https://github.com/siril9/presentation-skill) ⭐ 113 | 🐛 0 | 🌐 Python | 📅 2026-10-08** - Generate editable PowerPoint decks from source with visual QA.
+* **[selfishprimate/seekter](https://github.com/selfishprimate/seekter) ⭐ 89 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-12** - Daily job search, rule-based filtering and form filling in Chrome
 * **[arifszn/slide-wright](https://github.com/arifszn/slide-wright) ⭐ 75 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-21** - Generate themed HTML slide decks, export to PowerPoint or PDF
 * **[forjd/better-writing](https://github.com/forjd/better-writing) ⭐ 65 | 🐛 4 | 🌐 Python | 📅 2026-11-24** - Rewrites AI-sounding prose without inventing facts; eval-tested
 * **[hanfang/claude-memory-skill](https://github.com/hanfang/claude-memory-skill) ⭐ 64 | 🐛 0 | 🌐 Shell | 📅 2026-02-07** - Minimal, low-friction hierarchical memory system with background agents and filesystem-based persistence
-* **[kinlace/parent-recap](https://github.com/kinlace/parent-recap) ⭐ 64 | 🐛 49 | 🌐 Python | 📅 2026-12-01** - Evening email brief of Finnish school, daycare and club messages
+* **[kinlace/parent-recap](https://github.com/kinlace/parent-recap) ⭐ 64 | 🐛 52 | 🌐 Python | 📅 2026-12-02** - Evening email brief of Finnish school, daycare and club messages
 * **[wgwtest/novel-writing](https://github.com/wgwtest/novel-writing) ⭐ 58 | 🐛 0 | 🌐 Python | 📅 2026-09-26** - Plans and revises fiction with viewpoint, dialogue, and style checks.
 * **[AugustusW/audio-tldr](https://github.com/AugustusW/audio-tldr-skill/tree/main/skills/audio-tldr) ⭐ 48 | 🐛 0 | 🌐 Python | 📅 2026-10-13** - Summarize videos and podcasts with local, cached transcription
 * **[radres/call-me](https://github.com/radres/call-me/tree/main/skill) ⭐ 46 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-29** - Agent phones your iPhone and returns your spoken answer
@@ -1660,12 +1660,12 @@ Official skills published by Cypress to help create, maintain, understand, and f
 * **[ysskrishna/ai-agent-skills](https://github.com/ysskrishna/ai-agent-skills) ⭐ 29 | 🐛 1 | 🌐 Python | 📅 2026-11-18** - Structured thinking skills: five whys, pre-mortem, trade-offs
 * **[cyperx84/claude-skills-mental-models](https://github.com/cyperx84/claude-skills-mental-models) ⭐ 24 | 🐛 4 | 📅 2026-09-10** - Drop your own mental models in as files; 21 included
 * **[PSPDFKit-labs/nutrient-agent-skill](https://github.com/PSPDFKit-labs/nutrient-agent-skill) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-08-30** - Document processing with Nutrient DWS API: convert (PDF/DOCX/XLSX/PPTX/HTML/images), extract text/tables, OCR (20+ languages), redact PII (pattern + AI), watermark, digital signatures, form filling. [MCP server](https://www.npmjs.com/package/@nutrient-sdk/dws-mcp-server) also available.
-* **[SeanZoR/claude-speed-reader](https://github.com/SeanZoR/claude-speed-reader) ⭐ 18 | 🐛 0 | 🌐 HTML | 📅 2026-01-15** - Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting
-* **[teableio/teable-assistant-ops](https://github.com/teableio/agent-skills/tree/main/skills/teable-assistant-ops) ⭐ 18 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01** - Manage [Teable](https://teable.ai) data, SQL queries, automations, and apps.
-* **[Sendmux/skills](https://github.com/Sendmux/skills) ⭐ 14 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27** - Sendmux email and mailbox workflows for agents
+* **[SeanZoR/claude-speed-reader](https://github.com/SeanZoR/claude-speed-reader) ⭐ 19 | 🐛 0 | 🌐 HTML | 📅 2026-01-15** - Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting
+* **[teableio/teable-assistant-ops](https://github.com/teableio/agent-skills/tree/main/skills/teable-assistant-ops) ⭐ 17 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01** - Manage [Teable](https://teable.ai) data, SQL queries, automations, and apps.
+* **[Frihet-io/frihet-mcp](https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp) ⭐ 15 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-02** - AI-native ERP skills for invoicing, CRM, expenses, and tax compliance
+* **[Sendmux/skills](https://github.com/Sendmux/skills) ⭐ 14 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02** - Sendmux email and mailbox workflows for agents
 * **[GiaSip/giasip-research](https://github.com/GiaSip/giasip-skills/tree/main/skills/giasip-research) ⭐ 13 | 🐛 0 | 🌐 Shell | 📅 2026-10-08** - Source-linked research reports with explicit unresolved checks
-* **[Frihet-io/frihet-mcp](https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp) ⭐ 13 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-01** - AI-native ERP skills for invoicing, CRM, expenses, and tax compliance
-* **[pachca/pachca](https://github.com/pachca/openapi/tree/main/plugins/pachca/skills/pachca) ⭐ 12 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01** - Connect agents to Pachca and troubleshoot MCP authentication and permissions
+* **[pachca/pachca](https://github.com/pachca/openapi/tree/main/plugins/pachca/skills/pachca) ⭐ 12 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02** - Connect agents to Pachca and troubleshoot MCP authentication and permissions
 * **[bablobanov/hermes-agent-telegram-checklist](https://github.com/bablobanov/hermes-agent-telegram-checklist) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-10-15** - Create and manage native Telegram checklists with verified writes
 * **[sujunmin/agy-ppt](https://github.com/sujunmin/agy-ppt) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-10-19** - Generate PowerPoint decks without the AI-slop look, purpose-built for the Antigravity+Kiro+Codex pipeline; GPT image rendering handles dense Traditional Chinese slide text far better than Gemini
 * **[notiondevs/Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)** - Skills for working with Notion
@@ -1675,195 +1675,195 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">Development and Testing</h3></summary>
 
-* **[mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 337,165 | 🐛 260 | 🌐 Shell | 📅 2026-11-30** - 17 dev workflow skills: PRD writing, TDD, codebase architecture, git guardrails, issue triage, refactoring plans, and more
+* **[mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 338,049 | 🐛 259 | 🌐 Shell | 📅 2026-11-30** - 17 dev workflow skills: PRD writing, TDD, codebase architecture, git guardrails, issue triage, refactoring plans, and more
 
-* **[obra/test-driven-development](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Write tests before implementing code
+* **[obra/test-driven-development](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Write tests before implementing code
 
-* **[obra/subagent-driven-development](https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Development using multiple sub-agents
+* **[obra/subagent-driven-development](https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Development using multiple sub-agents
 
-* **[obra/systematic-debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Methodical problem-solving in code
+* **[obra/systematic-debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Methodical problem-solving in code
 
-* **[obra/finishing-a-development-branch](https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Complete Git code branches
+* **[obra/finishing-a-development-branch](https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Complete Git code branches
 
-* **[obra/requesting-code-review](https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Initiate code review processes
+* **[obra/requesting-code-review](https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Initiate code review processes
 
-* **[obra/receiving-code-review](https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Process and incorporate code feedback
+* **[obra/receiving-code-review](https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Process and incorporate code feedback
 
-* **[obra/using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Manage multiple Git working trees
+* **[obra/using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Manage multiple Git working trees
 
-* **[obra/verification-before-completion](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Validate work before finalizing
+* **[obra/verification-before-completion](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Validate work before finalizing
 
-* **[obra/writing-skills](https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md) ⭐ 330,572 | 🐛 380 | 🌐 Shell | 📅 2026-11-28** - Develop and document capabilities
+* **[obra/writing-skills](https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md) ⭐ 331,630 | 🐛 384 | 🌐 Shell | 📅 2026-11-28** - Develop and document capabilities
 
-* **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 156,957 | 🐛 89 | 🌐 Python | 📅 2026-12-01** - UI/UX design patterns and best practices
+* **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 157,773 | 🐛 90 | 🌐 Python | 📅 2026-12-03** - UI/UX design patterns and best practices
 
-* **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 124,156 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-26** - High-agency frontend skill that gives AI good taste with tunable design variance, motion intensity, and visual density to stop generic UI slop
+* **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 124,842 | 🐛 34 | 🌐 JavaScript | 📅 2026-11-26** - High-agency frontend skill that gives AI good taste with tunable design variance, motion intensity, and visual density to stop generic UI slop
 
-* **[tt-a1i/archify](https://github.com/tt-a1i/archify/tree/main/archify) ⭐ 102,151 | 🐛 361 | 🌐 JavaScript | 📅 2026-12-01** - Ten interactive HTML diagram types and explainers for anything
+* **[tt-a1i/archify](https://github.com/tt-a1i/archify/tree/main/archify) ⭐ 102,663 | 🐛 370 | 🌐 JavaScript | 📅 2026-12-01** - Ten interactive HTML diagram types and explainers for anything
 
-* **[Lum1104/understand-anything](https://github.com/Egonex-AI/Understand-Anything) ⭐ 95,102 | 🐛 382 | 🌐 TypeScript | 📅 2026-11-25** - Interactive codebase knowledge graphs via multi-agent LLM analysis
+* **[Lum1104/understand-anything](https://github.com/Egonex-AI/Understand-Anything) ⭐ 95,229 | 🐛 379 | 🌐 TypeScript | 📅 2026-11-25** - Interactive codebase knowledge graphs via multi-agent LLM analysis
 
-* **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) ⭐ 37,016 | 🐛 78 | 🌐 Python | 📅 2026-08-31** - 753 cybersecurity skills across 38 domains: cloud security, pentesting, red teaming, DFIR, malware analysis, threat intel, and more (MITRE ATT\&CK mapped)
+* **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) ⭐ 37,073 | 🐛 78 | 🌐 Python | 📅 2026-08-31** - 753 cybersecurity skills across 38 domains: cloud security, pentesting, red teaming, DFIR, malware analysis, threat intel, and more (MITRE ATT\&CK mapped)
 
-* **[Skill\_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) ⭐ 15,398 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Automatically convert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes
+* **[Skill\_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) ⭐ 15,405 | 🐛 60 | 🌐 Python | 📅 2026-11-27** - Automatically convert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes
 
-* **[e2e-inc/e2e](https://github.com/e2e-inc/e2e/tree/main/skills/e2e) ⭐ 14,554 | 🐛 155 | 🌐 TypeScript | 📅 2026-12-02** - Write, run and debug end-to-end tests for web and mobile
+* **[e2e-inc/e2e](https://github.com/e2e-inc/e2e/tree/main/skills/e2e) ⭐ 14,628 | 🐛 150 | 🌐 TypeScript | 📅 2026-12-03** - Write, run and debug end-to-end tests for web and mobile
 
-* **[ibelick/ui-skills](https://github.com/ibelick/ui-skills) ⭐ 11,604 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-30** - Opinionated, evolving constraints to guide agents when building interfaces
+* **[ibelick/ui-skills](https://github.com/ibelick/ui-skills) ⭐ 11,654 | 🐛 32 | 🌐 TypeScript | 📅 2026-12-02** - Opinionated, evolving constraints to guide agents when building interfaces
 
-* **[anysearch-ai/anysearch](https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md) ⭐ 6,948 | 🐛 1 | 🌐 Python | 📅 2026-12-01** - Search web and domain sources with parallel queries
+* **[anysearch-ai/anysearch](https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md) ⭐ 6,949 | 🐛 1 | 🌐 Python | 📅 2026-12-01** - Search web and domain sources with parallel queries
 
-* **[browser-act/browser-act](https://github.com/browser-act/skills/tree/main/browser-act) ⭐ 6,450 | 🐛 11 | 🌐 Python | 📅 2026-11-04** - Automate authenticated browsers with extraction and human handoff
+* **[browser-act/browser-act](https://github.com/browser-act/skills/tree/main/browser-act) ⭐ 6,455 | 🐛 11 | 🌐 Python | 📅 2026-11-04** - Automate authenticated browsers with extraction and human handoff
 
-* **[rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) ⭐ 6,245 | 🐛 51 | 🌐 Python | 📅 2026-12-01** - Workflow skills, project memory, and model routing for Hermes Agent
+* **[rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) ⭐ 6,260 | 🐛 55 | 🌐 Python | 📅 2026-12-03** - Workflow skills, project memory, and model routing for Hermes Agent
 
-* **[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) ⭐ 4,643 | 🐛 2 | 📅 2026-10-19** - Three.js skills for creating 3D elements and interactive experiences
+* **[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) ⭐ 4,739 | 🐛 2 | 📅 2026-10-19** - Three.js skills for creating 3D elements and interactive experiences
 
-* **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) ⭐ 4,177 | 🐛 3 | 🌐 Python | 📅 2026-11-30** - Unlock AI design potential through UI exploration and visual review
+* **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) ⭐ 4,216 | 🐛 3 | 🌐 Python | 📅 2026-11-30** - Unlock AI design potential through UI exploration and visual review
 
-* **[AvdLee/swiftui-expert-skill](https://github.com/AvdLee/SwiftUI-Agent-Skill/tree/main/swiftui-expert-skill) ⭐ 3,950 | 🐛 6 | 🌐 Python | 📅 2026-11-06** - Modern SwiftUI best practices and iOS 26+ Liquid Glass adoption
+* **[AvdLee/swiftui-expert-skill](https://github.com/AvdLee/SwiftUI-Agent-Skill/tree/main/swiftui-expert-skill) ⭐ 3,952 | 🐛 6 | 🌐 Python | 📅 2026-11-06** - Modern SwiftUI best practices and iOS 26+ Liquid Glass adoption
 
-* **[foryourhealth111-pixel/Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) ⭐ 3,857 | 🐛 46 | 🌐 Python | 📅 2026-11-09** - A skills governed plug-and-play harness for staged, test-driven skill orchestration
+* **[foryourhealth111-pixel/Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) ⭐ 3,859 | 🐛 46 | 🌐 Python | 📅 2026-11-09** - A skills governed plug-and-play harness for staged, test-driven skill orchestration
+
+* **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ⭐ 3,720 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02** - Agentic engineering with formal verification and independent model review.
 
 * **[lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) ⭐ 3,337 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-01** - Browser automation with Playwright
 
-* **[KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ⭐ 3,282 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17** - Plan MVPs into PRD, tech design, and AGENTS.md
-
-* **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ⭐ 3,267 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01** - Agentic engineering with formal verification and independent model review.
+* **[KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ⭐ 3,286 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17** - Plan MVPs into PRD, tech design, and AGENTS.md
 
 * **[Simon-He95/markstream-install](https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install) ⭐ 3,064 | 🐛 0 | 🌐 Vue | 📅 2026-11-27** - Install streaming Markdown renderers across five frontend frameworks
 
-* **[antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) ⭐ 2,517 | 🐛 0 | 📅 2026-11-19** - Terraform and OpenTofu patterns: testing, modules, state, CI/CD.
+* **[antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) ⭐ 2,520 | 🐛 0 | 📅 2026-11-19** - Terraform and OpenTofu patterns: testing, modules, state, CI/CD.
 
-* **[mcollina/skills](https://github.com/mcollina/skills/tree/main/skills) ⭐ 1,980 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-16** - 11 skills by Matteo Collina: Node.js, Fastify, TypeScript, OAuth, Git/GitHub, ESLint neostandard, documentation (Diataxis), Node.js core internals, skill optimizer, and more
+* **[mcollina/skills](https://github.com/mcollina/skills/tree/main/skills) ⭐ 1,983 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-16** - 11 skills by Matteo Collina: Node.js, Fastify, TypeScript, OAuth, Git/GitHub, ESLint neostandard, documentation (Diataxis), Node.js core internals, skill optimizer, and more
 
-* **[EricJujianZou/rederive](https://github.com/EricJujianZou/rederive) ⭐ 1,931 | 🐛 4 | 🌐 Python | 📅 2026-11-19** - Understand any codebase by re-designing its decisions from first principles
+* **[EricJujianZou/rederive](https://github.com/EricJujianZou/rederive) ⭐ 1,961 | 🐛 4 | 🌐 Python | 📅 2026-11-19** - Understand any codebase by re-designing its decisions from first principles
 
-* **[NeoLabHQ/review](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/review) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Comprehensive PR code review using specialized agents: bug-hunter, security-auditor, code-quality-reviewer, contracts-reviewer, historical-context-reviewer, test-coverage-reviewer
+* **[NeoLabHQ/review](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/review) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Comprehensive PR code review using specialized agents: bug-hunter, security-auditor, code-quality-reviewer, contracts-reviewer, historical-context-reviewer, test-coverage-reviewer
 
-* **[NeoLabHQ/reflexion](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/reflexion) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Self-refinement loop that forces the LLM to reflect on previous output and correct itself.
+* **[NeoLabHQ/reflexion](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/reflexion) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Self-refinement loop that forces the LLM to reflect on previous output and correct itself.
 
-* **[NeoLabHQ/sdd](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sdd) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Spec-driven development workflow that transforms prompts into production-ready implementations through structured planning, architecture design, and LLM-as-a-Judge based quality gates.
+* **[NeoLabHQ/sdd](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sdd) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Spec-driven development workflow that transforms prompts into production-ready implementations through structured planning, architecture design, and LLM-as-a-Judge based quality gates.
 
-* **[NeoLabHQ/ddd](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Domain-driven development skills that also include Clean Architecture, SOLID principles, and design patterns.
+* **[NeoLabHQ/ddd](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Domain-driven development skills that also include Clean Architecture, SOLID principles, and design patterns.
 
-* **[NeoLabHQ/sadd](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Dispatches independent subagents for individual tasks with code review checkpoints between iterations for rapid, controlled development.
+* **[NeoLabHQ/sadd](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Dispatches independent subagents for individual tasks with code review checkpoints between iterations for rapid, controlled development.
 
-* **[NeoLabHQ/kaizen](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology.
+* **[NeoLabHQ/kaizen](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology.
 
-* **[fujibee/agmsg](https://github.com/fujibee/agmsg) ⭐ 1,612 | 🐛 425 | 🌐 Shell | 📅 2026-12-02** - Message passing between Claude Code, Codex and Gemini CLI sessions
+* **[fujibee/agmsg](https://github.com/fujibee/agmsg) ⭐ 1,612 | 🐛 427 | 🌐 Shell | 📅 2026-12-02** - Message passing between Claude Code, Codex and Gemini CLI sessions
 
-* **[first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) ⭐ 1,496 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01** - Harness skills linked into Claude Code, Codex, Cursor and more
+* **[first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) ⭐ 1,496 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02** - Harness skills linked into Claude Code, Codex, Cursor and more
 
-* **[GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ⭐ 1,459 | 🐛 5 | 🌐 Python | 📅 2026-12-01** - Evidence-driven method pack for AI coding agents
+* **[GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) ⭐ 1,461 | 🐛 2 | 🌐 Python | 📅 2026-12-02** - Evidence-driven method pack for AI coding agents
 
-* **[truongduy2611/app-store-preflight-skills](https://github.com/truongduy2611/app-store-preflight-skills) ⭐ 1,439 | 🐛 0 | 📅 2026-10-17** - Scan iOS/macOS projects to catch common mistakes that lead to App Store rejection before submission
+* **[truongduy2611/app-store-preflight-skills](https://github.com/truongduy2611/app-store-preflight-skills) ⭐ 1,440 | 🐛 0 | 📅 2026-10-17** - Scan iOS/macOS projects to catch common mistakes that lead to App Store rejection before submission
 
-* **[conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) ⭐ 1,347 | 🐛 22 | 🌐 Python | 📅 2026-11-08** - Control iOS Simulator
+* **[conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) ⭐ 1,348 | 🐛 22 | 🌐 Python | 📅 2026-11-08** - Control iOS Simulator
 
-* **[Continuum-AI-Corp/orca-replay](https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay) ⭐ 1,264 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01** - Answer questions about past agent runs from their recordings
+* **[Continuum-AI-Corp/orca-replay](https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay) ⭐ 1,270 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01** - Answer questions about past agent runs from their recordings
 
-* **[abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) ⭐ 1,257 | 🐛 0 | 📅 2026-11-25** - Clean, honest dashboard UI for web and SwiftUI
+* **[abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) ⭐ 1,266 | 🐛 0 | 📅 2026-11-25** - Clean, honest dashboard UI for web and SwiftUI
 
-* **[rorkai/app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) ⭐ 1,164 | 🐛 1 | 🌐 Python | 📅 2026-11-30** - Automate App Store deployments and management using ASC CLI
+* **[rorkai/app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) ⭐ 1,165 | 🐛 2 | 🌐 Python | 📅 2026-12-03** - Automate App Store deployments and management using ASC CLI
 
-* **[Innei/ryugi](https://github.com/Innei/ryugi) ⭐ 1,132 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01** - Interactive artboards, design docs and reviews for coding agents
+* **[Innei/ryugi](https://github.com/Innei/ryugi) ⭐ 1,138 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-02** - Interactive artboards, design docs and reviews for coding agents
 
-* **[superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) ⭐ 1,108 | 🐛 6 | 🌐 JavaScript | 📅 2026-08-21** - Creates design systems from existing codebases and iterates UI drafts
+* **[superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) ⭐ 1,114 | 🐛 7 | 🌐 JavaScript | 📅 2026-08-21** - Creates design systems from existing codebases and iterates UI drafts
 
-* **[unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill) ⭐ 954 | 🐛 5 | 🌐 Rust | 📅 2026-11-30** - Search, call, and read websites via hosted API or MCP
+* **[unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse/tree/main/skill) ⭐ 957 | 🐛 5 | 🌐 Rust | 📅 2026-11-30** - Search, call, and read websites via hosted API or MCP
 
-* **[agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) ⭐ 937 | 🐛 1 | 🌐 JavaScript | 📅 2026-08-06** - Builds websites gated by an anti-slop linter and motion QA
+* **[agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) ⭐ 938 | 🐛 1 | 🌐 JavaScript | 📅 2026-08-06** - Builds websites gated by an anti-slop linter and motion QA
 
-* **[laolaoshiren/zh-code-reviewer](https://github.com/laolaoshiren/claude-code-skills-zh/tree/main/skills/zh-code-reviewer) ⭐ 930 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - Chinese-output code review skill with structured findings and fix suggestions
+* **[laolaoshiren/zh-code-reviewer](https://github.com/laolaoshiren/claude-code-skills-zh/tree/main/skills/zh-code-reviewer) ⭐ 931 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - Chinese-output code review skill with structured findings and fix suggestions
 
-* **[sno-ai/sno-station-skills](https://github.com/sno-ai/sno-station-skills) ⭐ 875 | 🐛 9 | 🌐 Shell | 📅 2026-12-02** - Claude Code and Codex skills: cross-vendor review, quota handoff
+* **[sno-ai/sno-station-skills](https://github.com/sno-ai/sno-station-skills) ⭐ 876 | 🐛 7 | 🌐 Shell | 📅 2026-12-02** - Claude Code and Codex skills: cross-vendor review, quota handoff
 
-* **[aeonfun/aeon](https://github.com/aeonfun/aeon) ⭐ 801 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01** - 70+ Claude Code skills + autonomous GitHub Actions agent framework
+* **[aeonfun/aeon](https://github.com/aeonfun/aeon) ⭐ 802 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-03** - 70+ Claude Code skills + autonomous GitHub Actions agent framework
 
-* **[plasma-ai/fractal](https://github.com/plasma-ai/fractal/tree/main/fractal/skills/fractal) ⭐ 800 | 🐛 8 | 🌐 Python | 📅 2026-11-30** - Bounded hierarchical agent loops in isolated git worktrees
+* **[plasma-ai/fractal](https://github.com/plasma-ai/fractal/tree/main/fractal/skills/fractal) ⭐ 800 | 🐛 9 | 🌐 Python | 📅 2026-12-03** - Bounded hierarchical agent loops in isolated git worktrees
 
 * **[ZhangHanDong/makepad-skills](https://github.com/ZhangHanDong/makepad-skills) ⭐ 751 | 🐛 0 | 📅 2026-04-07** - Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging, and troubleshooting.
 
 * **[alinaqi/maggy](https://github.com/alinaqi/maggy) ⭐ 713 | 🐛 1 | 🌐 Python | 📅 2026-11-27** - Opinionated project initialization with security-first guardrails, spec-driven atomic todos, LLM testing patterns, and CLI tool orchestration (gh, vercel, supabase)
 
-* **[ehmo/platform-design-skills](https://github.com/ehmo/platform-design-skills) ⭐ 663 | 🐛 2 | 📅 2026-11-30** - 300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps
+* **[ehmo/platform-design-skills](https://github.com/ehmo/platform-design-skills) ⭐ 667 | 🐛 3 | 📅 2026-11-30** - 300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps
 
-* **[marvkr/better-design](https://github.com/marvkr/better-design/tree/main/skills/better-design) ⭐ 615 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23** - Build and review interfaces with Better Design design systems
+* **[orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) ⭐ 648 | 🐛 9 | 🌐 Shell | 📅 2026-12-03** - Punch list, clock-out gate and receipts for long agent runs
 
-* **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements) ⭐ 615 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30** - Write emails, pages, PDFs and images as React components
+* **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements) ⭐ 624 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-03** - Write emails, pages, PDFs and images as React components
 
-* **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing) ⭐ 615 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30** - Preview and check any HTML email in Outlook and Gmail
+* **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing) ⭐ 624 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-03** - Preview and check any HTML email in Outlook and Gmail
 
-* **[orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) ⭐ 608 | 🐛 33 | 🌐 Shell | 📅 2026-12-01** - Punch list, clock-out gate and receipts for long agent runs
+* **[marvkr/better-design](https://github.com/marvkr/better-design/tree/main/skills/better-design) ⭐ 618 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-23** - Build and review interfaces with Better Design design systems
 
 * **[NoizAI/skills](https://github.com/NoizAI/skills) ⭐ 540 | 🐛 5 | 🌐 Python | 📅 2026-09-28** - Human-like TTS workflows with local/cloud APIs and app delivery
 
-* **[kyy-logs/code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill) ⭐ 523 | 🐛 2 | 🌐 Python | 📅 2026-12-01** - Evidence-backed static code review with a JSON-derived merge gate
+* **[kyy-logs/code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill) ⭐ 523 | 🐛 2 | 🌐 Python | 📅 2026-12-03** - Evidence-backed static code review with a JSON-derived merge gate
 
-* **[sanjay3290/postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) ⭐ 464 | 🐛 5 | 🌐 Python | 📅 2026-11-02** - Execute safe read-only SQL queries against PostgreSQL databases
+* **[sanjay3290/postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) ⭐ 465 | 🐛 5 | 🌐 Python | 📅 2026-11-02** - Execute safe read-only SQL queries against PostgreSQL databases
 
-* **[sanjay3290/deep-research](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) ⭐ 464 | 🐛 5 | 🌐 Python | 📅 2026-11-02** - Autonomous multi-step research using Gemini Deep Research Agent
+* **[sanjay3290/deep-research](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) ⭐ 465 | 🐛 5 | 🌐 Python | 📅 2026-11-02** - Autonomous multi-step research using Gemini Deep Research Agent
 
 * **[baskduf/codex-fable5](https://github.com/baskduf/FableCodex/tree/main/plugins/codex-fable5/skills/codex-fable5) ⭐ 435 | 🐛 11 | 🌐 Python | 📅 2026-07-26** - Evidence-based workflow gates for Codex
 
+* **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser) ⭐ 434 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02** - Real Chrome browser automation and Playwright playbooks for coding agents
+
 * **[testdino-hq/playwright-skill](https://github.com/testdino-hq/playwright-skill) ⭐ 429 | 🐛 0 | 📅 2026-11-25** - 70+ production-tested Playwright automation testing patterns: E2E, POM, CI/CD, migrations, CLI
 
-* **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser) ⭐ 426 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-01** - Real Chrome browser automation and Playwright playbooks for coding agents
-
-* **[LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) ⭐ 399 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - TestMu AI (Formerly LambdaTest) Skills is a curated collection of Agent Skills that teach AI coding assistants how to write production-grade test automation.
+* **[LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) ⭐ 400 | 🐛 5 | 🌐 Python | 📅 2026-11-17** - TestMu AI (Formerly LambdaTest) Skills is a curated collection of Agent Skills that teach AI coding assistants how to write production-grade test automation.
 
 * **[zxkane/aws-skills](https://github.com/zxkane/aws-skills) ⭐ 380 | 🐛 0 | 🌐 Python | 📅 2026-06-15** - AWS development with infrastructure automation and cloud architecture patterns
 
-* **[zscole/model-hierarchy-skill](https://github.com/zscole/model-hierarchy-skill) ⭐ 345 | 🐛 3 | 🌐 Python | 📅 2026-02-16** - Cost-optimized model routing based on task complexity
+* **[zscole/model-hierarchy-skill](https://github.com/zscole/model-hierarchy-skill) ⭐ 344 | 🐛 3 | 🌐 Python | 📅 2026-02-16** - Cost-optimized model routing based on task complexity
 
-* **[swiftlysingh/excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli) ⭐ 322 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01** - Turn text, JSON, or Graphviz DOT into editable Excalidraw diagrams
+* **[swiftlysingh/excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli) ⭐ 322 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02** - Turn text, JSON, or Graphviz DOT into editable Excalidraw diagrams
 
-* **[uucz/moyu](https://github.com/uucz/moyu) ⭐ 314 | 🐛 0 | 🌐 Python | 📅 2026-11-23** - Anti-over-engineering skill with 5 variants and 10 platforms
+* **[uucz/moyu](https://github.com/uucz/moyu) ⭐ 316 | 🐛 0 | 🌐 Python | 📅 2026-11-23** - Anti-over-engineering skill with 5 variants and 10 platforms
 
-* **[drogers0/github-image-upload](https://github.com/drogers0/gh-image/tree/main/skills/github-image-upload) ⭐ 285 | 🐛 3 | 🌐 Go | 📅 2026-11-04** - Attach screenshots, PDFs, logs, zips, and videos to GitHub PRs, issues, and comments, returning canonical user-attachments URLs. GitHub has no public attachment-upload API. Works with Claude Code, Codex, Cursor, and Gemini CLI
+* **[drogers0/github-image-upload](https://github.com/drogers0/gh-image/tree/main/skills/github-image-upload) ⭐ 285 | 🐛 4 | 🌐 Go | 📅 2026-11-04** - Attach screenshots, PDFs, logs, zips, and videos to GitHub PRs, issues, and comments, returning canonical user-attachments URLs. GitHub has no public attachment-upload API. Works with Claude Code, Codex, Cursor, and Gemini CLI
 
-* **[scarletkc/vexor](https://github.com/scarletkc/vexor) ⭐ 250 | 🐛 7 | 🌐 Python | 📅 2026-10-31** - Vector-powered CLI for semantic file search with a Claude/Codex skill
+* **[dembrandt/dembrandt-skills](https://github.com/dembrandt/dembrandt-skills) ⭐ 251 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-03** - UX and design system skills: hierarchy, typography, accessibility, interactions
 
-* **[dembrandt/dembrandt-skills](https://github.com/dembrandt/dembrandt-skills) ⭐ 249 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28** - UX and design system skills: hierarchy, typography, accessibility, interactions
+* **[scarletkc/vexor](https://github.com/scarletkc/vexor) ⭐ 250 | 🐛 8 | 🌐 Python | 📅 2026-10-31** - Vector-powered CLI for semantic file search with a Claude/Codex skill
 
 * **[edonadei/evaluate-skill](https://github.com/edonadei/caliper/tree/main/skills/evaluate-skill) ⭐ 239 | 🐛 13 | 🌐 Python | 📅 2026-11-28** - Measures skill reliability with repeated runs, with and without it
 
-* **[scarletkc/agents](https://github.com/scarletkc/agents) ⭐ 232 | 🐛 4 | 🌐 Python | 📅 2026-11-02** - Reusable standards and workflow skills for AI coding agents
+* **[coderabbitai/skills](https://github.com/coderabbitai/skills) ⭐ 232 | 🐛 45 | 🌐 Python | 📅 2026-12-02** - Code review and PR autofix workflows for coding agents
 
-* **[coderabbitai/skills](https://github.com/coderabbitai/skills) ⭐ 231 | 🐛 45 | 🌐 Python | 📅 2026-12-01** - Code review and PR autofix workflows for coding agents
+* **[scarletkc/agents](https://github.com/scarletkc/agents) ⭐ 232 | 🐛 4 | 🌐 Python | 📅 2026-11-02** - Reusable standards and workflow skills for AI coding agents
 
 * **[Kayforkind/reimagine-it](https://github.com/Kayforkind/reimagine-it) ⭐ 218 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-28** - Redesign HTML pages using only their existing content
 
 * **[jthack/ffuf-claude-skill](https://github.com/jthack/ffuf_claude_skill) ⭐ 216 | 🐛 2 | 🌐 Python | 📅 2025-10-16** - Web fuzzing with ffuf
 
-* **[csthink/dashmotion](https://github.com/csthink/dashmotion/tree/main/skills/dashmotion) ⭐ 207 | 🐛 1 | 🌐 HTML | 📅 2026-06-16** - Animated technical diagrams from plain English or Mermaid, self-contained HTML/SVG
+* **[csthink/dashmotion](https://github.com/csthink/dashmotion/tree/main/skills/dashmotion) ⭐ 208 | 🐛 1 | 🌐 HTML | 📅 2026-06-16** - Animated technical diagrams from plain English or Mermaid, self-contained HTML/SVG
 
-* **[fullselfbrowsing/fsb](https://github.com/fullselfbrowsing/FSB/tree/main/skills/fsb) ⭐ 205 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-02** - Drive your signed-in Chromium browser through FSB's MCP tools
+* **[fullselfbrowsing/fsb](https://github.com/fullselfbrowsing/FSB/tree/main/skills/fsb) ⭐ 205 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-03** - Drive your signed-in Chromium browser through FSB's MCP tools
 
 * **[hqhq1025/skill-optimizer](https://github.com/hqhq1025/skill-optimizer) ⭐ 198 | 🐛 1 | 🌐 Python | 📅 2026-05-14** - Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent
 
-* **[off-grid-ai/skills](https://github.com/off-grid-ai/skills) ⭐ 188 | 🐛 0 | 🌐 Python | 📅 2026-11-27** - 49 skills for testing, design review, refactoring and deploys
+* **[off-grid-ai/skills](https://github.com/off-grid-ai/skills) ⭐ 191 | 🐛 0 | 🌐 Python | 📅 2026-12-02** - 49 skills for testing, design review, refactoring and deploys
 
-* **[CHSZLab/aae](https://github.com/CHSZLab/AgenticAlgorithmEngineering) ⭐ 179 | 🐛 7 | 🌐 Python | 📅 2026-11-27** - Hypothesis-driven performance optimization with verified patches and PDF reports
+* **[CHSZLab/aae](https://github.com/CHSZLab/AgenticAlgorithmEngineering) ⭐ 183 | 🐛 4 | 🌐 Python | 📅 2026-11-27** - Hypothesis-driven performance optimization with verified patches and PDF reports
 
-* **[supercorp-ai/supercov](https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov) ⭐ 175 | 🐛 5 | 🌐 Rust | 📅 2026-12-01** - Measure test coverage and write tests for untested code
+* **[supercorp-ai/supercov](https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov) ⭐ 176 | 🐛 14 | 🌐 Rust | 📅 2026-12-03** - Measure test coverage and write tests for untested code
 
-* **[UiPath/check-skill](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill) ⭐ 163 | 🐛 32 | 🌐 Python | 📅 2026-12-01** - Measures whether a Claude Code skill triggers: precision and recall
+* **[UiPath/check-skill](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill) ⭐ 163 | 🐛 32 | 🌐 Python | 📅 2026-12-03** - Measures whether a Claude Code skill triggers: precision and recall
 
-* **[UiPath/task](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/task) ⭐ 163 | 🐛 32 | 🌐 Python | 📅 2026-12-01** - Turns plain English into validated eval tasks for coding agents
+* **[UiPath/task](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/task) ⭐ 163 | 🐛 32 | 🌐 Python | 📅 2026-12-03** - Turns plain English into validated eval tasks for coding agents
 
 * **[9929y/mesh-gradient-generation](https://github.com/9929y/mesh-gradient-generation) ⭐ 153 | 🐛 0 | 🌐 HTML | 📅 2026-11-11** - Create editable mesh gradients with Figma and SVG workflows
 
-* **[salemalem/npmscan-mcp-plugin](https://github.com/salemalem/npmscan-mcp-plugin) ⭐ 152 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27** - Audit npm packages for malware and trust vulnerabilities
+* **[salemalem/npmscan-mcp-plugin](https://github.com/salemalem/npmscan-mcp-plugin) ⭐ 151 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02** - Audit npm packages for malware and trust vulnerabilities
 
-* **[hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md) ⭐ 148 | 🐛 10 | 🌐 Python | 📅 2026-12-01** - Lint agent instructions for ambiguous tools and missing bounds
+* **[hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md) ⭐ 149 | 🐛 10 | 🌐 Python | 📅 2026-12-01** - Lint agent instructions for ambiguous tools and missing bounds
 
 * **[reliefeai/browser-relay](https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay) ⭐ 138 | 🐛 6 | 🌐 JavaScript | 📅 2026-09-17** - Control an existing logged-in Chrome without stealing focus
 
-* **[ollygarden/opentelemetry-agent-skills](https://github.com/ollygarden/opentelemetry-agent-skills) ⭐ 126 | 🐛 4 | 🌐 Go | 📅 2026-12-01** - Vendor-neutral OpenTelemetry skills: SDKs, Collector, OTTL, semantic conventions
+* **[ollygarden/opentelemetry-agent-skills](https://github.com/ollygarden/opentelemetry-agent-skills) ⭐ 127 | 🐛 6 | 🌐 Go | 📅 2026-12-02** - Vendor-neutral OpenTelemetry skills: SDKs, Collector, OTTL, semantic conventions
 
-* **[JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) ⭐ 121 | 🐛 46 | 🌐 JavaScript | 📅 2026-12-02** - Design, UI polish, code review grading, AI evals, SEO audits.
+* **[JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) ⭐ 121 | 🐛 45 | 🌐 JavaScript | 📅 2026-12-03** - Design, UI polish, code review grading, AI evals, SEO audits.
 
 * **[BingoWon/apple-dev-docs](https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs) ⭐ 117 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-26** - Search Apple developer docs and WWDC transcripts via MCP/CLI
 
@@ -1877,33 +1877,33 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 * **[thedesignproject/agentic-design-systems](https://github.com/thedesignproject/agent-skills/tree/main/skills/agentic-design-systems) ⭐ 110 | 🐛 11 | 🌐 HTML | 📅 2026-12-01** - Scaffolds AI-readable design systems for agents
 
-* **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page) ⭐ 109 | 🐛 0 | 🌐 Python | 📅 2026-11-23** - Check a web page by driving every control in Chromium
+* **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page) ⭐ 109 | 🐛 1 | 🌐 Python | 📅 2026-12-03** - Check a web page by driving every control in Chromium
 
 * **[omkamal/pypict-skill](https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md) ⭐ 106 | 🐛 0 | 🌐 Python | 📅 2026-03-22** - Pairwise test generation
 
 * **[soba-labs/langchain-agent-skills](https://github.com/soba-labs/langchain-agent-skills) ⭐ 106 | 🐛 0 | 🌐 Python | 📅 2026-11-11** - LangChain, LangGraph, LangSmith and Deep Agents development skills
 
-* **[Kevin7Qi/codex-collab](https://github.com/Kevin7Qi/codex-collab) ⭐ 100 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01** - Collaborate with Codex from Claude Code
+* **[Kevin7Qi/codex-collab](https://github.com/Kevin7Qi/codex-collab) ⭐ 100 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-03** - Collaborate with Codex from Claude Code
 
 * **[muthuishere/hand-drawn-diagrams](https://github.com/muthuishere/hand-drawn-diagrams) ⭐ 96 | 🐛 2 | 🌐 Python | 📅 2026-09-27** - Generate hand-drawn Excalidraw diagrams from a prompt — animated SVG, hosted edit link, and PNG export. Works with Claude Code, Codex, Gemini CLI, and any agent supporting standard skill paths
 
-* **[mobbin/redesign-screen](https://github.com/mobbin/skills/tree/main/skills/redesign-screen) ⭐ 92 | 🐛 0 | 🌐 HTML | 📅 2026-11-26** - Redesign screens using patterns from real shipped apps
+* **[mobbin/redesign-screen](https://github.com/mobbin/skills/tree/main/skills/redesign-screen) ⭐ 94 | 🐛 0 | 🌐 HTML | 📅 2026-11-26** - Redesign screens using patterns from real shipped apps
 
-* **[mobbin/search](https://github.com/mobbin/skills/tree/main/skills/search) ⭐ 92 | 🐛 0 | 🌐 HTML | 📅 2026-11-26** - Search 600k+ real app screens, flows and sections
+* **[mobbin/search](https://github.com/mobbin/skills/tree/main/skills/search) ⭐ 94 | 🐛 0 | 🌐 HTML | 📅 2026-11-26** - Search 600k+ real app screens, flows and sections
 
 * **[eduardo-sl/go-agent-skills](https://github.com/eduardo-sl/go-agent-skills) ⭐ 90 | 🐛 2 | 🌐 Shell | 📅 2026-10-15** - Curated Go skills for code review, concurrency, testing, and architecture
 
-* **[prisma/skills](https://github.com/prisma/skills) ⭐ 80 | 🐛 6 | 📅 2026-12-01** - Official Prisma skills: ORM, Postgres, Compute and migrations
+* **[prisma/skills](https://github.com/prisma/skills) ⭐ 81 | 🐛 6 | 📅 2026-12-02** - Official Prisma skills: ORM, Postgres, Compute and migrations
 
 * **[Cap-go/capgo-skills](https://github.com/Cap-go/capgo-skills) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-12** - Capacitor app upgrades, live updates, native builds and migrations
 
-* **[krisyangdev/motionboard](https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard) ⭐ 76 | 🐛 0 | 🌐 HTML | 📅 2026-11-30** - Make product launch films from 38 Apple/Linear-style shot recipes.
+* **[krisyangdev/motionboard](https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard) ⭐ 77 | 🐛 0 | 🌐 HTML | 📅 2026-12-02** - Make product launch films from 38 Apple/Linear-style shot recipes.
 
 * **[skymanbp/cc-tree](https://github.com/skymanbp/cc-tree) ⭐ 74 | 🐛 5 | 🌐 Python | 📅 2026-11-04** - Auditable radial-tree exploration for brainstorming, critique, design and code audit
 
 * **[fvadicamo/dev-agent-skills](https://github.com/fvadicamo/dev-agent-skills) ⭐ 72 | 🐛 13 | 🌐 Shell | 📅 2026-09-11** - Git and GitHub workflow skills for commits, PRs, and code reviews
 
-* **[fishzjp/qa-skills](https://github.com/fishzjp/qa-skills) ⭐ 71 | 🐛 3 | 🌐 Python | 📅 2026-12-01** - QA engineering for AI coding agents: full lifecycle, measured gains
+* **[fishzjp/qa-skills](https://github.com/fishzjp/qa-skills) ⭐ 72 | 🐛 4 | 🌐 Python | 📅 2026-12-02** - QA engineering for AI coding agents: full lifecycle, measured gains
 
 * **[wendylabsinc/claude-skills](https://github.com/wendylabsinc/claude-skills) ⭐ 64 | 🐛 3 | 🌐 Swift | 📅 2026-11-18** - Swift Server development guidance with linting tool for best practices
 
@@ -1917,11 +1917,11 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 * **[kulchankas/paranoid](https://github.com/kulchankas/paranoid) ⭐ 49 | 🐛 6 | 🌐 Python | 📅 2026-10-25** - Pentests your running app: find, prove, patch, re-verify
 
-* **[HKTITAN/skills](https://github.com/HKTITAN/skills) ⭐ 47 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01** - UI craft, design tokens, SVG, sound and launch film skills
+* **[aurite-ai/agent-verifier](https://github.com/Aurite-ai/agent-verifier) ⭐ 47 | 🐛 1 | 📅 2026-11-30** - Reviews AI agent code for secrets, unbounded loops, hallucinated tools
 
-* **[aurite-ai/agent-verifier](https://github.com/Aurite-ai/agent-verifier) ⭐ 46 | 🐛 1 | 📅 2026-11-30** - Reviews AI agent code for secrets, unbounded loops, hallucinated tools
+* **[HKTITAN/skills](https://github.com/HKTITAN/skills) ⭐ 47 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02** - UI craft, design tokens, SVG, sound and launch film skills
 
-* **[Rootly-AI-Labs/rootly-incident-responder](https://github.com/rootlyhq/rootly-mcp-server/blob/main/examples/skills/rootly-incident-responder.md) ⭐ 45 | 🐛 4 | 🌐 Python | 📅 2026-11-30** - AI-powered incident response with ML similarity matching, solution suggestions, and on-call coordination. Requires [Rootly MCP Server](https://github.com/rootlyhq/rootly-mcp-server) ⭐ 45 | 🐛 4 | 🌐 Python | 📅 2026-11-30
+* **[Rootly-AI-Labs/rootly-incident-responder](https://github.com/rootlyhq/rootly-mcp-server/blob/main/examples/skills/rootly-incident-responder.md) ⭐ 45 | 🐛 5 | 🌐 Python | 📅 2026-12-03** - AI-powered incident response with ML similarity matching, solution suggestions, and on-call coordination. Requires [Rootly MCP Server](https://github.com/rootlyhq/rootly-mcp-server) ⭐ 45 | 🐛 5 | 🌐 Python | 📅 2026-12-03
 
 * **[hermes-labs-ai/little-canary](https://github.com/hermes-labs-ai/little-canary/blob/main/.agents/skills/little-canary/SKILL.md) ⭐ 43 | 🐛 4 | 🌐 Python | 📅 2026-11-30** - Screen inbound text with a sacrificial canary
 
@@ -1929,9 +1929,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 * **[SandeepAi369/agent-first-browse](https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse) ⭐ 36 | 🐛 0 | 🌐 Python | 📅 2026-11-28** - Token-efficient Playwright browser automation skill and zero-API MCP server
 
-* **[anasfik/FlutterGuard](https://github.com/anasfik/FlutterGuard/tree/main/skill) ⭐ 35 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Static security audit of released Flutter APKs on Android
+* **[gal-a/qikly](https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly) ⭐ 35 | 🐛 6 | 🌐 Python | 📅 2026-12-02** - Writes pytest suites from criteria the coding agent never sees
 
-* **[gal-a/qikly](https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly) ⭐ 34 | 🐛 6 | 🌐 Python | 📅 2026-12-01** - Writes pytest suites from criteria the coding agent never sees
+* **[anasfik/FlutterGuard](https://github.com/anasfik/FlutterGuard/tree/main/skill) ⭐ 35 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29** - Static security audit of released Flutter APKs on Android
 
 * **[0design/unslop-skill](https://github.com/0design/unslop-skill) ⭐ 34 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-26** - Audit plugin for Claude Code and Codex
 
@@ -1941,7 +1941,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 * **[metalbear-co/skills](https://github.com/metalbear-co/skills) ⭐ 31 | 🐛 1 | 🌐 Python | 📅 2026-12-01** - Skills that let agents code and test against your Kubernetes cluster using mirrord
 
-* **[celo-org/celopedia](https://github.com/celo-org/celopedia-skills/tree/main/skills/celopedia-skill) ⭐ 31 | 🐛 12 | 🌐 Shell | 📅 2026-12-01** - Verified Celo contracts, protocols, MiniPay, grants, and agent tooling
+* **[celo-org/celopedia](https://github.com/celo-org/celopedia-skills/tree/main/skills/celopedia-skill) ⭐ 31 | 🐛 11 | 🌐 Shell | 📅 2026-12-02** - Verified Celo contracts, protocols, MiniPay, grants, and agent tooling
 
 * **[dannwaneri/spec-writer](https://github.com/dannwaneri/spec-writer) ⭐ 29 | 🐛 0 | 📅 2026-03-18** - Turns vague requests into spec, plan, and tasks
 
@@ -1949,31 +1949,31 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 * **[rainmanjam/poka-yoke](https://github.com/rainmanjam/poka-yoke) ⭐ 26 | 🐛 3 | 🌐 Python | 📅 2026-10-27** - Make misuse unrepresentable: audit, design, and enforce mistake-proofing devices
 
-* **[szarkans/multi](https://github.com/szarkans/multi) ⭐ 26 | 🐛 9 | 🌐 Shell | 📅 2026-11-18** - several models review the same code, one merged report
+* **[szarkans/multi](https://github.com/szarkans/multi) ⭐ 26 | 🐛 9 | 🌐 Shell | 📅 2026-12-03** - several models review the same code, one merged report
 
 * **[d1vai/d1v](https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md) ⭐ 25 | 🐛 0 | 🌐 Rust | 📅 2026-09-04** - Deploy web projects with verified previews and confirmed production releases
 
 * **[exadel-inc/agentic-readiness-assessment](https://github.com/exadel-inc/agentic-readiness-assessment/tree/main/skills/agentic-readiness-assessment) ⭐ 25 | 🐛 1 | 🌐 Python | 📅 2026-11-30** - Assess repository readiness for AI coding agents and prioritize fixes.
 
+* **[hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui) ⭐ 23 | 🐛 4 | 🌐 Python | 📅 2026-11-30** - Design Telegram bot keyboards, widgets and Mini Apps
+
 * **[izzzzzi/assh](https://github.com/izzzzzi/agent-assh/tree/main/skills/assh) ⭐ 22 | 🐛 0 | 🌐 Go | 📅 2026-11-09** - SSH over persistent tmux sessions with paginated remote output
 
-* **[hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui) ⭐ 22 | 🐛 4 | 🌐 Python | 📅 2026-11-30** - Design Telegram bot keyboards, widgets and Mini Apps
+* **[ethos-link/rails-conventions](https://github.com/ethos-link/rails-conventions) ⭐ 20 | 🐛 0 | 🌐 Ruby | 📅 2026-12-02** - Rails 8 conventions for consistent production code changes
 
-* **[ethos-link/rails-conventions](https://github.com/ethos-link/rails-conventions) ⭐ 20 | 🐛 0 | 🌐 Ruby | 📅 2026-12-01** - Rails 8 conventions for consistent production code changes
-
-* **[nodemaven/skills](https://github.com/nodemaven/skills) ⭐ 20 | 🐛 0 | 📅 2026-12-01** - Residential proxies, Google search scraping, proxy benchmarking and troubleshooting
+* **[nodemaven/skills](https://github.com/nodemaven/skills) ⭐ 20 | 🐛 0 | 📅 2026-12-02** - Residential proxies, Google search scraping, proxy benchmarking and troubleshooting
 
 * **[buddy/buddy](https://github.com/buddy/buddy-plugin/tree/main/skills/buddy) ⭐ 20 | 🐛 0 | 📅 2026-11-25** - Deploy apps, run pipelines and expose ports with Buddy
 
 * **[speakeasy-api/sdk-generation-skills](https://github.com/speakeasy-api/sdk-generation-skills) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-02-10** - Generate SDKs, MCP servers, and Terraform providers from OpenAPI specs
 
-* **[momentic-ai/skills](https://github.com/momentic-ai/skills) ⭐ 18 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02** - Write, run, and repair Momentic browser and mobile E2E tests
+* **[momentic-ai/skills](https://github.com/momentic-ai/skills) ⭐ 18 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-03** - Write, run, and repair Momentic browser and mobile E2E tests
 
 * **[KyungHwanKim-devs/kubegap](https://github.com/KyungHwanKim-devs/kubegap) ⭐ 17 | 🐛 12 | 🌐 Python | 📅 2026-11-15** - Read-only Kubernetes operations gap audit with Markdown report
 
 * **[GAURAV-1313/codecall](https://github.com/GAURAV-1313/codecall/tree/main/plugins/codecall/skills/codecall) ⭐ 16 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29** - Quizzes you on agent-written code, traces flows, runs debugging drills
 
-* **[allxsmith/bestax](https://github.com/allxsmith/bestax/tree/main/skills) ⭐ 15 | 🐛 101 | 🌐 TypeScript | 📅 2026-12-02** - Build Bulma React pages, forms, and themes with Bestax
+* **[allxsmith/bestax](https://github.com/allxsmith/bestax/tree/main/skills) ⭐ 15 | 🐛 92 | 🌐 TypeScript | 📅 2026-12-03** - Build Bulma React pages, forms, and themes with Bestax
 
 * **[efremidze/swift-patterns-skill](https://github.com/efremidze/swift-patterns-skill/tree/main/swift-patterns) ⭐ 14 | 🐛 1 | 📅 2026-03-16** - Modern Swift/SwiftUI best practices
 
@@ -1987,13 +1987,13 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 * **[Maksim-Burtsev/simple-man](https://github.com/Maksim-Burtsev/simple-man) ⭐ 11 | 🐛 4 | 🌐 Python | 📅 2026-12-01** - Strips praise, recaps and filler from agent answers while keeping every fact you act on: findings carry location and fix, refusals carry the safe procedure, tutorials stay long-form. Benchmarked on 1,793 preregistered live calls with raw records committed. Works with Claude Code, Codex, Gemini CLI, Cursor
 
-* **[kensaurus/skills](https://github.com/kensaurus/skills) ⭐ 10 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-17** - Ready-made playbooks your coding agent auto-triggers
+* **[kensaurus/skills](https://github.com/kensaurus/skills) ⭐ 10 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-03** - Ready-made playbooks your coding agent auto-triggers
 
 * **[lindblomstefan/skills-library](https://github.com/lindblomstefan/skills-library) ⭐ 5 | 🐛 8 | 🌐 JavaScript | 📅 2026-09-06** - Guided discovery skill for Claude Code: runs an interview to recommend from a catalog of 100+ AI skills; records session feedback that validates candidates over time
 
 * **[hasuwini77/3d-logo](https://github.com/hasuwini77/3d-logo-skill) ⭐ 5 | 🐛 4 | 📅 2026-11-29** - Turn any logo into a 3D spinning coin React component
 
-* **[moxno/privacyscrubber-guard](https://github.com/moxno/privacyscrubber-mcp/tree/main/skills/privacyscrubber-guard) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27** - Sanitize PII and secrets in RAM before agent calls
+* **[moxno/privacyscrubber-guard](https://github.com/moxno/privacyscrubber-mcp/tree/main/skills/privacyscrubber-guard) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02** - Sanitize PII and secrets in RAM before agent calls
 
 * **[hedralab/eskill](https://github.com/hedralab/eskill) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-10-07** - Meta-skill to build top-tier Agent Skills: spec-compliant SKILL.md, eval loop, validator, market research, numbered-file pipeline
 
@@ -2004,29 +2004,29 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">Context Engineering</h3></summary>
 
-* **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ⭐ 121,192 | 🐛 87 | 🌐 TypeScript | 📅 2026-12-02** - Compresses and persists agent memory across sessions
-* **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ⭐ 116,469 | 🐛 176 | 🌐 Python | 📅 2026-11-24** - Multi-platform search CLI for 17 sites including Chinese platforms
-* **[muratcankoylan/context-fundamentals](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-fundamentals) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Understand what context is, why it matters, and the anatomy of context in agent systems
-* **[muratcankoylan/context-degradation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-degradation) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Recognize patterns of context failure: lost-in-middle, poisoning, distraction, and clash
-* **[muratcankoylan/context-compression](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Design and evaluate compression strategies for long-running sessions
-* **[muratcankoylan/context-optimization](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-optimization) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Apply compaction, masking, and caching strategies
-* **[muratcankoylan/multi-agent-patterns](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/multi-agent-patterns) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Master orchestrator, peer-to-peer, and hierarchical multi-agent architectures
-* **[muratcankoylan/memory-systems](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Design short-term, long-term, and graph-based memory architectures
-* **[muratcankoylan/tool-design](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Build tools that agents can use effectively, including architectural reduction patterns
-* **[muratcankoylan/evaluation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/evaluation) ⭐ 18,468 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Build evaluation frameworks for agent systems
-* **[rebelytics/task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all) ⭐ 4,081 | 🐛 27 | 🌐 Markdown | 📅 2026-11-27** - Meta-skill for continuous skill improvement & automatic skill creation.
-* **[NeoLabHQ/prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/customaize-agent/skills/prompt-engineering) ⭐ 1,867 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Widely used prompt engineering techniques and patterns, including Anthropic best practices and agent persuasion principles.
-* **[vshulcz/deja-history](https://github.com/vshulcz/deja-vu/tree/main/claude-plugin/skills/deja-history) ⭐ 1,716 | 🐛 2 | 🌐 Go | 📅 2026-12-01** - Searches your own past sessions across 43 coding agents
-* **[vshulcz/deja-search](https://github.com/vshulcz/deja-vu/tree/main/skills/deja-search) ⭐ 1,716 | 🐛 2 | 🌐 Go | 📅 2026-12-01** - CLI session recall and blame across 43 coding agents
-* **[vshulcz/deja-reflect](https://github.com/vshulcz/deja-vu/tree/main/skills/deja-reflect) ⭐ 1,716 | 🐛 2 | 🌐 Go | 📅 2026-12-01** - Distill recurring agent fixes into project rules files
-* **[JayPokale/chisle](https://github.com/JayPokale/Chisle/tree/main/skills/chisle) ⭐ 1,300 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-27** - Cuts agent tokens: terse prose, lean code, trimmed tool output
-* **[Qiuner/birdview](https://github.com/Qiuner/birdview) ⭐ 712 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30** - Put architecture and constraints at the center of AI coding
+* **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ⭐ 121,439 | 🐛 107 | 🌐 TypeScript | 📅 2026-12-02** - Compresses and persists agent memory across sessions
+* **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) ⭐ 116,781 | 🐛 180 | 🌐 Python | 📅 2026-11-24** - Multi-platform search CLI for 17 sites including Chinese platforms
+* **[muratcankoylan/context-fundamentals](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-fundamentals) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Understand what context is, why it matters, and the anatomy of context in agent systems
+* **[muratcankoylan/context-degradation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-degradation) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Recognize patterns of context failure: lost-in-middle, poisoning, distraction, and clash
+* **[muratcankoylan/context-compression](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Design and evaluate compression strategies for long-running sessions
+* **[muratcankoylan/context-optimization](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-optimization) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Apply compaction, masking, and caching strategies
+* **[muratcankoylan/multi-agent-patterns](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/multi-agent-patterns) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Master orchestrator, peer-to-peer, and hierarchical multi-agent architectures
+* **[muratcankoylan/memory-systems](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Design short-term, long-term, and graph-based memory architectures
+* **[muratcankoylan/tool-design](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Build tools that agents can use effectively, including architectural reduction patterns
+* **[muratcankoylan/evaluation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/evaluation) ⭐ 18,478 | 🐛 59 | 🌐 Python | 📅 2026-11-27** - Build evaluation frameworks for agent systems
+* **[rebelytics/task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all) ⭐ 4,095 | 🐛 27 | 🌐 Markdown | 📅 2026-12-02** - Meta-skill for continuous skill improvement & automatic skill creation.
+* **[NeoLabHQ/prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/customaize-agent/skills/prompt-engineering) ⭐ 1,870 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-26** - Widely used prompt engineering techniques and patterns, including Anthropic best practices and agent persuasion principles.
+* **[vshulcz/deja-history](https://github.com/vshulcz/deja-vu/tree/main/claude-plugin/skills/deja-history) ⭐ 1,724 | 🐛 6 | 🌐 Go | 📅 2026-12-03** - Searches your own past sessions across 43 coding agents
+* **[vshulcz/deja-search](https://github.com/vshulcz/deja-vu/tree/main/skills/deja-search) ⭐ 1,724 | 🐛 6 | 🌐 Go | 📅 2026-12-03** - CLI session recall and blame across 43 coding agents
+* **[vshulcz/deja-reflect](https://github.com/vshulcz/deja-vu/tree/main/skills/deja-reflect) ⭐ 1,724 | 🐛 6 | 🌐 Go | 📅 2026-12-03** - Distill recurring agent fixes into project rules files
+* **[JayPokale/chisle](https://github.com/JayPokale/Chisle/tree/main/skills/chisle) ⭐ 1,304 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-27** - Cuts agent tokens: terse prose, lean code, trimmed tool output
+* **[Qiuner/birdview](https://github.com/Qiuner/birdview) ⭐ 713 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30** - Put architecture and constraints at the center of AI coding
 * **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory) ⭐ 348 | 🐛 0 | 🌐 Python | 📅 2026-11-25** - Cross-session, cross-machine long-term memory for Claude Code and Codex
 * **[ohad6k/emulo](https://github.com/ohad6k/emulo) ⭐ 305 | 🐛 15 | 🌐 HTML | 📅 2026-10-12** - Mines AI coding logs into personal agent profiles
 * **[oliver-zehentleitner/keep-the-why](https://github.com/oliver-zehentleitner/keep-the-why) ⭐ 240 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-01** - Preserves the reasoning behind a codebase — decisions, workarounds, rejected alternatives
-* **[tinqiao-oss/engramory](https://github.com/tinqiao-oss/engramory) ⭐ 214 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25** - Curated plain-Markdown long-term memory with a size-capped index
+* **[tinqiao-oss/engramory](https://github.com/tinqiao-oss/engramory) ⭐ 217 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25** - Curated plain-Markdown long-term memory with a size-capped index
 * **[zilliztech/mfs](https://github.com/zilliztech/mfs) ⭐ 160 | 🐛 4 | 🌐 Python | 📅 2026-07-31** - `mfs-find` / `mfs-ingest` skills that search, grep and read across your code, docs, chat (Slack/Gmail/Jira), databases and object stores as one file-like, searchable namespace; self-hosted with local ONNX embeddings
-* **[khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) ⭐ 151 | 🐛 2 | 🌐 Shell | 📅 2026-09-30** - Token audit, usage tracking, and swipe-to-delete skill pruning.
+* **[khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) ⭐ 153 | 🐛 2 | 🌐 Shell | 📅 2026-09-30** - Token audit, usage tracking, and swipe-to-delete skill pruning.
 * **[orziz/odai](https://github.com/orziz/odai/tree/main/skills/odai) ⭐ 131 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26** - Govern evidence, responsibility routing, safety boundaries, and verified delivery
 * **[Tubo2333/obsidian-knowledge-brain](https://github.com/Tubo2333/obsidian-knowledge-brain) ⭐ 101 | 🐛 1 | 🌐 Python | 📅 2026-07-02** - Cross-session knowledge memory and rule evolution for AI coding agents
 * **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore) ⭐ 101 | 🐛 0 | 🌐 Python | 📅 2026-11-25** - Cross-agent session relay and source-cited memory across coding assistants
@@ -2037,9 +2037,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 * **[stjbrown/agent-knowledge](https://github.com/stjbrown/agent-knowledge) ⭐ 47 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-01** - Maintains portable, cited agent knowledge bases in plain Markdown
 * **[hussi9/skill-router](https://github.com/hussi9/skill-router) ⭐ 41 | 🐛 0 | 🌐 Python | 📅 2026-11-28** - Routes each Claude Code prompt to the right installed skill
 * **[awrshift/agent-memory-kit](https://github.com/awrshift/agent-memory-kit) ⭐ 33 | 🐛 1 | 🌐 Python | 📅 2026-11-13** - Persistent memory with hooks, wiki, and daily synthesis for multi-project workflows
-* **[chrono-meta/context-doctor](https://github.com/chrono-meta/forge-harness/tree/main/plugins/fh-meta/skills/context-doctor) ⭐ 33 | 🐛 5 | 🌐 Shell | 📅 2026-12-01** - Generates .claudeignore and flags context bloat before it costs tokens
-* **[wrg32786/aigent-os](https://github.com/wrg32786/aigent-os) ⭐ 26 | 🐛 18 | 🌐 JavaScript | 📅 2026-12-01** - Claude Code auto-clear harness with capsule memory
-* **[amirkiarafiei/subagent-cli-skills](https://github.com/amirkiarafiei/subagent-cli-skills/tree/main/skills) ⭐ 13 | 🐛 1 | 🌐 Shell | 📅 2026-11-05** - Delegate heavy work to 15 other agent CLIs as subagents
+* **[chrono-meta/context-doctor](https://github.com/chrono-meta/forge-harness/tree/main/plugins/fh-meta/skills/context-doctor) ⭐ 33 | 🐛 5 | 🌐 Shell | 📅 2026-12-02** - Generates .claudeignore and flags context bloat before it costs tokens
+* **[wrg32786/aigent-os](https://github.com/wrg32786/aigent-os) ⭐ 26 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-02** - Claude Code auto-clear harness with capsule memory
+* **[amirkiarafiei/subagent-cli-skills](https://github.com/amirkiarafiei/subagent-cli-skills/tree/main/skills) ⭐ 14 | 🐛 1 | 🌐 Shell | 📅 2026-11-05** - Delegate heavy work to 15 other agent CLIs as subagents
 * **[RAKKUNN/vicem](https://github.com/RAKKUNN/vicem) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28** - Cross-agent context baton and 80-90% lossless code skeletonizer
 * **[dankofly/perfectify](https://github.com/dankofly/perfectify) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-08-25** - Self-improving control kernel (DAGx AGI Kernel): hard approval stops for irreversible actions, evidence-gated completion, and a self-learning playbook with drift governance. Behaviorally evaluated; works across Claude Code, Codex, Hermes, and OpenCode
 * **[ruslanlap/cavemenko](https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-12** - Ukrainian pro-drop reply style, measured -49% tokens
@@ -2049,68 +2049,68 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">Specialized Domains</h3></summary>
 
-* **[morluto/rea](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) ⭐ 486,089 | 🐛 1,139 | 🌐 TypeScript | 📅 2026-12-02** - Reverse-engineer binaries, applications, and runtimes with REA
-* **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 59,193 | 🐛 103 | 🌐 Python | 📅 2026-11-30** - Scientific research and analysis skills
-* **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) ⭐ 20,264 | 🐛 78 | 🌐 Python | 📅 2026-12-01** - Autonomous ML research with cross-model review loops and GPU deployment
-* **[Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) ⭐ 14,961 | 🐛 28 | 🌐 TeX | 📅 2026-10-11** - AI research skills for model training, inference, and MLOps
-* **[yang0/handraw-style](https://github.com/yang0/handraw-style) ⭐ 8,431 | 🐛 21 | 🌐 HTML | 📅 2026-12-01** - Hand-drawn illustration styles, layouts, and prompts for image generation
-* **[Tencent/aig-agent-redteam](https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam) ⭐ 7,825 | 🐛 35 | 🌐 Python | 📅 2026-12-01** - One-command Agent red-team security assessment skill
-* **[wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks/tree/main/skills/remove-ai-watermarks) ⭐ 6,611 | 🐛 0 | 🌐 Python | 📅 2026-12-02** - Remove AI watermarks and provenance metadata from images you own
-* **[iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) ⭐ 2,506 | 🐛 2 | 🌐 HTML | 📅 2026-11-18** - Motion graphics and video skills: kinetic type, charts, explainers
-* **[HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) ⭐ 2,363 | 🐛 7 | 🌐 Python | 📅 2026-11-20** - Scene-aware keyframes plus transcripts so any LLM watches videos
-* **[eatmoreduck/boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) ⭐ 1,835 | 🐛 12 | 🌐 Python | 📅 2026-12-01** - BOSS Zhipin (zhipin.com) job scraper via Chrome CDP, plaintext salaries
-* **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills) ⭐ 1,813 | 🐛 9 | 🌐 Python | 📅 2026-12-01** - Biomedical research skills for drug discovery, oncology and rare disease
-* **[aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) ⭐ 1,798 | 🐛 4 | 🌐 Python | 📅 2026-11-24** - AI-powered KiCad electronics design review and analysis
-* **[antvis/ava](https://github.com/antvis/AVA/tree/ai/skills/ava) ⭐ 1,688 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-01** - Analyze files and databases, reuse definitions, render interactive charts
-* **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered) ⭐ 1,629 | 🐛 6 | 🌐 Python | 📅 2026-12-01** - Find open-source reverse-engineered tools for closed apps and devices
-* **[nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) ⭐ 1,592 | 🐛 8 | 🌐 Python | 📅 2026-11-11** - 150+ ecommerce skills for Amazon, Shopify, Etsy, TikTok sellers
-* **[BehiSecc/vibesec](https://github.com/BehiSecc/VibeSec-Skill) ⭐ 1,444 | 🐛 0 | 📅 2026-11-26** - Helps write secure code by preventing common vulnerabilities including IDOR, XSS, SQL injection, SSRF, and weak authentication, approaching code from a bug hunter's perspective
-* **[pashov/skills](https://github.com/pashov/skills) ⭐ 1,333 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-21** - Solidity AI audit, threat model, fuzz suites.
-* **[renezander030/capcut-edit](https://github.com/renezander030/capcut-cli/tree/master/skills/capcut-edit) ⭐ 1,281 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-29** - Edit CapCut and JianYing video projects from any agent
+* **[morluto/rea](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) ⭐ 487,583 | 🐛 1,178 | 🌐 TypeScript | 📅 2026-12-03** - Reverse-engineer binaries, applications, and runtimes with REA
+* **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 59,371 | 🐛 104 | 🌐 Python | 📅 2026-11-30** - Scientific research and analysis skills
+* **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) ⭐ 20,348 | 🐛 74 | 🌐 Python | 📅 2026-12-02** - Autonomous ML research with cross-model review loops and GPU deployment
+* **[Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) ⭐ 14,988 | 🐛 28 | 🌐 TeX | 📅 2026-10-11** - AI research skills for model training, inference, and MLOps
+* **[yang0/handraw-style](https://github.com/yang0/handraw-style) ⭐ 8,496 | 🐛 21 | 🌐 HTML | 📅 2026-12-01** - Hand-drawn illustration styles, layouts, and prompts for image generation
+* **[Tencent/aig-agent-redteam](https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam) ⭐ 7,847 | 🐛 37 | 🌐 Python | 📅 2026-12-03** - One-command Agent red-team security assessment skill
+* **[wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks/tree/main/skills/remove-ai-watermarks) ⭐ 6,623 | 🐛 0 | 🌐 Python | 📅 2026-12-03** - Remove AI watermarks and provenance metadata from images you own
+* **[iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) ⭐ 2,562 | 🐛 2 | 🌐 HTML | 📅 2026-11-18** - Motion graphics and video skills: kinetic type, charts, explainers
+* **[HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) ⭐ 2,366 | 🐛 7 | 🌐 Python | 📅 2026-11-20** - Scene-aware keyframes plus transcripts so any LLM watches videos
+* **[eatmoreduck/boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) ⭐ 1,839 | 🐛 12 | 🌐 Python | 📅 2026-12-01** - BOSS Zhipin (zhipin.com) job scraper via Chrome CDP, plaintext salaries
+* **[aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) ⭐ 1,837 | 🐛 4 | 🌐 Python | 📅 2026-11-24** - AI-powered KiCad electronics design review and analysis
+* **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills) ⭐ 1,819 | 🐛 8 | 🌐 Python | 📅 2026-12-03** - Biomedical research skills for drug discovery, oncology and rare disease
+* **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered) ⭐ 1,696 | 🐛 8 | 🌐 Python | 📅 2026-12-02** - Find open-source reverse-engineered tools for closed apps and devices
+* **[antvis/ava](https://github.com/antvis/AVA/tree/ai/skills/ava) ⭐ 1,691 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-02** - Analyze files and databases, reuse definitions, render interactive charts
+* **[nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) ⭐ 1,602 | 🐛 8 | 🌐 Python | 📅 2026-11-11** - 150+ ecommerce skills for Amazon, Shopify, Etsy, TikTok sellers
+* **[BehiSecc/vibesec](https://github.com/BehiSecc/VibeSec-Skill) ⭐ 1,446 | 🐛 0 | 📅 2026-11-26** - Helps write secure code by preventing common vulnerabilities including IDOR, XSS, SQL injection, SSRF, and weak authentication, approaching code from a bug hunter's perspective
+* **[pashov/skills](https://github.com/pashov/skills) ⭐ 1,335 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-21** - Solidity AI audit, threat model, fuzz suites.
+* **[renezander030/capcut-edit](https://github.com/renezander030/capcut-cli/tree/master/skills/capcut-edit) ⭐ 1,286 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-29** - Edit CapCut and JianYing video projects from any agent
 * **[ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) ⭐ 1,250 | 🐛 8 | 📅 2026-11-03** - Agent skills for YouTube: pull video transcripts and discover videos (search, channel and playlist listings) via TranscriptAPI.
-* **[prompt-security/clawsec](https://github.com/prompt-security/clawsec) ⭐ 1,139 | 🐛 34 | 🌐 JavaScript | 📅 2026-12-01** - Security skill suite with drift detection, automated audits, and skill integrity verification
-* **[ChatCut-Inc/talking-head-guide](https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/talking-head-guide) ⭐ 1,111 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-01** - Edit talking-head videos: remove fillers, pauses, retakes; add captions, B-roll
-* **[ChatCut-Inc/create-motion-graphics](https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/create-motion-graphics) ⭐ 1,111 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-01** - Create editable motion graphics for video: titles, lower thirds, overlays
-* **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) ⭐ 1,097 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - Public data from 100+ platforms, web search, CAPTCHA solving
-* **[GarethManning/regenerative-project-design-orchestrator](https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/regenerative-project-design-orchestrator) ⭐ 1,056 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Orchestrates proportionate regenerative learning projects with safeguards and stewardship
-* **[GarethManning/learning-target-authoring-guide](https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/learning-target-authoring-guide) ⭐ 1,056 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Authors observable competency learning targets across developmental bands
-* **[GarethManning/assessment-validity-checker](https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/assessment-validity-checker) ⭐ 1,056 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Audits assessments for validity, reliability, and learning alignment
-* **[GarethManning/progressive-hint-ladder](https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/progressive-hint-ladder) ⭐ 1,056 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Provides graduated hints while preserving learner thinking and agency
-* **[GarethManning/competency-unpacker](https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/competency-unpacker) ⭐ 1,056 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Unpacks broad competencies into assessable sub-skills and success criteria
-* **[MartinDelophy/edit-timeline-studio](https://github.com/MartinDelophy/ai-video-editor/tree/main/skills/edit-timeline-studio) ⭐ 1,028 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30** - Create editable video timelines with captions, voiceovers, and verified exports.
+* **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) ⭐ 1,165 | 🐛 0 | 🌐 Python | 📅 2026-12-02** - Public data from 100+ platforms, web search, CAPTCHA solving
+* **[prompt-security/clawsec](https://github.com/prompt-security/clawsec) ⭐ 1,139 | 🐛 34 | 🌐 JavaScript | 📅 2026-12-03** - Security skill suite with drift detection, automated audits, and skill integrity verification
+* **[ChatCut-Inc/talking-head-guide](https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/talking-head-guide) ⭐ 1,119 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-02** - Edit talking-head videos: remove fillers, pauses, retakes; add captions, B-roll
+* **[ChatCut-Inc/create-motion-graphics](https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/create-motion-graphics) ⭐ 1,119 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-02** - Create editable motion graphics for video: titles, lower thirds, overlays
+* **[GarethManning/regenerative-project-design-orchestrator](https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/regenerative-project-design-orchestrator) ⭐ 1,063 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Orchestrates proportionate regenerative learning projects with safeguards and stewardship
+* **[GarethManning/learning-target-authoring-guide](https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/learning-target-authoring-guide) ⭐ 1,063 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Authors observable competency learning targets across developmental bands
+* **[GarethManning/assessment-validity-checker](https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/assessment-validity-checker) ⭐ 1,063 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Audits assessments for validity, reliability, and learning alignment
+* **[GarethManning/progressive-hint-ladder](https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/progressive-hint-ladder) ⭐ 1,063 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Provides graduated hints while preserving learner thinking and agency
+* **[GarethManning/competency-unpacker](https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/competency-unpacker) ⭐ 1,063 | 🐛 3 | 🌐 Python | 📅 2026-11-29** - Unpacks broad competencies into assessable sub-skills and success criteria
+* **[MartinDelophy/edit-timeline-studio](https://github.com/MartinDelophy/ai-video-editor/tree/main/skills/edit-timeline-studio) ⭐ 1,034 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30** - Create editable video timelines with captions, voiceovers, and verified exports.
 * **[lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills) ⭐ 990 | 🐛 10 | 🌐 Python | 📅 2026-10-19** - Curated agent skills for automating legal workflows
 * **[komal-SkyNET/claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant) ⭐ 987 | 🐛 1 | 📅 2026-07-04** - Supercharge and manage Home Assistant workflows
-* **[huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) ⭐ 969 | 🐛 7 | 🌐 Shell | 📅 2026-07-16** - A health assistant skill for medical information analysis, symptom tracking, and wellness guidance.
+* **[huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) ⭐ 971 | 🐛 7 | 🌐 Shell | 📅 2026-07-16** - A health assistant skill for medical information analysis, symptom tracking, and wellness guidance.
 * **[Optim-Agent/optim-agent](https://github.com/Optim-Agent/optim-agent) ⭐ 798 | 🐛 1 | 🌐 Python | 📅 2026-08-14** - Agent-guided optimization for measurable system tuning.
-* **[bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) ⭐ 728 | 🐛 3 | 🌐 Python | 📅 2026-11-26** - Full-lifecycle AI music album production
-* **[assafkip/claudemy](https://github.com/assafkip/claudemy) ⭐ 722 | 🐛 7 | 🌐 Python | 📅 2026-10-29** - Any topic into 2-minute audio lessons with cited sources
-* **[meodai/skill.color-expert](https://github.com/meodai/skill.color-expert) ⭐ 681 | 🐛 0 | 🌐 Shell | 📅 2026-10-21** - Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pigment mixing, and historical color theory
-* **[ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift) ⭐ 644 | 🐛 1 | 🌐 Python | 📅 2026-12-01** - Quantitative stock screener across seven exchanges with filing guardrails
-* **[federicodeponte/autonomous-research](https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research) ⭐ 549 | 🐛 4 | 🌐 Python | 📅 2026-11-04** - One topic line to a cited paper, every DOI checked
-* **[ZeKaiNie/universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill) ⭐ 532 | 🐛 2 | 🌐 Python | 📅 2026-11-28** - Multimodal grounded active-learning tutor for college textbooks (PDF/PPTX/DOCX). Features native PDF vector diagram cropping (`pypdfium2`), real homework quiz banks, hard exit-code anti-hallucination, and persistent cross-session state. Tested on 1,000+ pages of real college courseware on small cheap models.
-* **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow) ⭐ 525 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
+* **[bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) ⭐ 730 | 🐛 6 | 🌐 Python | 📅 2026-12-03** - Full-lifecycle AI music album production
+* **[assafkip/claudemy](https://github.com/assafkip/claudemy) ⭐ 723 | 🐛 7 | 🌐 Python | 📅 2026-10-29** - Any topic into 2-minute audio lessons with cited sources
+* **[meodai/skill.color-expert](https://github.com/meodai/skill.color-expert) ⭐ 683 | 🐛 0 | 🌐 Shell | 📅 2026-10-21** - Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pigment mixing, and historical color theory
+* **[ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift) ⭐ 656 | 🐛 2 | 🌐 Python | 📅 2026-12-02** - Quantitative stock screener across seven exchanges with filing guardrails
+* **[ZeKaiNie/universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill) ⭐ 552 | 🐛 3 | 🌐 Python | 📅 2026-11-28** - Multimodal grounded active-learning tutor for college textbooks (PDF/PPTX/DOCX). Features native PDF vector diagram cropping (`pypdfium2`), real homework quiz banks, hard exit-code anti-hallucination, and persistent cross-session state. Tested on 1,000+ pages of real college courseware on small cheap models.
+* **[federicodeponte/autonomous-research](https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research) ⭐ 550 | 🐛 4 | 🌐 Python | 📅 2026-11-04** - One topic line to a cited paper, every DOI checked
+* **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow) ⭐ 525 | 🐛 0 | 🌐 Python | 📅 2026-12-02** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 * **[mhfed/vn-law-check](https://github.com/mhfed/vn-law-check) ⭐ 518 | 🐛 9 | 🌐 Python | 📅 2026-11-25** - Audit websites and apps against Vietnamese law
-* **[sanjay3290/imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) ⭐ 464 | 🐛 5 | 🌐 Python | 📅 2026-11-02** - Generate images using Google Gemini's API
-* **[Orkas-AI/video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) ⭐ 460 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** - Route video requests through deterministic agent production stages
-* **[goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills) ⭐ 338 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30** - LGPD privacy audits, consent ledgers and DSAR endpoints
-* **[talkstream/ru-text](https://github.com/talkstream/ru-text) ⭐ 314 | 🐛 1 | 🌐 Shell | 📅 2026-10-25** - Russian text quality: \~1,040 rules for typography, info-style, editorial, UX writing, business correspondence. Cross-platform: Claude Code, Codex CLI, Gemini CLI, Cursor.
-* **[hyperb1iss/unifly](https://github.com/hyperb1iss/unifly/tree/main/skills/unifly) ⭐ 282 | 🐛 3 | 🌐 Rust | 📅 2026-11-16** - Inspect and manage Ubiquiti UniFi networks through the unifly CLI
-* **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering) ⭐ 266 | 🐛 1 | 🌐 Python | 📅 2026-11-13** - Reverse engineer CAN bus signals into DBC files
+* **[Orkas-AI/video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) ⭐ 483 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** - Route video requests through deterministic agent production stages
+* **[sanjay3290/imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) ⭐ 465 | 🐛 5 | 🌐 Python | 📅 2026-11-02** - Generate images using Google Gemini's API
+* **[goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills) ⭐ 341 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30** - LGPD privacy audits, consent ledgers and DSAR endpoints
+* **[talkstream/ru-text](https://github.com/talkstream/ru-text) ⭐ 315 | 🐛 1 | 🌐 Shell | 📅 2026-12-02** - Russian text quality: \~1,040 rules for typography, info-style, editorial, UX writing, business correspondence. Cross-platform: Claude Code, Codex CLI, Gemini CLI, Cursor.
+* **[hyperb1iss/unifly](https://github.com/hyperb1iss/unifly/tree/main/skills/unifly) ⭐ 284 | 🐛 3 | 🌐 Rust | 📅 2026-11-16** - Inspect and manage Ubiquiti UniFi networks through the unifly CLI
+* **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering) ⭐ 267 | 🐛 1 | 🌐 Python | 📅 2026-11-13** - Reverse engineer CAN bus signals into DBC files
 * **[shouldnotappearcalm/a-share-skill](https://github.com/shouldnotappearcalm/a-share-skill) ⭐ 263 | 🐛 0 | 🌐 Python | 📅 2026-10-11** - China A-share (Shanghai/Shenzhen) skills: real-time quotes, K-line history, technical indicators, events, capital flows, sector heatmaps, and paper trading. Works with Claude Code, Cursor, Codex, and Qoder
-* **[elithril/blender-kiln](https://github.com/elithril/blender-kiln/tree/main/plugin) ⭐ 252 | 🐛 0 | 🌐 Python | 📅 2026-11-23** - Text or photo to game-ready GLB through Blender MCP
-* **[KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) ⭐ 220 | 🐛 58 | 🌐 Python | 📅 2026-11-28** - 280+ skills for literature review, analysis, and paper writing
-* **[Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) ⭐ 218 | 🐛 4 | 🌐 Python | 📅 2026-11-30** - 15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys
+* **[elithril/blender-kiln](https://github.com/elithril/blender-kiln/tree/main/plugin) ⭐ 257 | 🐛 0 | 🌐 Python | 📅 2026-11-23** - Text or photo to game-ready GLB through Blender MCP
+* **[KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) ⭐ 226 | 🐛 58 | 🌐 Python | 📅 2026-11-28** - 280+ skills for literature review, analysis, and paper writing
+* **[Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) ⭐ 218 | 🐛 0 | 🌐 Python | 📅 2026-12-03** - 15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys
 * **[Alisa0808/vibe-creating-skill](https://github.com/Alisa0808/vibe-creating-skill) ⭐ 169 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-17** - Rewrites a rough idea or shot script into text-to-video prompts
-* **[raintree-technology/hig-doctor](https://github.com/raintree-technology/hig-doctor) ⭐ 162 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29** - Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS
-* **[video-db/skills](https://github.com/video-db/skills) ⭐ 159 | 🐛 11 | 📅 2026-12-01** - Realtime and batch video workflows: capture screen/audio, ingest URLs/YouTube/RTSP, transcribe, index, search, generate subtitles, edit timelines, and stream HLS output
-* **[jgsystemsconsulting/jgs-se-knowledge-packs](https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs) ⭐ 99 | 🐛 0 | 🌐 Python | 📅 2026-11-24** - 74 licence-vetted systems-engineering reference packs for coding agents
-* **[materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) ⭐ 95 | 🐛 11 | 🌐 Python | 📅 2026-11-15** - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing
+* **[raintree-technology/hig-doctor](https://github.com/raintree-technology/hig-doctor) ⭐ 164 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29** - Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS
+* **[video-db/skills](https://github.com/video-db/skills) ⭐ 160 | 🐛 11 | 📅 2026-12-01** - Realtime and batch video workflows: capture screen/audio, ingest URLs/YouTube/RTSP, transcribe, index, search, generate subtitles, edit timelines, and stream HLS output
+* **[jgsystemsconsulting/jgs-se-knowledge-packs](https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs) ⭐ 97 | 🐛 0 | 🌐 Python | 📅 2026-11-24** - 74 licence-vetted systems-engineering reference packs for coding agents
+* **[materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills) ⭐ 96 | 🐛 11 | 🌐 Python | 📅 2026-11-15** - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing
 * **[vmware-skills/VMware-AIops](https://github.com/vmware-skills/VMware-AIops) ⭐ 90 | 🐛 0 | 🌐 Python | 📅 2026-11-19** - AI-powered VMware vCenter/ESXi monitoring and operations: inventory queries, health/alarms, VM lifecycle (create, delete, snapshot, clone, migrate), vSAN management, Aria Operations analytics, and scheduled log scanning. Supports Claude Code, Gemini CLI, Codex, Aider, Trae, Kimi, and MCP.
-* **[OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills/tree/main/skills/cloud-finops) ⭐ 77 | 🐛 0 | 🌐 Python | 📅 2026-12-01** - FinOps knowledge: cloud billing mechanics, commitments, allocation, AI spend
+* **[OptimNow/cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills/tree/main/skills/cloud-finops) ⭐ 77 | 🐛 0 | 🌐 Python | 📅 2026-12-02** - FinOps knowledge: cloud billing mechanics, commitments, allocation, AI spend
 * **[Ericyoung-183/alpha-insights](https://github.com/Ericyoung-183/alpha-insights) ⭐ 75 | 🐛 1 | 🌐 Python | 📅 2026-06-29** - Harness-enforced business research for Claude Code and Codex
-* **[rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts) ⭐ 65 | 🐛 0 | 🌐 Python | 📅 2026-11-21** - Makes and critiques charts and checks the rendered image
-* **[verdikta/verdikta-bounties-onboarding](https://github.com/verdikta/verdikta-applications/tree/main/skills/verdikta-bounties-onboarding) ⭐ 61 | 🐛 35 | 🌐 JavaScript | 📅 2026-12-01** - Hunt and post AI-judged escrow bounties on Base
-* **[makevoid/motion-graphics-music-video-skill-noimage](https://github.com/makevoid/motion-graphics-music-video-skill-noimage) ⭐ 56 | 🐛 0 | 🌐 Swift | 📅 2026-11-02** - Create music videos with native Swift graphics on macOS
+* **[rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts) ⭐ 65 | 🐛 1 | 🌐 Python | 📅 2026-11-21** - Makes and critiques charts and checks the rendered image
+* **[verdikta/verdikta-bounties-onboarding](https://github.com/verdikta/verdikta-applications/tree/main/skills/verdikta-bounties-onboarding) ⭐ 62 | 🐛 35 | 🌐 JavaScript | 📅 2026-12-02** - Hunt and post AI-judged escrow bounties on Base
+* **[makevoid/motion-graphics-music-video-skill-noimage](https://github.com/makevoid/motion-graphics-music-video-skill-noimage) ⭐ 57 | 🐛 0 | 🌐 Swift | 📅 2026-11-02** - Create music videos with native Swift graphics on macOS
 * **[takechanman1228/claude-ecom](https://github.com/takechanman1228/claude-ecom) ⭐ 55 | 🐛 0 | 🌐 Python | 📅 2026-06-11** - Ecommerce CSV to business review with KPI decomposition
 * **[more-io/apple-bridges](https://github.com/more-io/claude-apple-bridges) ⭐ 49 | 🐛 0 | 🌐 Swift | 📅 2026-11-29** - Native macOS app access — manage Apple Reminders, Calendar, Contacts, Notes, Mail, and tmux sessions via Swift CLI bridges
 * **[honeydew-ai/honeydew-ai-coding-agents-plugins](https://github.com/honeydew-ai/honeydew-ai-coding-agents-plugins) ⭐ 44 | 🐛 4 | 🌐 Shell | 📅 2026-11-30** - 11 skills for the Honeydew semantic layer over Snowflake, Databricks, and BigQuery: model exploration, entity/relation/attribute/metric/context/domain creation, validation, query, filtering, and workspace branching
@@ -2118,13 +2118,13 @@ Official skills published by Cypress to help create, maintain, understand, and f
 * **[perso-ai/perso-dubbing](https://github.com/perso-ai/perso-dubbing-plugin) ⭐ 40 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-02** - Video translator: dubbing, lip-sync, subtitles, and short clips
 * **[frmoretto/clarity-gate](https://github.com/frmoretto/clarity-gate) ⭐ 37 | 🐛 0 | 🌐 Python | 📅 2026-03-02** - Epistemic quality verification for RAG systems
 * **[kinprove/genealogy-research-recipes](https://github.com/Kinprove/genealogy-research-recipes) ⭐ 37 | 🐛 4 | 🌐 Python | 📅 2026-12-01** - Fact-checked recipes for DNA evidence and genealogy record searches
+* **[swaylq/humanize-chinese](https://github.com/swaylq/humanize-chinese) ⭐ 34 | 🐛 2 | 🌐 Python | 📅 2026-08-29** - Detect and rewrite AI-generated Chinese text, fully offline, no LLM
 * **[helius-labs/helius-skills](https://github.com/helius-labs/core-ai/tree/main/helius-skills) ⭐ 33 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01** - Ship Solana apps end-to-end; transaction sending, asset queries, real-time streaming, token swaps, prediction markets, browser wallets, and deep research into protocol internals all powered by Helius APIs, DFlow trading, and Phantom wallet integrations
-* **[swaylq/humanize-chinese](https://github.com/swaylq/humanize-chinese) ⭐ 33 | 🐛 2 | 🌐 Python | 📅 2026-08-29** - Detect and rewrite AI-generated Chinese text, fully offline, no LLM
 * **[MetaMask/metamask-agent-wallet](https://github.com/MetaMask/agent-skills/tree/main/skills/metamask-agent-wallet) ⭐ 31 | 🐛 10 | 🌐 Python | 📅 2026-10-22** - Official MetaMask self-custodial wallet: swaps, bridges, perps, x402 payments
 * **[NotMyself/claude-win11-speckit-update-skill](https://github.com/NotMyself/claude-win11-speckit-update-skill) ⚠️ Archived** - Windows 11 system management
 * **[hanhuark/mechanical-engineering-research-skill](https://github.com/hanhuark/mechanical-engineering-research-skill) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2026-11-26** - Thermal-fluid research writing, proposals, DOE, and presentation feedback
-* **[bloom-directory/bloom](https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom) ⭐ 27 | 🐛 109 | 🌐 Rust | 📅 2026-12-02** - Financial harness for agents: payments, trades, wallets, passkey approvals
-* **[AceDataCloud/fish-audio](https://github.com/AceDataCloud/Skills/tree/main/skills/fish-audio) ⭐ 17 | 🐛 63 | 🌐 Python | 📅 2026-12-01** - Generate speech and clone voices with Fish Audio
+* **[bloom-directory/bloom](https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom) ⭐ 27 | 🐛 112 | 🌐 Rust | 📅 2026-12-03** - Financial harness for agents: payments, trades, wallets, passkey approvals
+* **[AceDataCloud/fish-audio](https://github.com/AceDataCloud/Skills/tree/main/skills/fish-audio) ⭐ 18 | 🐛 63 | 🌐 Python | 📅 2026-12-02** - Generate speech and clone voices with Fish Audio
 * **[SHADOWPR0/security-bluebook-builder](https://github.com/SHADOWPR0/security-bluebook-builder) ⭐ 8 | 🐛 0 | 📅 2026-11-11** - Build security Blue Books for sensitive apps
 * **[zincio/universal-checkout](https://github.com/zincio/skills/tree/master/skills/universal-checkout) ⭐ 7 | 🐛 2 | 🌐 Python | 📅 2026-10-27** - Official Zinc API (zinc.com) checkout across 50+ US retailers
 * **[transloadit/skills](https://github.com/transloadit/skills/tree/main/skills) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-04** - Transloadit skill collection (6)
@@ -2136,14 +2136,14 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <details>
 <summary><h3 style="display:inline">n8n Automation</h3></summary>
 
-* **[czlonkowski/n8n-code-javascript](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - JavaScript in n8n Code nodes with data access patterns
-* **[czlonkowski/n8n-code-python](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-python) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - Python coding in n8n Code nodes with limitations
-* **[czlonkowski/n8n-expression-syntax](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-expression-syntax) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - n8n expression syntax with {{}} and $json/$node variables
-* **[czlonkowski/n8n-mcp-tools-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - MCP tools guide with tool selection and node formats
-* **[czlonkowski/n8n-node-configuration](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-node-configuration) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - Node configuration with dependency rules and AI connections
-* **[czlonkowski/n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - Fix n8n validation errors with error catalog
-* **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns) ⭐ 6,745 | 🐛 21 | 🌐 Shell | 📅 2026-11-18** - Workflow patterns for webhook, HTTP, database, and AI tasks
-* **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera) ⭐ 124 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-30** - Offline rule-based security checks for repos, dependencies and agent configs
+* **[czlonkowski/n8n-code-javascript](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - JavaScript in n8n Code nodes with data access patterns
+* **[czlonkowski/n8n-code-python](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-python) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - Python coding in n8n Code nodes with limitations
+* **[czlonkowski/n8n-expression-syntax](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-expression-syntax) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - n8n expression syntax with {{}} and $json/$node variables
+* **[czlonkowski/n8n-mcp-tools-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - MCP tools guide with tool selection and node formats
+* **[czlonkowski/n8n-node-configuration](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-node-configuration) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - Node configuration with dependency rules and AI connections
+* **[czlonkowski/n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - Fix n8n validation errors with error catalog
+* **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns) ⭐ 6,753 | 🐛 22 | 🌐 Shell | 📅 2026-11-18** - Workflow patterns for webhook, HTTP, database, and AI tasks
+* **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera) ⭐ 125 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-02** - Offline rule-based security checks for repos, dependencies and agent configs
 
 </details>
 
@@ -2155,7 +2155,7 @@ Before installing or using any Agent Skill, review potential security risks and 
 
 Recommended tools:
 
-* [Synk Skill Security Scanner](https://github.com/snyk/agent-scan) ⭐ 3,298 | 🐛 29 | 🌐 Python | 📅 2026-12-01
+* [Synk Skill Security Scanner](https://github.com/snyk/agent-scan) ⭐ 3,306 | 🐛 31 | 🌐 Python | 📅 2026-12-02
 * [Agent Trust Hub](https://ai.gendigital.com/agent-trust-hub)
 
 Agent skills can include prompt injections, tool poisoning, hidden malware payloads, or unsafe data handling patterns. Always review the code and use skills at your own discretion.
@@ -2172,7 +2172,7 @@ Agent skills can include prompt injections, tool poisoning, hidden malware paylo
 | GitHub Copilot                                                                                                | `.github/skills/`                                                                                                                                             | `~/.copilot/skills/`          | [Copilot Skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) |
 | OpenCode                                                                                                      | `.opencode/skills/`                                                                                                                                           | `~/.config/opencode/skills/`  | [OpenCode Skills](https://opencode.ai/docs/skills)                                      |
 | Windsurf                                                                                                      | `.windsurf/skills/`                                                                                                                                           | `~/.codeium/windsurf/skills/` | [Windsurf Cascade Skills](https://docs.windsurf.com/windsurf/cascade/skills)            |
-| [mblode/agent-skills](https://github.com/mblode/agent-skills) ⭐ 231 \| 🐛 0 \| 🌐 TypeScript \| 📅 2026-12-01 | Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases. `npx skills add mblode/agent-skills` |                               |                                                                                         |
+| [mblode/agent-skills](https://github.com/mblode/agent-skills) ⭐ 231 \| 🐛 0 \| 🌐 TypeScript \| 📅 2026-12-02 | Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases. `npx skills add mblode/agent-skills` |                               |                                                                                         |
 
 ## Skill Quality Standards
 
@@ -2214,4 +2214,4 @@ If you find an issue with a listed skill or want your skill removed, please [ope
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
